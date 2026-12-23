@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Box Score">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="favicon-32.png">
@@ -16,9 +16,10 @@
 @font-face{font-family:"Barlow Condensed";font-weight:800;src:url(fonts/barlow-800.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-weight:400;src:url(fonts/atkinson-400.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-weight:700;src:url(fonts/atkinson-700.woff2) format("woff2")}
-:root{--bg:#fff;--ink:#141414;--soft:#5d5d5d;--line:#e2e2e2;--card:#f4f4f2;--acc:#f0561d;--POR:#d6202f;--GSW:#1d428a;--gold:#ffc72c}
+/* --POR/--GSW are backgrounds behind white text; the -t versions are lighter, for text, bars and outlines on the dark page. */
+:root{--bg:#141517;--ink:#e6e4df;--soft:#a5a49f;--line:#323438;--card:#212327;--acc:#ff7d4a;--hero:#a83a10;--POR:#a81c28;--GSW:#1d428a;--POR-t:#ff6b75;--GSW-t:#7fa8f5;--gold:#ffc72c}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%;margin:0}
+html,body{height:100%;margin:0;background:var(--bg)}
 body{background:var(--bg);color:var(--ink);font:18px/1.55 "Atkinson Hyperlegible",-apple-system,Helvetica,Arial,sans-serif;overflow:hidden;-webkit-text-size-adjust:100%}
 h1,h2,h3,.cond{font-family:"Barlow Condensed","Arial Narrow",Helvetica,sans-serif;line-height:1.05;margin:0}
 h2{font-size:44px;font-weight:800}h3{font-size:26px;font-weight:700;margin:22px 0 8px}
@@ -27,9 +28,10 @@ td,th{font-variant-numeric:tabular-nums}
 .kicker{font:700 16px/1 "Barlow Condensed",sans-serif;color:var(--acc);margin-bottom:8px}
 .soft{color:var(--soft)}.small{font-size:14px}
 
-.deck{display:flex;height:calc(100% - 60px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.deck::-webkit-scrollbar{display:none}
-.page{flex:0 0 100%;width:100%;height:100%;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:28px 24px 40px}
+.view{height:calc(100% - 60px);overflow:hidden}
+.deck{display:flex;height:100%;transition:transform .28s ease-out}
+.deck.drag{transition:none}
+.page{flex:0 0 100%;width:100%;height:100%;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:28px 24px 40px}
 .wrap{max-width:720px;margin:0 auto}
 .nav{position:fixed;left:0;right:0;bottom:0;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-top:1px solid var(--line);background:var(--bg)}
 .nav button{width:44px;height:44px;border:0;border-radius:22px;background:var(--card);color:var(--ink);font:700 22px/1 sans-serif}
@@ -40,7 +42,7 @@ td,th{font-variant-numeric:tabular-nums}
 .mast{border-bottom:4px solid var(--ink);padding-bottom:10px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap}
 .mast h1{font-size:52px;font-weight:800}
 .mast .date{font:700 18px/1.2 "Barlow Condensed",sans-serif}
-.hero{background:var(--acc);color:#fff;margin:22px -24px;padding:26px 24px}
+.hero{background:var(--hero);color:#fff;margin:22px -24px;padding:26px 24px}
 .hero .big{font:800 120px/0.9 "Barlow Condensed",sans-serif}
 .hero p{font-size:20px;margin:10px 0 0}
 .ours{display:-webkit-box;display:flex;margin:0 -6px}
@@ -57,10 +59,10 @@ td,th{font-variant-numeric:tabular-nums}
 .g .row+.row{margin-top:6px}
 .g .row.l{color:var(--soft);font-weight:600}
 .g .tm{display:flex;align-items:center;white-space:nowrap;overflow:hidden;margin-right:8px}
-.lg{flex:none;display:inline-block;width:26px;height:26px;border-radius:13px;margin-right:10px;box-shadow:0 0 0 1.5px rgba(128,128,128,.35)}
+.lg{flex:none;display:inline-block;width:26px;height:26px;border-radius:13px;margin-right:10px;box-shadow:0 0 0 1.5px rgba(230,228,223,.45)}
 .g .row.l .lg{opacity:.8}
-.g.fav{box-shadow:inset 0 0 0 3px var(--POR)}
-.g.fav.gsw{box-shadow:inset 0 0 0 3px var(--GSW)}
+.g.fav{box-shadow:inset 0 0 0 3px var(--POR-t)}
+.g.fav.gsw{box-shadow:inset 0 0 0 3px var(--GSW-t)}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:16px -6px 0}
 .f{margin:6px;border-top:3px solid var(--ink);padding-top:8px}
 .f .v{font:800 40px/1 "Barlow Condensed",sans-serif}.f .k{font-size:15px;color:var(--soft)}
@@ -121,7 +123,7 @@ td,th{font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
-<div class="deck" id="deck"><section class="page"><div class="msg">Loading today's paper…</div></section></div>
+<div class="view" id="view"><div class="deck" id="deck"><section class="page"><div class="msg">Loading today's paper…</div></section></div></div>
 <nav class="nav">
   <button id="prev" aria-label="Previous page">‹</button>
   <div style="display:flex;align-items:center"><div class="dots" id="dots"></div><span id="plabel"></span></div>
@@ -167,6 +169,7 @@ function barRows(rows,color){
   return '<div class="bars">'+rows.map(function(r,i){
     var w=max?Math.max(2,(+r.value)/max*100):0,c=r.color||(i===rows.length-1&&color?color:'var(--soft)');
     if(r.color==='team')c=color;
+    c=String(c).replace(/^var\(--(POR|GSW)\)$/,'var(--$1-t)');
     return '<div class="b"><div class="lab"><span>'+esc(r.label)+'</span><b>'+esc(r.display!=null?r.display:r.value)+'</b></div><div class="tr"><div class="fl" style="width:'+w.toFixed(1)+'%;background:'+c+'"></div></div></div>';
   }).join('')+'</div>';
 }
@@ -230,11 +233,11 @@ function pScores(){
   return h;
 }
 function pTeam(a){
-  var f=facts.favs[a]||{},s=stories&&stories[a],g=f.played?f.game:null,color='var(--'+a+')';
+  var f=facts.favs[a]||{},s=stories&&stories[a],g=f.played?f.game:null,bg='var(--'+a+')',color='var(--'+a+'-t)';
   var me=g&&g.teams[a],opp=null;if(g){for(var k in g.teams){if(k!==a)opp=g.teams[k];}}
   var kicker=FULL[a]+' · '+(g&&me?(me.home?'vs ':'at ')+(opp?opp.name:''):'No game last night');
   var head=s&&s.headline?s.headline:(g&&me&&opp?(me.winner?me.name+' '+me.score+', '+opp.name+' '+opp.score:opp.name+' '+opp.score+', '+me.name+' '+me.score):FULL[a]);
-  var h='<div class="band" style="background:'+color+'"><div class="kicker"'+(a==='GSW'?' style="color:var(--gold);opacity:1"':'')+'>'+esc(s&&s.kicker?s.kicker:kicker)+'</div><h2>'+esc(head)+'</h2>'+(s&&s.dek?'<p>'+rich(s.dek)+'</p>':'')+'</div>';
+  var h='<div class="band" style="background:'+bg+'"><div class="kicker"'+(a==='GSW'?' style="color:var(--gold);opacity:1"':'')+'>'+esc(s&&s.kicker?s.kicker:kicker)+'</div><h2>'+esc(head)+'</h2>'+(s&&s.dek?'<p>'+rich(s.dek)+'</p>':'')+'</div>';
   if(g&&me&&opp){
     var qn=Math.max(me.quarters.length,opp.quarters.length),hd='<tr><th></th>';
     for(var i=0;i<qn;i++)hd+='<th>'+(i<4?'Q'+(i+1):'OT'+(i>4?i-3:''))+'</th>';
@@ -268,7 +271,7 @@ function pStand(conf){
   var h='<div class="kicker">Standings</div><h2>'+(conf==='West'?'Western':'Eastern')+' Conference</h2><table class="st"><tr><th>#</th><th>Team</th><th>W</th><th>L</th><th>PCT</th><th>GB</th></tr>';
   h+=rows.map(function(r,i){
     var fav=FAVS.indexOf(r.abbr)>=0,p=(r.w/Math.max(1,r.w+r.l)).toFixed(3).replace(/^0/,'');
-    return '<tr class="'+(i===5?'cut':i===9?'cut2':'')+(fav?' fav':'')+'"><td>'+(i+1)+'</td><td'+(fav?' style="color:var(--'+r.abbr+')"':'')+'>'+esc(r.name)+'</td><td>'+r.w+'</td><td>'+r.l+'</td><td>'+p+'</td><td>'+(r.gb?r.gb.toFixed(1):'—')+'</td></tr>';
+    return '<tr class="'+(i===5?'cut':i===9?'cut2':'')+(fav?' fav':'')+'"><td>'+(i+1)+'</td><td'+(fav?' style="color:var(--'+r.abbr+'-t)"':'')+'>'+esc(r.name)+'</td><td>'+r.w+'</td><td>'+r.l+'</td><td>'+p+'</td><td>'+(r.gb?r.gb.toFixed(1):'—')+'</td></tr>';
   }).join('');
   return h+'</table><div class="key"><span>Above the solid line: playoffs</span><span>7–10: play-in</span><span>GB: games behind first place</span></div>';
 }
@@ -314,15 +317,55 @@ function build(){
   deck.innerHTML=list.map(function(p){var body;try{body=p.fn();}catch(e){body='<p class="soft">This page had a problem today.</p>';}return '<section class="page" data-name="'+esc(p.name)+'"><div class="wrap">'+body+'</div></section>';}).join('');
   pages=[].slice.call(deck.querySelectorAll('.page'));
   document.getElementById('dots').innerHTML=pages.map(function(){return '<i></i>';}).join('');
-  deck.scrollLeft=0;cur=0;mark();
+  go(0);
 }
 function mark(){
-  var deck=document.getElementById('deck'),i=Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth));
-  if(i<0)i=0;if(i>pages.length-1)i=pages.length-1;cur=i;
-  [].slice.call(document.getElementById('dots').children).forEach(function(d,k){d.className=k===i?'on':'';});
-  if(pages[i])document.getElementById('plabel').textContent=(i+1)+' / '+pages.length+' · '+pages[i].getAttribute('data-name');
+  [].slice.call(document.getElementById('dots').children).forEach(function(d,k){d.className=k===cur?'on':'';});
+  if(pages[cur])document.getElementById('plabel').textContent=(cur+1)+' / '+pages.length+' · '+pages[cur].getAttribute('data-name');
 }
-function go(i){var deck=document.getElementById('deck');i=Math.max(0,Math.min(pages.length-1,i));deck.scrollLeft=i*deck.clientWidth;setTimeout(mark,50);}
+function place(px){document.getElementById('deck').style.transform='translate3d(calc('+(-100*cur)+'% + '+(px||0)+'px),0,0)';}
+function go(i){cur=Math.max(0,Math.min(pages.length-1,i));place(0);mark();}
+
+/* One swipe turns exactly one page. Done by hand because Safari 12 lacks touch-action:pan-y and its scroll snapping drifts. */
+function swipe(view,deck){
+  var s=null;
+  function sideScroller(el,dx){ /* a wide table that can still scroll the way the finger is going */
+    for(;el&&el!==view;el=el.parentNode){
+      if(el.className==='scroll'){
+        var room=el.scrollWidth-el.clientWidth;
+        return room>1&&(dx<0?el.scrollLeft<room-1:el.scrollLeft>1);
+      }
+    }
+    return false;
+  }
+  function end(turn){
+    if(!s)return;
+    var dx=s.dx,fast=Math.abs(dx)>30&&Date.now()-s.time<500,was=s.mode;s=null;
+    deck.className='deck';
+    if(was!=='page')return;
+    go(turn&&(fast||Math.abs(dx)>view.clientWidth*0.15)?cur+(dx<0?1:-1):cur);
+  }
+  view.addEventListener('touchstart',function(e){
+    if(e.touches.length>1){end(false);return;}
+    var p=e.touches[0];s={x:p.clientX,y:p.clientY,dx:0,time:Date.now(),mode:'',el:e.target};
+  });
+  view.addEventListener('touchmove',function(e){
+    if(!s)return;
+    var p=e.touches[0],dx=p.clientX-s.x,dy=p.clientY-s.y;
+    if(!s.mode){
+      if(Math.abs(dx)<6&&Math.abs(dy)<6)return;
+      s.mode=Math.abs(dx)>Math.abs(dy)&&!sideScroller(s.el,dx)?'page':'native';
+      if(s.mode==='page')deck.className='deck drag';
+    }
+    if(s.mode!=='page')return;
+    if(e.cancelable)e.preventDefault();
+    s.dx=dx;
+    var edge=(cur===0&&dx>0)||(cur>=pages.length-1&&dx<0);
+    place(edge?dx/4:dx);
+  },{passive:false});
+  view.addEventListener('touchend',function(){end(true);});
+  view.addEventListener('touchcancel',function(){end(false);});
+}
 
 function refresh(force){
   get('data/facts.json',function(f){
@@ -336,13 +379,11 @@ function refresh(force){
   });
 }
 
-var deck=document.getElementById('deck'),t;
-deck.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(mark,80);});
+swipe(document.getElementById('view'),document.getElementById('deck'));
 document.getElementById('prev').addEventListener('click',function(){go(cur-1);});
 document.getElementById('next').addEventListener('click',function(){go(cur+1);});
 document.addEventListener('keydown',function(e){if(e.keyCode===39)go(cur+1);if(e.keyCode===37)go(cur-1);});
 document.addEventListener('click',function(e){var b=e.target;if(b&&b.className==='reveal'){var a=document.getElementById(b.getAttribute('data-a'));if(a){a.className='ans open';b.style.display='none';}}});
-window.addEventListener('resize',function(){deck.scrollLeft=cur*deck.clientWidth;});
 document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh(false);});
 window.addEventListener('pageshow',function(){refresh(false);});
 setInterval(function(){refresh(false);},15*60*1000);
