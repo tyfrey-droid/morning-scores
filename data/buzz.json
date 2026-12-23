@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T06:14:04+00:00",
+ "generated": "2026-12-23T13:43:07+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -11,6 +11,11 @@
    "group": "nba",
    "show": "Brian Windhorst & The Hoop Collective",
    "episodes": [
+    {
+     "title": "Breaking Down Every Team Who Can Win NBA Finals",
+     "published": "2026-12-23T11:30:00+00:00",
+     "notes": "Brian Windhorst is joined by ESPN's Tim MacMahon and special guest Nate Duncan to talk about what teams meet the famous Daryl Morey criteria of having a 5% chance to win the NBA Finals. The guys break down each team that they feel has a chance above this threshold. 0:00 Intro 1:22 Applying the 5% NBA championship theory 2:51 East - Do Celtics have a 5% chance? 9:57 East - Heat ahead of schedule to contend? 14:43 East - What to make of 76ers title chances? 20:21 East - Can Knicks recreate title magic? 24:10 East - Can the Pistons take the next step? 28:03 East - Can anyone belong in the conversation? 30:34 West - Will Spurs break through this season? 36:02 West - Luka ready for finals run in "
+    },
     {
      "title": "NBA Punishes Bucks + Luka & Lakers Becoming Real Contenders & Flagg’s Meteoric Start To Career",
      "published": "2026-12-21T10:50:00+00:00",
@@ -66,6 +71,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "Game Night: Cooper Flagg's Big Night | Encouraging Pistons Win | NBA Expansion is Official!",
+     "published": "2026-12-23T06:40:35+00:00",
+     "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and John Karalis (Locked On Celtics) react to Cooper Flagg’s big night as the Dallas Mavericks take down the Golden State Warriors to win their fifth game in their last six tries. The guys also talk about the Washington Wizards notching an encouraging win over the Toronto Raptors and the Detroit Pistons holding off the Oklahoma City Thunder. Later, the guys give their takes on the Milwaukee Bucks firing general manager Jon Horst and the NBA officially granting an expansion team to Las Vegas."
+    },
+    {
      "title": "Potential Knicks Trades & Luka, Reaves as the NBA's Best Duo",
      "published": "2026-12-22T17:54:58+00:00",
      "notes": "The New York Knicks face a season-defining crossroads after another loss triggers Josh Hart's stark warning: \"If we don't turn it around, trades will happen.\" With Jalen Brunson the lone untouchable, rumors swirl about potential shake-ups involving OG Anunoby, Mikal Bridges, and Myles McBride. Wes Goldberg, Matt Moore, and Haize debate whether James Dolan’s second apron mandate spells the end for this championship core and what moves could revive the Knicks' chances. Elsewhere, Luka Dončić and Austin Reaves power the Los Angeles Lakers on a five-game winning streak—are they suddenly the NBA’s top duo? The crew ranks the league’s best pairings, spotlighting Victor Wembanyama’s explosive impac"
@@ -79,11 +89,6 @@
      "title": "Did the NBA Go TOO FAR Crushing Milwaukee Bucks Over Gary Trent Jr. Deal?",
      "published": "2026-12-21T18:09:30+00:00",
      "notes": "NBA drops the hammer on the Milwaukee Bucks with a massive $15 million fine and the loss of two first-round picks for salary cap circumvention involving Gary Trent Jr.—but was the punishment too severe for such a move?"
-    },
-    {
-     "title": "GAME NIGHT! Vintage Devin Booker, Resilient Thunder/Pacers/Raptors, and MORE!",
-     "published": "2026-12-21T04:20:00+00:00",
-     "notes": "Ten games across the league on Sunday. Devin Booker enjoyed a throwback night as the Suns are suddenly on a winning streak. The Raptors, Pacers, and Thunder showed guts in the face of their recent (and persistent) adversity. The Cavs got their first home win in a month. (Seriously. A month.) The Nets got a rare win. The Pelicans and Kings... did not. Plus the usual suspects kept winning. A lot to break down during Locked On NBA Game Night. Hosts: Andy Kamenetzky (Locked On Lakers) and Swipa (Locked On Nuggets) Photo Credit: Petre Thomas-Imagn Images Support Us By Supporting Our Sponsors! KALSHI Today's episode is brought to you by Kalshi. For a limited time, Download Kalshi and use code Lock"
     }
    ]
   },
@@ -91,6 +96,11 @@
    "group": "POR",
    "show": "Locked On Blazers – Daily Podcast On The Portland Trail Blazers",
    "episodes": [
+    {
+     "title": "Trail Blazers Outlook: Finding Balance with Ja Morant and Deni Avdija + Trade Season Beckons",
+     "published": "2026-12-23T09:28:02+00:00",
+     "notes": "Checking in on the Trail Blazers after 29 games with Alex Moore of Wake Up RipCity"
+    },
     {
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles",
      "published": "2026-12-22T08:00:00+00:00",
@@ -107,6 +117,11 @@
      "notes": "Breaking down an overtime win in Charlotte where the Trail Blazers delivered late and Ja Morant-Deni Avdija pairing got another test. Plus, the NBA punished Milwaukee which has serious ripple effects in Portland."
     }
    ]
+  },
+  {
+   "group": "POR",
+   "show": "Blazer's Edge Radio",
+   "episodes": []
   },
   {
    "group": "GSW",
@@ -157,12 +172,5 @@
    ]
   }
  ],
- "bluesky": [],
- "errors": [
-  "podcast Blazer's Edge podcast: HTTP Error 502: Bad Gateway",
-  "podcast not found: Rip City Report",
-  "bluesky NBA: HTTP Error 403: Forbidden",
-  "bluesky Blazers: HTTP Error 403: Forbidden",
-  "bluesky Warriors: HTTP Error 403: Forbidden"
- ]
+ "errors": []
 }
