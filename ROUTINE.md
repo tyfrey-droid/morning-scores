@@ -48,12 +48,15 @@ There are exactly three articles every day.
 
 **Story of the day (`story`)**
 - The biggest NBA story of the last 24 hours. If big news broke (a star traded, a record broken, a major award, a star's major injury or return), it goes here.
+- **Big league news comes first, even when it is league business.** If the NBA itself changes in a way every fan will talk about, it is the story of the day, ahead of any player milestone or stat story, and usually the number of the day too. Examples: a new team or city (Las Vegas, Seattle), a team moving or getting a new name, new conferences or divisions, a change to the playoffs, the schedule, the draft or the rules of play, a new commissioner. Check `facts.json` `news` for this before picking anything else.
+- Write league news for a fan: what changes, when, what it means for the teams and the games, and the history and numbers behind it. Keep prices, owners and money to a sentence at most. Separate what is official from what is only expected.
+- Lead with a league story once, when it breaks. Come back to it only when something new is decided (a vote, a team name, an expansion draft).
 - Otherwise pick the most interesting story for a stats-loving young reader: a milestone, a record chase, a rookie race, a wild stat line from last night, a streak.
 - Search widely: NBA.com news (https://www.nba.com/news), ESPN NBA, The Athletic, Yahoo Sports, CBS Sports, Bleacher Report, and what NBA Reddit and NBA Twitter are talking about (via news coverage of it if you can't open them directly).
 - On quiet days (no Blazers or Warriors game and no big news), search deeper rather than settling: records within reach this season, all-time list moves, stat oddities, historical comparisons.
 - It can be about any team, but never the same story as a team page.
 
-**Never cover:** off-court business or legal stories (salary-cap penalties, investigations, lawsuits, contract disputes), gambling, arrests or crime, personal scandals, or anything not right for a kid. Describe injuries simply, without graphic detail.
+**Never cover:** routine off-court business or legal stories (salary-cap penalties, investigations, lawsuits, contract disputes, team finances; this does not rule out the big league news described above), gambling, arrests or crime, personal scandals, or anything not right for a kid. Describe injuries simply, without graphic detail.
 
 ### 5. Write
 

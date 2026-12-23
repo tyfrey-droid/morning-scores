@@ -1,8 +1,8 @@
 {
   "issue_date": "2026-12-23",
   "number_of_day": {
-    "value": "2,165",
-    "text": "Points Cooper Flagg scored in his 96 games as a teenager, about 22.5 a night, the best average any teenager has ever had."
+    "value": "31",
+    "text": "Teams the NBA will have once Las Vegas joins. The league has had 30 since 2004."
   },
   "POR": {
     "kind": "feature",
@@ -18,9 +18,18 @@
           "Tuesday's injury report listed Damian Lillard (right calf), Shaedon Sharpe (knee surgery) and Vit Krejci (broken ankle) as out. Morant, who averages 18.2 points and 5.4 assists in 14 games, was listed as doubtful with a broken nose. Robert Williams III was questionable with a sore knee. Reports can change before tipoff."
         ],
         "stats": [
-          {"value": "10", "label": "Celtics wins in a row"},
-          {"value": "+9.3", "label": "Boston's average margin"},
-          {"value": "4–6", "label": "Blazers' last 10 games"}
+          {
+            "value": "10",
+            "label": "Celtics wins in a row"
+          },
+          {
+            "value": "+9.3",
+            "label": "Boston's average margin"
+          },
+          {
+            "value": "4–6",
+            "label": "Blazers' last 10 games"
+          }
         ]
       },
       {
@@ -30,9 +39,18 @@
           "Then look at threes. Portland makes 15.1 a game, and Boston allows 13.6. Deni Avdija has been the steady scorer lately, with 20.4 points a game over the last 10."
         ],
         "math": [
-          {"label": "Blazers' rebound edge, last 10 games (47.6 to 42.8)", "value": "+4.8"},
-          {"label": "Blazers' threes vs. what Boston allows (15.1 to 13.6)", "value": "+1.5"},
-          {"label": "Points from those extra threes (1.5 × 3)", "value": "+4.5"}
+          {
+            "label": "Blazers' rebound edge, last 10 games (47.6 to 42.8)",
+            "value": "+4.8"
+          },
+          {
+            "label": "Blazers' threes vs. what Boston allows (15.1 to 13.6)",
+            "value": "+1.5"
+          },
+          {
+            "label": "Points from those extra threes (1.5 × 3)",
+            "value": "+4.5"
+          }
         ]
       },
       {
@@ -43,8 +61,14 @@
       }
     ],
     "sources": [
-      {"title": "AP via myMotherLode: Celtics play the Trail Blazers on 10-game win streak", "url": "https://mymotherlode.com/sports/basketball-general-news/11409323/celtics-play-the-trail-blazers-on-10-game-win-streak.html"},
-      {"title": "Athlon Sports: Trail Blazers vs. Celtics injury report", "url": "https://athlonsports.com/nba/boston-celtics/portland-trail-blazers-vs-boston-celtics-injury-report-december-23-2026"}
+      {
+        "title": "AP via myMotherLode: Celtics play the Trail Blazers on 10-game win streak",
+        "url": "https://mymotherlode.com/sports/basketball-general-news/11409323/celtics-play-the-trail-blazers-on-10-game-win-streak.html"
+      },
+      {
+        "title": "Athlon Sports: Trail Blazers vs. Celtics injury report",
+        "url": "https://athlonsports.com/nba/boston-celtics/portland-trail-blazers-vs-boston-celtics-injury-report-december-23-2026"
+      }
     ]
   },
   "GSW": {
@@ -60,10 +84,22 @@
           "Golden State actually took 13 more shots than Dallas, 100 to 87. It forced 16 turnovers and made 12 steals, twice as many as Dallas's 6. But the Mavericks shot 54.0% from the field and the Warriors shot 45.0%. Dallas also went 18 for 41 from three, and Golden State went 15 for 39."
         ],
         "math": [
-          {"label": "Dallas's extra points from threes (54 to 45)", "value": "+9"},
-          {"label": "Dallas's extra points from free throws (16 to 13)", "value": "+3"},
-          {"label": "Golden State's extra points on twos (60 to 58)", "value": "−2"},
-          {"label": "Final margin", "value": "10"}
+          {
+            "label": "Dallas's extra points from threes (54 to 45)",
+            "value": "+9"
+          },
+          {
+            "label": "Dallas's extra points from free throws (16 to 13)",
+            "value": "+3"
+          },
+          {
+            "label": "Golden State's extra points on twos (60 to 58)",
+            "value": "−2"
+          },
+          {
+            "label": "Final margin",
+            "value": "10"
+          }
         ]
       },
       {
@@ -73,14 +109,33 @@
           "Podziemski's plus-minus, the score difference while he was on the floor, was −5 even with 29 points. The rest of the team could not match him from deep."
         ],
         "stats": [
-          {"value": "29", "label": "Podziemski points"},
-          {"value": "11", "label": "Podziemski assists"},
-          {"value": "7 of 9", "label": "Podziemski threes"}
+          {
+            "value": "29",
+            "label": "Podziemski points"
+          },
+          {
+            "value": "11",
+            "label": "Podziemski assists"
+          },
+          {
+            "value": "7 of 9",
+            "label": "Podziemski threes"
+          }
         ],
         "bars": {
           "rows": [
-            {"label": "Podziemski and Santos", "value": 11, "display": "11 of 15", "color": "var(--GSW)"},
-            {"label": "Everyone else", "value": 4, "display": "4 of 24", "color": "var(--soft)"}
+            {
+              "label": "Podziemski and Santos",
+              "value": 11,
+              "display": "11 of 15",
+              "color": "var(--GSW)"
+            },
+            {
+              "label": "Everyone else",
+              "value": 4,
+              "display": "4 of 24",
+              "color": "var(--soft)"
+            }
           ],
           "note": "Warriors threes made. The rest of the team made about 17% of its threes."
         }
@@ -100,60 +155,107 @@
       }
     ],
     "sources": [
-      {"title": "ESPN: Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry", "url": "http://www.espn.com/nba/recap?gameId=401910171"},
-      {"title": "ESPN: Warriors rest Curry, Green, Horford in loss to Mavericks", "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks"}
+      {
+        "title": "ESPN: Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
+        "url": "http://www.espn.com/nba/recap?gameId=401910171"
+      },
+      {
+        "title": "ESPN: Warriors rest Curry, Green, Horford in loss to Mavericks",
+        "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks"
+      }
     ]
   },
   "story": {
-    "toc": "Flagg turns 20 holding the teen records",
+    "toc": "Las Vegas is getting an NBA team",
     "kicker": "Story of the day",
-    "headline": "Cooper Flagg turns 20 with the best teenage numbers the NBA has seen",
-    "dek": "Flagg's 20th birthday was Monday, and he leaves the teenage years with 96 games, 2,165 points and most of the age group's records. His start has been the talk of NBA podcasts this week. On Tuesday he opened his 20s with 29 points against the Warriors.",
+    "headline": "Las Vegas is getting an NBA team, the league's 31st",
+    "dek": "On Tuesday, NBA team owners voted unanimously, meaning everyone said yes, to add a team in Las Vegas. It will start play in the 2029–30 season. It will be the first brand-new team since Charlotte joined in 2004.",
     "sections": [
       {
-        "heading": "The teenage record book",
-        "paragraphs": [
-          "In 96 games before turning 20, Flagg scored 2,165 points, grabbed 644 rebounds, passed for 516 assists and stole the ball 141 times. His 22.5 points a game is the best scoring average ever for a teenager.",
-          "He also owns the top four scoring games by a teen, led by 51 points against Orlando in April. His last game as a teenager was a 48-point, 8-assist, 7-rebound night in a 128–107 win over Chicago."
-        ],
+        "heading": "What we know, and what we don't",
         "stats": [
-          {"value": "22.5", "label": "Points per game as a teen"},
-          {"value": "51", "label": "Most points by a teen in a game"},
-          {"value": "96", "label": "Games before turning 20"}
+          {
+            "value": "31st",
+            "label": "NBA team"
+          },
+          {
+            "value": "2029–30",
+            "label": "First season"
+          },
+          {
+            "value": "25",
+            "label": "Years after the last new team (2004 to 2029)"
+          }
+        ],
+        "paragraphs": [
+          "The team doesn't have a name yet. The exact spot for its new arena hasn't been announced either. The new owners are a group led by Nancy and Bill Laurie.",
+          "Seattle could be next. The league is still working on a deal there, and a vote is expected in early 2027. If it passes, Seattle would also start in 2029–30, and the NBA would have 32 teams."
         ]
       },
       {
-        "heading": "Flagg vs. LeBron",
+        "heading": "The Blazers were the new team once",
         "paragraphs": [
-          "The comparison everyone makes is LeBron James, who played 12 more games than Flagg as a teenager. James has more career points, assists and steals in those years. Flagg is ahead in points and rebounds per game and in shooting percentage. They are the only two players to score 2,000 points before turning 20, and each has 20 games of 30 or more points.",
-          "The big gap is at 40 points. Only 16 games like that have ever been played by teenagers, and six of them belong to Flagg."
+          "A team added to a league is called an expansion team. Portland was one in 1970, along with the Buffalo Braves and the Cleveland Cavaliers. The Blazers won their very first game, 115–112 over Cleveland, and finished 29–53. That was the best record of the three new teams."
         ],
         "bars": {
           "rows": [
-            {"label": "Cooper Flagg", "value": 6, "display": "6", "color": "var(--acc)"},
-            {"label": "LeBron James", "value": 3, "display": "3", "color": "var(--soft)"},
-            {"label": "All other teens combined", "value": 7, "display": "7", "color": "var(--soft)"}
+            {
+              "label": "Blazers, 1970–71",
+              "value": 29,
+              "display": "29",
+              "color": "var(--POR)"
+            },
+            {
+              "label": "Braves, 1970–71",
+              "value": 22,
+              "display": "22",
+              "color": "var(--soft)"
+            },
+            {
+              "label": "Bobcats, 2004–05",
+              "value": 18,
+              "display": "18",
+              "color": "var(--soft)"
+            },
+            {
+              "label": "Cavaliers, 1970–71",
+              "value": 15,
+              "display": "15",
+              "color": "var(--soft)"
+            }
           ],
-          "note": "Games of 40 or more points by a teenager. 16 in NBA history."
+          "note": "Wins in an expansion team's first season. Each team played 82 games."
         }
       },
       {
-        "heading": "Year two keeps climbing",
+        "heading": "How long until they're good?",
         "paragraphs": [
-          "This season Flagg averages 26.6 points, 6.7 rebounds, 7.7 assists and 2.2 steals. D Magazine reports that only Michael Jordan, in his fifth season, has put up that mix. Flagg's scoring is up almost 6 points a game from his Rookie of the Year season. Dallas is 17–11 and sixth in the West."
-        ],
-        "stats": [
-          {"value": "26.6", "label": "Points per game"},
-          {"value": "7.7", "label": "Assists per game"},
-          {"value": "2.2", "label": "Steals per game"}
+          "New teams usually need time. Portland didn't reach the playoffs until 1977, its seventh season. Then the Blazers won the championship that same year, beating the 76ers 4 games to 2.",
+          "Las Vegas will need players first. New teams usually get some through an expansion draft, where they pick players from the other teams' rosters. The NBA hasn't set the rules for this one yet."
         ]
       }
     ],
     "sources": [
-      {"title": "D Magazine: Flagg, James, Mavericks, teenager", "url": "https://www.dmagazine.com/sports/2026/12/flagg-james-mavericks-teenager-nba/"},
-      {"title": "ABC7 Chicago (AP): In final outing as teenager, Cooper Flagg pours in 48 points", "url": "https://abc7chicago.com/post/final-outing-teenager-cooper-flagg-pours-48-points-mavericks-win/20180737/"},
-      {"title": "NBA.com: Visualizing the Game: Cooper Flagg's historic stats", "url": "https://www.nba.com/news/visualizing-the-game-cooper-flagg-teenage-stats"},
-      {"title": "ESPN: Cooper Flagg has 29 points to lead Mavericks past Warriors", "url": "http://www.espn.com/nba/recap?gameId=401910171"}
+      {
+        "title": "NBA.com: NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+        "url": "https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season"
+      },
+      {
+        "title": "ESPN: NBA owners unanimously approve Las Vegas expansion team",
+        "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+      },
+      {
+        "title": "CBC: NBA awards expansion franchise to Las Vegas",
+        "url": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562"
+      },
+      {
+        "title": "Wikipedia: 1970–71 Portland Trail Blazers season",
+        "url": "https://en.wikipedia.org/wiki/1970%E2%80%9371_Portland_Trail_Blazers_season"
+      },
+      {
+        "title": "Wikipedia: 2004–05 Charlotte Bobcats season",
+        "url": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Charlotte_Bobcats_season"
+      }
     ]
   },
   "stat_lab": [
