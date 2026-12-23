@@ -143,7 +143,8 @@ var COLORS={ATL:['#E03A3E','#C1D32F'],BOS:['#007A33','#BA9653'],BKN:['#000','#ff
   SAC:['#5A2D81','#63727A'],SAS:['#000','#C4CED4'],TOR:['#CE1141','#000'],UTA:['#002B5C','#F9A01B'],WAS:['#002B5C','#E31837']};
 var DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-var facts=null, stories=null, cur=0, pages=[];
+var facts=null, latest=null, stories=null, /* latest: newest stories file; stories: the same, or null if it is not for today's facts */
+  cur=0, pages=[];
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function rich(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');}
@@ -304,8 +305,7 @@ function pNext(){
 
 /* ---------- build + paging ---------- */
 function build(){
-  var fresh=stories&&stories.issue_date===facts.issue_date;
-  if(!fresh)stories=null;
+  stories=latest&&latest.issue_date===facts.issue_date?latest:null;
   var list=[{name:'Cover',toc:'Cover'},{name:'Scores',toc:'Last night\'s scores',fn:pScores}];
   FAVS.forEach(function(a){list.push({name:FULL[a],toc:FULL[a]+(stories&&stories[a]&&stories[a].toc?': '+stories[a].toc:''),fn:function(){return pTeam(a);}});});
   if(stories&&stories.story)list.push({name:'Story of the day',toc:stories.story.toc||stories.story.headline,fn:pStory});
@@ -367,14 +367,22 @@ function swipe(view,deck){
   view.addEventListener('touchcancel',function(){end(false);});
 }
 
-function refresh(force){
+/* When a file can't be fetched (Wi-Fi often isn't back yet right after waking), try again:
+   every 3 s for 30 s, then every 15 s for 10 min. After that the 15-minute check takes over. */
+var run=0,tries=0,timer=null;
+function refresh(){tries=0;check();}
+function check(){
+  var me=++run;clearTimeout(timer);
   get('data/facts.json',function(f){
+    if(me!==run)return;
     get('data/stories.json',function(s){
+      if(me!==run)return;
       var changed=false;
       if(f&&(!facts||f.generated!==facts.generated)){facts=f;store('mbs-facts',f);changed=true;}
-      if(s&&(!stories||JSON.stringify(s)!==JSON.stringify(stories))){stories=s;store('mbs-stories',s);changed=true;}
+      if(s&&JSON.stringify(s)!==JSON.stringify(latest)){latest=s;store('mbs-stories',s);changed=true;}
+      if((!f||!s)&&tries<50){tries++;timer=setTimeout(function(){if(!document.hidden)check();},tries<=10?3000:15000);}
       if(!facts){document.getElementById('deck').innerHTML='<section class="page"><div class="msg">Can\'t reach today\'s paper. Check the Wi-Fi.</div></section>';return;}
-      if(changed||force)build();
+      if(changed)build();
     });
   });
 }
@@ -384,13 +392,14 @@ document.getElementById('prev').addEventListener('click',function(){go(cur-1);})
 document.getElementById('next').addEventListener('click',function(){go(cur+1);});
 document.addEventListener('keydown',function(e){if(e.keyCode===39)go(cur+1);if(e.keyCode===37)go(cur-1);});
 document.addEventListener('click',function(e){var b=e.target;if(b&&b.className==='reveal'){var a=document.getElementById(b.getAttribute('data-a'));if(a){a.className='ans open';b.style.display='none';}}});
-document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh(false);});
-window.addEventListener('pageshow',function(){refresh(false);});
-setInterval(function(){refresh(false);},15*60*1000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh();});
+window.addEventListener('pageshow',refresh);
+window.addEventListener('online',refresh);
+setInterval(function(){refresh();},15*60*1000);
 
-facts=load('mbs-facts');stories=load('mbs-stories');
+facts=load('mbs-facts');latest=load('mbs-stories');
 if(facts)build();
-refresh(!facts);
+refresh();
 })();
 </script>
 </body>
