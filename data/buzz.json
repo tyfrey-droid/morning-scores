@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:43:07+00:00",
+ "generated": "2026-12-23T19:16:34+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -71,6 +71,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "Bucks Fire Horst & Las Vegas Expansion Team Plan",
+     "published": "2026-12-23T17:25:08+00:00",
+     "notes": "Milwaukee Bucks face a franchise-altering crossroads as longtime GM Jon Horst is dismissed following a suspension tied to a Gary Trent Jr. deal. Wes Goldberg, Matt Moore and Haize discuss what’s next for the Bucks amid dead cap money, lost draft control, and an aging core? The conversation focused on the team’s struggles to replenish young talent after their championship run, the risks of aggressively retaining Giannis Antetokounmpo, and whether rebuilding around prospects like Ryan Rollins or Braden Burries is realistic with the current CBA. Meanwhile, the NBA’s Las Vegas expansion gains official momentum, sparking debate on how to construct a team from scratch. One concept discussed was wh"
+    },
+    {
      "title": "Game Night: Cooper Flagg's Big Night | Encouraging Pistons Win | NBA Expansion is Official!",
      "published": "2026-12-23T06:40:35+00:00",
      "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and John Karalis (Locked On Celtics) react to Cooper Flagg’s big night as the Dallas Mavericks take down the Golden State Warriors to win their fifth game in their last six tries. The guys also talk about the Washington Wizards notching an encouraging win over the Toronto Raptors and the Detroit Pistons holding off the Oklahoma City Thunder. Later, the guys give their takes on the Milwaukee Bucks firing general manager Jon Horst and the NBA officially granting an expansion team to Las Vegas."
@@ -84,11 +89,6 @@
      "title": "GAME NIGHT: The Philadelphia 76ers Are CRUMBLING and LeBron James Can't Stop It",
      "published": "2026-12-22T12:29:26+00:00",
      "notes": "Andy Kamenetzky & Abdullah Ayubi break down the Philadelphia 76ers' fifth loss in six games and debate whether trading VJ Edgecombe for another star would be a mistake. The hosts dig into Luka Dončić's 39 points in the Los Angeles Lakers' one-point win over the Indiana Pacers and how quickly this Lakers roster has come together. They look at Devin Booker's 40-point night in the Phoenix Suns' fifth straight win, and how long the Minnesota Timberwolves can hold on without Anthony Edwards. The conversation shifts to Aaron Gordon's rough reunion with the Denver Nuggets and what trade value he has left for the LA Clippers. Andy and Abdullah also discuss the defending champion New York Knicks' sli"
-    },
-    {
-     "title": "Did the NBA Go TOO FAR Crushing Milwaukee Bucks Over Gary Trent Jr. Deal?",
-     "published": "2026-12-21T18:09:30+00:00",
-     "notes": "NBA drops the hammer on the Milwaukee Bucks with a massive $15 million fine and the loss of two first-round picks for salary cap circumvention involving Gary Trent Jr.—but was the punishment too severe for such a move?"
     }
    ]
   },
@@ -127,6 +127,11 @@
    "group": "GSW",
    "show": "Locked On Warriors – Daily Podcast On The Golden State Warriors",
    "episodes": [
+    {
+     "title": "Dallas Mavericks Lights Out Shooting Defeats Warriors Unique Gameplan",
+     "published": "2026-12-23T17:06:57+00:00",
+     "notes": "The Golden State Warriors went with a box and 1 defense on Cooper Flagg, which actually neutralized him for a portion of the first half. Unfortunately, the defense completely backfired as Dallas had their best three-point shooting game of the season, and the Mavericks comfortably coasted past the Warriors at Chase Center."
+    },
     {
      "title": "Golden State Warriors Host Cooper Flagg, Will Steph Curry Play?",
      "published": "2026-12-22T19:23:37+00:00",
