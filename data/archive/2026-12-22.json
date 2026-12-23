@@ -62,7 +62,7 @@
    "work": ["Curry on Sunday: 31 ÷ 16 = about **1.9**", "Avdija on Monday: 12 ÷ 20 = **0.6**", "Curry got about three times as much out of each shot."],
    "try_it": {"question": "Lendeborg scored 26 on 16 shots. How many points per shot?", "answer": "26 ÷ 16 = about **1.6** points per shot. Not quite Curry, but very good."}},
   {"title": "Shooting percentage", "formula": "Made ÷ Tried × 100 = Percent",
-   "work": ["Blazers' threes Monday: 10 ÷ 43 = 0.23 → **23%**", "Nets' threes: 17 ÷ 40 = 0.425 → **42.5%**"],
+   "work": ["Blazers' threes Monday: 10 ÷ 43 = 0.23 → **23%**", "Nets' threes: 17 ÷ 41 = 0.415 → **41.5%**"],
    "try_it": {"question": "Klay went 4 for 4 from three last night. What was his percentage?", "answer": "4 ÷ 4 = 1 → **100%**. A perfect night."}},
   {"title": "Games behind, in four steps", "intro": "How far are the Blazers (17–12) from first-place San Antonio (25–6)?",
    "steps": ["Wins apart: 25 − 17 = **8**", "Losses apart: 12 − 6 = **6**", "Add them: 8 + 6 = **14**", "Cut it in half: 14 ÷ 2 = **7 games behind**"]}

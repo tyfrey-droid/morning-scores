@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Fetch NBA "buzz" for the daily writer: recent podcast episodes and social posts.
+"""Fetch NBA "buzz" for the daily writer: recent podcast episodes.
 
 Writes data/buzz.json. Never fails the workflow: problems go in "errors".
 Sources:
   - Podcasts: feed URL found through Apple's public podcast search, then the
     show's RSS feed. Keeps episodes from the last 3 days (title + show notes).
-  - Bluesky: public search for top posts about the league and the two teams.
-Reddit and X are not used (not accessible to this project).
+Reddit, X and Bluesky search are not used (not accessible to this project).
 """
 import html, json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -29,13 +28,11 @@ PODCASTS = [
     ("nba", "Locked On NBA", ["locked on nba"]),
     ("POR", "Locked On Blazers", ["locked on blazers"]),
     ("POR", "Blazer's Edge podcast", ["blazer"]),
-    ("POR", "Rip City Report", ["rip city"]),
     ("GSW", "Locked On Warriors", ["locked on warriors"]),
     ("GSW", "Dubs Talk", ["dubs talk"]),
     ("GSW", "Warriors Plus Minus", ["warriors plus minus"]),
     ("GSW", "The TK Show", ["tk show"]),
 ]
-BSKY = [("nba", "NBA"), ("POR", "Blazers"), ("GSW", "Warriors")]
 
 
 def get(url, raw=False):
@@ -86,39 +83,14 @@ def podcasts():
     return out
 
 
-def bluesky():
-    out = []
-    for group, q in BSKY:
-        try:
-            p = urllib.parse.urlencode({"q": q, "sort": "top", "limit": 40, "lang": "en",
-                                        "since": SINCE.strftime("%Y-%m-%dT%H:%M:%SZ")})
-            d = get("https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?" + p)
-            posts = []
-            for it in d.get("posts", []):
-                rec = it.get("record") or {}
-                likes = it.get("likeCount", 0) or 0
-                if likes < 15:
-                    continue
-                a = it.get("author") or {}
-                posts.append({"author": a.get("displayName") or a.get("handle"), "handle": a.get("handle"),
-                              "text": clean(rec.get("text"), 400), "likes": likes,
-                              "reposts": it.get("repostCount", 0), "created": rec.get("createdAt")})
-            posts.sort(key=lambda x: -x["likes"])
-            out.append({"group": group, "query": q, "posts": posts[:15]})
-        except Exception as e:
-            errors.append("bluesky %s: %s" % (q, e))
-    return out
-
-
 def main():
     buzz = {"generated": NOW.isoformat(timespec="seconds"), "window_days": 3,
-            "podcasts": podcasts(), "bluesky": bluesky(), "errors": errors}
+            "podcasts": podcasts(), "errors": errors}
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     with open(os.path.join(ROOT, "data", "buzz.json"), "w") as f:
         json.dump(buzz, f, indent=1, ensure_ascii=False)
     n = sum(len(p["episodes"]) for p in buzz["podcasts"])
-    m = sum(len(b["posts"]) for b in buzz["bluesky"])
-    print("buzz: %d shows, %d episodes, %d social posts, %d errors" % (len(buzz["podcasts"]), n, m, len(errors)))
+    print("buzz: %d shows, %d episodes, %d errors" % (len(buzz["podcasts"]), n, len(errors)))
     for e in errors:
         print("  ERROR", e)
 

@@ -27,9 +27,18 @@ If facts are still not from today after 12 minutes, send the owner one line with
 
 ### 2. Read what you have
 - `facts.json`: `games` (last night), `favs.POR` and `favs.GSW` (`played`, `game` box score, `record`, `rank`, `last`, `next`), `standings`, `schedule`, `news` (ESPN headlines for the league and each team).
+- `buzz.json`: episodes from the last 3 days of the main NBA podcasts (The Lowe Post, The Hoop Collective, The Bill Simmons Podcast, The Ringer NBA Show, Dunc'd On, Locked On NBA) and the team shows (Locked On Blazers, Blazer's Edge, Locked On Warriors, Dubs Talk, Warriors Plus Minus, The TK Show). Titles and show notes are the best signal of which storylines people are talking about.
 - The last 7 files in `data/archive/`: do not repeat a story, angle, stat lab example or number of the day used in the last week unless there is genuinely new news.
 
-### 3. Pick the three articles
+### 3. Find the storylines
+Before picking, spend real effort on what fans and insiders are talking about:
+- **Podcasts** (`buzz.json`): which topics come up across several shows? Which are on the team shows? A topic on three or more shows is a big storyline.
+- **Insiders on X**: you can't open X. Use outlets that report insiders' posts instead: ESPN NBA news and team pages (Shams Charania, Brian Windhorst), The Athletic, Yahoo Sports (Jake Fischer), Bleacher Report, NBA.com news.
+- **Fan conversation**: you can't open Reddit. Use the team blogs instead: Blazer's Edge (https://www.blazersedge.com) and Golden State of Mind (https://www.goldenstateofmind.com), plus the Locked On team shows' episode titles.
+- Don't try other ways into Reddit or X (mirrors, caches, proxies, shell requests). If a site is blocked, move on.
+- Podcast notes and fan posts are opinions and leads, not facts. Check every fact in reporting you fetched before you use it. You may say a storyline "has been the talk of NBA podcasts this week", but don't quote show notes.
+
+### 4. Pick the three articles
 There are exactly three articles every day.
 
 **Blazers page (`POR`) and Warriors page (`GSW`)**
@@ -46,7 +55,7 @@ There are exactly three articles every day.
 
 **Never cover:** off-court business or legal stories (salary-cap penalties, investigations, lawsuits, contract disputes), gambling, arrests or crime, personal scandals, or anything not right for a kid. Describe injuries simply, without graphic detail.
 
-### 4. Write
+### 5. Write
 
 **Voice**
 - A real sports page, not a kids' version. Reading level is 6th–7th grade: short paragraphs, plain words, real numbers.
@@ -77,7 +86,7 @@ There are exactly three articles every day.
 - Use numbers from today's games or stories. Good topics: points per shot, shooting percentage, games behind (four steps), per-game averages, how many points from threes (made × 3), how many more needed for a milestone.
 - At least one item has a `try_it` question with the answer worked out in one line. Check every answer in Python.
 
-### 5. Save, check, publish
+### 6. Save, check, publish
 ```
 python3 scripts/check_stories.py     # fix every problem it lists, then run again until it prints OK
 cp data/stories.json data/archive/$TODAY.json
@@ -87,7 +96,7 @@ git push origin claude/live || (git pull --rebase && git push origin claude/live
 ```
 Only ever push to `claude/live`. Don't touch other files.
 
-### 6. Finish
+### 7. Finish
 - Do not message the owner on a normal day.
 - If anything failed, or you had to skip a page, send one short SendUserMessage saying what and why.
 - Final summary: the three headlines, the sources used, and any problems.
