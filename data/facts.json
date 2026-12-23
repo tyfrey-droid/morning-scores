@@ -1,0 +1,977 @@
+{
+ "generated": "2026-12-22T13:40:00+00:00",
+ "issue_date": "2026-12-22",
+ "games_date": "2026-12-21",
+ "games": [
+  {
+   "id": "CHAPHI",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "CHA",
+    "name": "Hornets",
+    "score": 107,
+    "winner": true,
+    "record": ""
+   },
+   "away": {
+    "abbr": "PHI",
+    "name": "76ers",
+    "score": 96,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "ORLSAC",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "ORL",
+    "name": "Magic",
+    "score": 136,
+    "winner": true,
+    "record": ""
+   },
+   "away": {
+    "abbr": "SAC",
+    "name": "Kings",
+    "score": 103,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "CLENYK",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "score": 107,
+    "winner": true,
+    "record": ""
+   },
+   "away": {
+    "abbr": "NYK",
+    "name": "Knicks",
+    "score": 100,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "MIACHI",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "MIA",
+    "name": "Heat",
+    "score": 128,
+    "winner": true,
+    "record": ""
+   },
+   "away": {
+    "abbr": "CHI",
+    "name": "Bulls",
+    "score": 122,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "BKNPOR",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "BKN",
+    "name": "Nets",
+    "score": 112,
+    "winner": true,
+    "record": ""
+   },
+   "away": {
+    "abbr": "POR",
+    "name": "Blazers",
+    "score": 95,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "MINPHX",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "score": 113,
+    "winner": false,
+    "record": ""
+   },
+   "away": {
+    "abbr": "PHX",
+    "name": "Suns",
+    "score": 119,
+    "winner": true,
+    "record": ""
+   }
+  },
+  {
+   "id": "NOPMEM",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "NOP",
+    "name": "Pelicans",
+    "score": 90,
+    "winner": false,
+    "record": ""
+   },
+   "away": {
+    "abbr": "MEM",
+    "name": "Grizzlies",
+    "score": 102,
+    "winner": true,
+    "record": ""
+   }
+  },
+  {
+   "id": "SASMIL",
+   "state": "post",
+   "completed": true,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "SAS",
+    "name": "Spurs",
+    "score": 118,
+    "winner": true,
+    "record": ""
+   },
+   "away": {
+    "abbr": "MIL",
+    "name": "Bucks",
+    "score": 103,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "LALIND",
+   "state": "in",
+   "completed": false,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "LAL",
+    "name": "Lakers",
+    "score": 55,
+    "winner": false,
+    "record": ""
+   },
+   "away": {
+    "abbr": "IND",
+    "name": "Pacers",
+    "score": 55,
+    "winner": false,
+    "record": ""
+   }
+  },
+  {
+   "id": "LACDEN",
+   "state": "in",
+   "completed": false,
+   "time": "",
+   "date": "2026-12-21",
+   "home": {
+    "abbr": "LAC",
+    "name": "Clippers",
+    "score": 40,
+    "winner": false,
+    "record": ""
+   },
+   "away": {
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "score": 50,
+    "winner": false,
+    "record": ""
+   }
+  }
+ ],
+ "favs": {
+  "POR": {
+   "played": true,
+   "game": {
+    "id": "BKNPOR",
+    "teams": {
+     "POR": {
+      "abbr": "POR",
+      "name": "Blazers",
+      "home": false,
+      "score": 95,
+      "winner": false,
+      "quarters": [
+       26,
+       23,
+       26,
+       20
+      ],
+      "stats": {
+       "fg": "36-94",
+       "three": "10-43",
+       "ft": "13-25",
+       "paint": "50"
+      }
+     },
+     "BKN": {
+      "abbr": "BKN",
+      "name": "Nets",
+      "home": true,
+      "score": 112,
+      "winner": true,
+      "quarters": [
+       32,
+       31,
+       33,
+       16
+      ],
+      "stats": {
+       "fg": "33-79",
+       "three": "17-40",
+       "ft": "29-32",
+       "paint": "28"
+      }
+     }
+    },
+    "players": {
+     "POR": [
+      {
+       "name": "Jrue Holiday",
+       "min": 28,
+       "pts": 14,
+       "reb": 3,
+       "ast": 6,
+       "stl": 5,
+       "blk": 1,
+       "fg": "5-13",
+       "three": "3-9",
+       "ft": "",
+       "pm": -9,
+       "starter": false
+      },
+      {
+       "name": "Donovan Clingan",
+       "min": 21,
+       "pts": 13,
+       "reb": 8,
+       "ast": 0,
+       "stl": 1,
+       "blk": 1,
+       "fg": "5-6",
+       "three": "0-0",
+       "ft": "",
+       "pm": -7,
+       "starter": false
+      },
+      {
+       "name": "Toumani Camara",
+       "min": 31,
+       "pts": 13,
+       "reb": 5,
+       "ast": 1,
+       "stl": 0,
+       "blk": 0,
+       "fg": "4-10",
+       "three": "3-7",
+       "ft": "",
+       "pm": -12,
+       "starter": false
+      },
+      {
+       "name": "Deni Avdija",
+       "min": 32,
+       "pts": 12,
+       "reb": 6,
+       "ast": 6,
+       "stl": 1,
+       "blk": 0,
+       "fg": "5-20",
+       "three": "0-8",
+       "ft": "",
+       "pm": -13,
+       "starter": false
+      },
+      {
+       "name": "Ja Morant",
+       "min": 17,
+       "pts": 11,
+       "reb": 1,
+       "ast": 5,
+       "stl": 0,
+       "blk": 0,
+       "fg": "5-10",
+       "three": "1-2",
+       "ft": "",
+       "pm": -6,
+       "starter": false
+      },
+      {
+       "name": "Scoot Henderson",
+       "min": 32,
+       "pts": 11,
+       "reb": 3,
+       "ast": 0,
+       "stl": 2,
+       "blk": 0,
+       "fg": "4-14",
+       "three": "3-9",
+       "ft": "",
+       "pm": -11,
+       "starter": false
+      },
+      {
+       "name": "Jayson Kent",
+       "min": 21,
+       "pts": 4,
+       "reb": 3,
+       "ast": 0,
+       "stl": 1,
+       "blk": 0,
+       "fg": "2-6",
+       "three": "0-3",
+       "ft": "",
+       "pm": -10,
+       "starter": false
+      },
+      {
+       "name": "Branden Carlson",
+       "min": 11,
+       "pts": 4,
+       "reb": 2,
+       "ast": 1,
+       "stl": 0,
+       "blk": 0,
+       "fg": "1-2",
+       "three": "0-0",
+       "ft": "",
+       "pm": -4,
+       "starter": false
+      },
+      {
+       "name": "Robert Williams III",
+       "min": 9,
+       "pts": 4,
+       "reb": 3,
+       "ast": 0,
+       "stl": 0,
+       "blk": 0,
+       "fg": "2-3",
+       "three": "0-0",
+       "ft": "",
+       "pm": -8,
+       "starter": false
+      },
+      {
+       "name": "Hansen Yang",
+       "min": 6,
+       "pts": 4,
+       "reb": 2,
+       "ast": 2,
+       "stl": 0,
+       "blk": 0,
+       "fg": "2-3",
+       "three": "0-1",
+       "ft": "",
+       "pm": 3,
+       "starter": false
+      },
+      {
+       "name": "Micah Potter",
+       "min": 6,
+       "pts": 4,
+       "reb": 2,
+       "ast": 0,
+       "stl": 0,
+       "blk": 0,
+       "fg": "1-1",
+       "three": "0-0",
+       "ft": "",
+       "pm": 3,
+       "starter": false
+      },
+      {
+       "name": "Sidy Cissoko",
+       "min": 24,
+       "pts": 1,
+       "reb": 1,
+       "ast": 2,
+       "stl": 1,
+       "blk": 1,
+       "fg": "0-6",
+       "three": "0-4",
+       "ft": "",
+       "pm": -11,
+       "starter": false
+      }
+     ]
+    }
+   },
+   "record": "17-12",
+   "rank": 7,
+   "last": {
+    "date": "2026-12-21",
+    "home": false,
+    "opp": "BKN",
+    "opp_name": "Nets",
+    "won": false,
+    "score": 95,
+    "opp_score": 112
+   },
+   "next": {
+    "date": "2026-12-23",
+    "time": "4:30 PT",
+    "home": false,
+    "opp": "BOS",
+    "opp_name": "Celtics"
+   }
+  },
+  "GSW": {
+   "played": false,
+   "game": null,
+   "record": "15-13",
+   "rank": 10,
+   "last": {
+    "date": "2026-12-20",
+    "home": false,
+    "opp": "MIL",
+    "opp_name": "Bucks",
+    "won": true,
+    "score": 116,
+    "opp_score": 101
+   },
+   "next": {
+    "date": "2026-12-22",
+    "time": "7:30 PT",
+    "home": true,
+    "opp": "DAL",
+    "opp_name": "Mavericks"
+   }
+  }
+ },
+ "standings": {
+  "West": [
+   {
+    "abbr": "SAS",
+    "name": "Spurs",
+    "w": 25,
+    "l": 6,
+    "rank": 1,
+    "seed": 1,
+    "gb": 0.0
+   },
+   {
+    "abbr": "LAL",
+    "name": "Lakers",
+    "w": 22,
+    "l": 6,
+    "rank": 2,
+    "seed": 2,
+    "gb": 1.5
+   },
+   {
+    "abbr": "HOU",
+    "name": "Rockets",
+    "w": 21,
+    "l": 8,
+    "rank": 3,
+    "seed": 3,
+    "gb": 3.0
+   },
+   {
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "w": 20,
+    "l": 10,
+    "rank": 4,
+    "seed": 4,
+    "gb": 4.5
+   },
+   {
+    "abbr": "MEM",
+    "name": "Grizzlies",
+    "w": 20,
+    "l": 11,
+    "rank": 5,
+    "seed": 5,
+    "gb": 5.0
+   },
+   {
+    "abbr": "DAL",
+    "name": "Mavericks",
+    "w": 16,
+    "l": 11,
+    "rank": 6,
+    "seed": 6,
+    "gb": 7.0
+   },
+   {
+    "abbr": "POR",
+    "name": "Blazers",
+    "w": 17,
+    "l": 12,
+    "rank": 7,
+    "seed": 7,
+    "gb": 7.0
+   },
+   {
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "w": 14,
+    "l": 12,
+    "rank": 8,
+    "seed": 8,
+    "gb": 8.5
+   },
+   {
+    "abbr": "OKC",
+    "name": "Thunder",
+    "w": 15,
+    "l": 13,
+    "rank": 9,
+    "seed": 9,
+    "gb": 8.5
+   },
+   {
+    "abbr": "GSW",
+    "name": "Warriors",
+    "w": 15,
+    "l": 13,
+    "rank": 10,
+    "seed": 10,
+    "gb": 8.5
+   },
+   {
+    "abbr": "PHX",
+    "name": "Suns",
+    "w": 15,
+    "l": 14,
+    "rank": 11,
+    "seed": 11,
+    "gb": 9.0
+   },
+   {
+    "abbr": "NOP",
+    "name": "Pelicans",
+    "w": 8,
+    "l": 23,
+    "rank": 12,
+    "seed": 12,
+    "gb": 17.0
+   },
+   {
+    "abbr": "UTA",
+    "name": "Jazz",
+    "w": 7,
+    "l": 23,
+    "rank": 13,
+    "seed": 13,
+    "gb": 17.5
+   },
+   {
+    "abbr": "LAC",
+    "name": "Clippers",
+    "w": 5,
+    "l": 22,
+    "rank": 14,
+    "seed": 14,
+    "gb": 18.0
+   },
+   {
+    "abbr": "SAC",
+    "name": "Kings",
+    "w": 4,
+    "l": 24,
+    "rank": 15,
+    "seed": 15,
+    "gb": 19.5
+   }
+  ],
+  "East": [
+   {
+    "abbr": "BOS",
+    "name": "Celtics",
+    "w": 21,
+    "l": 8,
+    "rank": 1,
+    "seed": 1,
+    "gb": 0.0
+   },
+   {
+    "abbr": "MIA",
+    "name": "Heat",
+    "w": 20,
+    "l": 9,
+    "rank": 2,
+    "seed": 2,
+    "gb": 1.0
+   },
+   {
+    "abbr": "PHI",
+    "name": "76ers",
+    "w": 19,
+    "l": 10,
+    "rank": 3,
+    "seed": 3,
+    "gb": 2.0
+   },
+   {
+    "abbr": "ATL",
+    "name": "Hawks",
+    "w": 17,
+    "l": 11,
+    "rank": 4,
+    "seed": 4,
+    "gb": 3.5
+   },
+   {
+    "abbr": "DET",
+    "name": "Pistons",
+    "w": 16,
+    "l": 12,
+    "rank": 5,
+    "seed": 5,
+    "gb": 4.5
+   },
+   {
+    "abbr": "ORL",
+    "name": "Magic",
+    "w": 15,
+    "l": 13,
+    "rank": 6,
+    "seed": 6,
+    "gb": 5.5
+   },
+   {
+    "abbr": "NYK",
+    "name": "Knicks",
+    "w": 15,
+    "l": 14,
+    "rank": 7,
+    "seed": 7,
+    "gb": 6.0
+   },
+   {
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "w": 13,
+    "l": 17,
+    "rank": 8,
+    "seed": 8,
+    "gb": 8.5
+   },
+   {
+    "abbr": "TOR",
+    "name": "Raptors",
+    "w": 12,
+    "l": 16,
+    "rank": 9,
+    "seed": 9,
+    "gb": 8.5
+   },
+   {
+    "abbr": "IND",
+    "name": "Pacers",
+    "w": 12,
+    "l": 16,
+    "rank": 10,
+    "seed": 10,
+    "gb": 8.5
+   },
+   {
+    "abbr": "CHI",
+    "name": "Bulls",
+    "w": 12,
+    "l": 17,
+    "rank": 11,
+    "seed": 11,
+    "gb": 9.0
+   },
+   {
+    "abbr": "BKN",
+    "name": "Nets",
+    "w": 11,
+    "l": 18,
+    "rank": 12,
+    "seed": 12,
+    "gb": 10.0
+   },
+   {
+    "abbr": "CHA",
+    "name": "Hornets",
+    "w": 10,
+    "l": 18,
+    "rank": 13,
+    "seed": 13,
+    "gb": 10.5
+   },
+   {
+    "abbr": "WAS",
+    "name": "Wizards",
+    "w": 10,
+    "l": 19,
+    "rank": 14,
+    "seed": 14,
+    "gb": 11.0
+   },
+   {
+    "abbr": "MIL",
+    "name": "Bucks",
+    "w": 5,
+    "l": 26,
+    "rank": 15,
+    "seed": 15,
+    "gb": 17.0
+   }
+  ]
+ },
+ "schedule": [
+  {
+   "date": "2026-12-22",
+   "games": [
+    {
+     "id": "WASTOR",
+     "state": "pre",
+     "completed": false,
+     "time": "4:00 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "WAS",
+      "name": "Wizards",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "TOR",
+      "name": "Raptors",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "OKCDET",
+     "state": "pre",
+     "completed": false,
+     "time": "5:00 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "OKC",
+      "name": "Thunder",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "DET",
+      "name": "Pistons",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "GSWDAL",
+     "state": "pre",
+     "completed": false,
+     "time": "7:30 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "GSW",
+      "name": "Warriors",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "DAL",
+      "name": "Mavericks",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "games": [
+    {
+     "id": "BOSPOR",
+     "state": "pre",
+     "completed": false,
+     "time": "4:30 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "POR",
+      "name": "Blazers",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "NYKUTA",
+     "state": "pre",
+     "completed": false,
+     "time": "4:30 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "NYK",
+      "name": "Knicks",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "UTA",
+      "name": "Jazz",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "PHIHOU",
+     "state": "pre",
+     "completed": false,
+     "time": "4:30 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "PHI",
+      "name": "76ers",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "HOU",
+      "name": "Rockets",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "BKNSAS",
+     "state": "pre",
+     "completed": false,
+     "time": "4:30 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "BKN",
+      "name": "Nets",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "SAS",
+      "name": "Spurs",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "NOPOKC",
+     "state": "pre",
+     "completed": false,
+     "time": "5:00 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "NOP",
+      "name": "Pelicans",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "OKC",
+      "name": "Thunder",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "LALDEN",
+     "state": "pre",
+     "completed": false,
+     "time": "7:00 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "LAL",
+      "name": "Lakers",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "DEN",
+      "name": "Nuggets",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    },
+    {
+     "id": "LACGSW",
+     "state": "pre",
+     "completed": false,
+     "time": "7:30 PT",
+     "date": "2026-12-21",
+     "home": {
+      "abbr": "LAC",
+      "name": "Clippers",
+      "score": null,
+      "winner": false,
+      "record": ""
+     },
+     "away": {
+      "abbr": "GSW",
+      "name": "Warriors",
+      "score": null,
+      "winner": false,
+      "record": ""
+     }
+    }
+   ]
+  }
+ ],
+ "news": {},
+ "errors": []
+}

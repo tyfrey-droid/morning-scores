@@ -1,0 +1,49 @@
+name: Fetch facts
+
+# Pulls last night's scores, box scores, standings, schedule and headlines
+# into data/facts.json. Runs early each morning, and on demand (the 6 a.m.
+# writer task also starts it if the facts are not from today yet).
+on:
+  schedule:
+    - cron: "40 12 * * *"   # 4:40 a.m. PST / 5:40 a.m. PDT
+  workflow_dispatch:
+    inputs:
+      raw:
+        description: "Also commit raw API responses (debug)"
+        type: boolean
+        default: false
+      date:
+        description: "Issue date YYYY-MM-DD (blank = today, Pacific)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch
+        run: |
+          ARGS=""
+          if [ "${{ inputs.raw }}" = "true" ]; then ARGS="$ARGS --raw"; fi
+          if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
+          python3 scripts/fetch_facts.py $ARGS
+      - name: Commit
+        run: |
+          git config user.name "morning-box-score bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/facts.json
+          if [ -d data/raw ]; then git add data/raw; fi
+          git diff --cached --quiet && exit 0
+          git commit -m "Facts for $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

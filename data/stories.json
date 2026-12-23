@@ -1,0 +1,70 @@
+{
+ "issue_date": "2026-12-22",
+ "number_of_day": {"value": "3,000", "text": "Career three-pointers for Klay Thompson after last night. Only two other players in NBA history have made that many."},
+ "POR": {
+  "kind": "recap",
+  "toc": "the 17-point math",
+  "kicker": "Blazers · Mon at Brooklyn",
+  "headline": "Nets 112, Blazers 95: the 17-point math",
+  "dek": "Portland actually won the battle near the basket, 50 points to 28. But Brooklyn made seven more threes and sixteen more free throws, and that was the game. The Nets led by as many as 24.",
+  "sections": [
+   {"heading": "Where the 17 points came from", "math": [
+     {"label": "Brooklyn's extra points from threes (51 to 30)", "value": "+21"},
+     {"label": "Brooklyn's extra points at the free-throw line (29 to 13)", "value": "+16"},
+     {"label": "Brooklyn's extra mid-range points (4 to 2)", "value": "+2"},
+     {"label": "Portland's extra points in the paint (50 to 28)", "value": "−22"},
+     {"label": "Final margin", "value": "17"}]},
+   {"heading": "Around the Blazers", "paragraphs": [
+     "Two nights earlier Portland won 119–108 in Charlotte, so the road trip is 1–1. At 17–12 they're 7th in the West, a play-in spot, just behind Dallas (16–11). Jrue Holiday's 5 steals were the most by anyone in the game.",
+     "Next stop is Boston, the NBA Cup champions and the East's best team at 21–8."]}
+  ]
+ },
+ "GSW": {
+  "kind": "feature",
+  "toc": "the rookie in the record books",
+  "kicker": "Warriors · No game Monday",
+  "headline": "The rookie putting up numbers like a Hall of Famer",
+  "dek": "Yaxel Lendeborg, the No. 11 pick in last summer's draft, scored 26 on Sunday in Milwaukee. He and Steph Curry combined for 57 of the Warriors' 116 points. Lendeborg's first two months already have him in the record books.",
+  "sections": [
+   {"stats": [{"value": "19.3", "label": "Points per game through his first 20"}, {"value": "7.4", "label": "Rebounds per game"}, {"value": "37", "label": "Career high, vs the Clippers on Nov. 1"}]},
+   {"heading": "Most points by a Warriors rookie in his first 20 games", "bars": {"rows": [
+     {"label": "Wilt Chamberlain (1959)", "value": 715, "display": "715", "color": "var(--GSW)"},
+     {"label": "Joe Fulks (1946)", "value": 441, "display": "441", "color": "var(--GSW)"},
+     {"label": "Yaxel Lendeborg (2026)", "value": 386, "display": "386", "color": "var(--gold)"}],
+     "note": "Wilt's 715 is about 36 points a game. That's still the record, 67 years later."}},
+   {"heading": "A club with six Hall of Famers", "paragraphs": [
+     "Only eight players in NBA history have started their careers with at least 380 points, 140 rebounds and 70 assists in their first 20 games. Lendeborg is one. Six of the other seven are in the Hall of Fame: Julius Erving, Larry Bird, Oscar Robertson, Kareem Abdul-Jabbar, George McGinnis and Connie Hawkins.",
+     "He was also named the West's first Rookie of the Month this season, the first Warriors rookie to win it since Curry in 2009–10. He says passing is his favorite part of the game."]},
+   {"heading": "Tonight's matchup", "paragraphs": [
+     "Dallas brings Cooper Flagg, who scored 48 on Saturday. That was his fourth 40-point game as a teenager, the most by any teen in NBA history. Watch Lendeborg and Flagg, two of the best young forwards in the league, on the same floor."]}
+  ]
+ },
+ "story": {
+  "toc": "Klay joins the 3,000 club",
+  "kicker": "Story of the day",
+  "headline": "Klay Thompson joins the 3,000 club",
+  "dek": "Klay hit a three with 2:07 left in Miami's 128–122 win over Chicago last night. It was the 3,000th of his career. He went 4-for-4 from deep and scored 18.",
+  "sections": [
+   {"heading": "The only three players ever to make 3,000 threes", "bars": {"rows": [
+     {"label": "Stephen Curry", "value": 4325, "display": "4,325", "color": "var(--GSW)"},
+     {"label": "James Harden", "value": 3470, "display": "3,470", "color": "var(--soft)"},
+     {"label": "Klay Thompson", "value": 3000, "display": "3,000", "color": "var(--acc)"}]}},
+   {"stats": [{"value": "9,000", "label": "Points from those threes (3,000 × 3)"}, {"value": "28", "label": "Games it took him to make 100 threes this season"}, {"value": "14", "label": "His NBA record for threes in one game"}]},
+   {"heading": "Why it matters to Warriors fans", "paragraphs": [
+     "Curry and Thompson were the \"Splash Brothers.\" They played 11 seasons together in Golden State and won four championships. Now the two greatest shooting teammates ever are both in the 3,000 club.",
+     "Klay is in his 14th season. He missed two full years earlier in his career with a torn ACL and then a torn Achilles, and came back both times."]}
+  ],
+  "sources": [{"title": "NBA.com: Klay Thompson hits career 3-pointer No. 3,000", "url": "https://www.nba.com/news/klay-thompson-3000-career-3-pointers"}]
+ },
+ "stat_lab": [
+  {"title": "Points per shot", "intro": "Scoring 30 points sounds great. But how many shots did it take? Divide points by shots to see who made the most of their chances.",
+   "formula": "Points ÷ Shots = Points per shot",
+   "work": ["Curry on Sunday: 31 ÷ 16 = about **1.9**", "Avdija on Monday: 12 ÷ 20 = **0.6**", "Curry got about three times as much out of each shot."],
+   "try_it": {"question": "Lendeborg scored 26 on 16 shots. How many points per shot?", "answer": "26 ÷ 16 = about **1.6** points per shot. Not quite Curry, but very good."}},
+  {"title": "Shooting percentage", "formula": "Made ÷ Tried × 100 = Percent",
+   "work": ["Blazers' threes Monday: 10 ÷ 43 = 0.23 → **23%**", "Nets' threes: 17 ÷ 40 = 0.425 → **42.5%**"],
+   "try_it": {"question": "Klay went 4 for 4 from three last night. What was his percentage?", "answer": "4 ÷ 4 = 1 → **100%**. A perfect night."}},
+  {"title": "Games behind, in four steps", "intro": "How far are the Blazers (17–12) from first-place San Antonio (25–6)?",
+   "steps": ["Wins apart: 25 − 17 = **8**", "Losses apart: 12 − 6 = **6**", "Add them: 8 + 6 = **14**", "Cut it in half: 14 ÷ 2 = **7 games behind**"]}
+ ]
+}
