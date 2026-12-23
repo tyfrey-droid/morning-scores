@@ -1,70 +1,201 @@
 {
- "issue_date": "2026-12-22",
- "number_of_day": {"value": "3,000", "text": "Career three-pointers for Klay Thompson after last night. Only two other players in NBA history have made that many."},
- "POR": {
-  "kind": "recap",
-  "toc": "the 17-point math",
-  "kicker": "Blazers · Mon at Brooklyn",
-  "headline": "Nets 112, Blazers 95: the 17-point math",
-  "dek": "Portland actually won the battle near the basket, 50 points to 28. But Brooklyn made seven more threes and sixteen more free throws, and that was the game. The Nets led by as many as 24.",
-  "sections": [
-   {"heading": "Where the 17 points came from", "math": [
-     {"label": "Brooklyn's extra points from threes (51 to 30)", "value": "+21"},
-     {"label": "Brooklyn's extra points at the free-throw line (29 to 13)", "value": "+16"},
-     {"label": "Brooklyn's extra mid-range points (4 to 2)", "value": "+2"},
-     {"label": "Portland's extra points in the paint (50 to 28)", "value": "−22"},
-     {"label": "Final margin", "value": "17"}]},
-   {"heading": "Around the Blazers", "paragraphs": [
-     "Two nights earlier Portland won 119–108 in Charlotte, so the road trip is 1–1. At 17–12 they're 7th in the West, a play-in spot, just behind Dallas (16–11). Jrue Holiday's 5 steals were the most by anyone in the game.",
-     "Next stop is Boston, the NBA Cup champions and the East's best team at 21–8."]}
-  ]
- },
- "GSW": {
-  "kind": "feature",
-  "toc": "the rookie in the record books",
-  "kicker": "Warriors · No game Monday",
-  "headline": "The rookie putting up numbers like a Hall of Famer",
-  "dek": "Yaxel Lendeborg, the No. 11 pick in last summer's draft, scored 26 on Sunday in Milwaukee. He and Steph Curry combined for 57 of the Warriors' 116 points. Lendeborg's first two months already have him in the record books.",
-  "sections": [
-   {"stats": [{"value": "19.3", "label": "Points per game through his first 20"}, {"value": "7.4", "label": "Rebounds per game"}, {"value": "37", "label": "Career high, vs the Clippers on Nov. 1"}]},
-   {"heading": "Most points by a Warriors rookie in his first 20 games", "bars": {"rows": [
-     {"label": "Wilt Chamberlain (1959)", "value": 715, "display": "715", "color": "var(--GSW)"},
-     {"label": "Joe Fulks (1946)", "value": 441, "display": "441", "color": "var(--GSW)"},
-     {"label": "Yaxel Lendeborg (2026)", "value": 386, "display": "386", "color": "var(--gold)"}],
-     "note": "Wilt's 715 is about 36 points a game. That's still the record, 67 years later."}},
-   {"heading": "A club with six Hall of Famers", "paragraphs": [
-     "Only eight players in NBA history have started their careers with at least 380 points, 140 rebounds and 70 assists in their first 20 games. Lendeborg is one. Six of the other seven are in the Hall of Fame: Julius Erving, Larry Bird, Oscar Robertson, Kareem Abdul-Jabbar, George McGinnis and Connie Hawkins.",
-     "He was also named the West's first Rookie of the Month this season, the first Warriors rookie to win it since Curry in 2009–10. He says passing is his favorite part of the game."]},
-   {"heading": "Tonight's matchup", "paragraphs": [
-     "Dallas brings Cooper Flagg, who scored 48 on Saturday. That was his fourth 40-point game as a teenager, the most by any teen in NBA history. Watch Lendeborg and Flagg, two of the best young forwards in the league, on the same floor."]}
-  ]
- },
- "story": {
-  "toc": "Klay joins the 3,000 club",
-  "kicker": "Story of the day",
-  "headline": "Klay Thompson joins the 3,000 club",
-  "dek": "Klay hit a three with 2:07 left in Miami's 128–122 win over Chicago last night. It was the 3,000th of his career. He went 4-for-4 from deep and scored 18.",
-  "sections": [
-   {"heading": "The only three players ever to make 3,000 threes", "bars": {"rows": [
-     {"label": "Stephen Curry", "value": 4325, "display": "4,325", "color": "var(--GSW)"},
-     {"label": "James Harden", "value": 3470, "display": "3,470", "color": "var(--soft)"},
-     {"label": "Klay Thompson", "value": 3000, "display": "3,000", "color": "var(--acc)"}]}},
-   {"stats": [{"value": "9,000", "label": "Points from those threes (3,000 × 3)"}, {"value": "28", "label": "Games it took him to make 100 threes this season"}, {"value": "14", "label": "His NBA record for threes in one game"}]},
-   {"heading": "Why it matters to Warriors fans", "paragraphs": [
-     "Curry and Thompson were the \"Splash Brothers.\" They played 11 seasons together in Golden State and won four championships. Now the two greatest shooting teammates ever are both in the 3,000 club.",
-     "Klay is in his 14th season. He missed two full years earlier in his career with a torn ACL and then a torn Achilles, and came back both times."]}
+  "issue_date": "2026-12-23",
+  "number_of_day": {
+    "value": "2,165",
+    "text": "Points Cooper Flagg scored in his 96 games as a teenager, about 22.5 a night, the best average any teenager has ever had."
+  },
+  "POR": {
+    "kind": "feature",
+    "toc": "Blazers visit the 10-game-streak Celtics",
+    "kicker": "Blazers · Wed at Boston",
+    "headline": "Short-handed Blazers visit the East's hottest team",
+    "dek": "The Celtics have won 10 straight and own the best record in the East at 21–8. Portland arrives at 17–12 with three players out and Ja Morant listed as doubtful. The Blazers' size on the boards may be their best weapon.",
+    "sections": [
+      {
+        "heading": "A long streak meets a thin roster",
+        "paragraphs": [
+          "Boston is 9–1 in its last 10 games and averaging 119.3 points in them. At home the Celtics are 11–2. Over the whole season they outscore opponents by 9.3 points a game. Portland is 10–6 on the road, but only 4–6 in its last 10, averaging 106.4 points. That is 12.9 fewer than Boston scores.",
+          "Tuesday's injury report listed Damian Lillard (right calf), Shaedon Sharpe (knee surgery) and Vit Krejci (broken ankle) as out. Morant, who averages 18.2 points and 5.4 assists in 14 games, was listed as doubtful with a broken nose. Robert Williams III was questionable with a sore knee. Reports can change before tipoff."
+        ],
+        "stats": [
+          {"value": "10", "label": "Celtics wins in a row"},
+          {"value": "+9.3", "label": "Boston's average margin"},
+          {"value": "4–6", "label": "Blazers' last 10 games"}
+        ]
+      },
+      {
+        "heading": "Where Portland can win",
+        "paragraphs": [
+          "Start with rebounds. Portland is second in the NBA at 46.4 a game. In the last 10 games the Blazers grabbed 47.6 a night and Boston grabbed 42.8. Donovan Clingan leads the way with 10.9 rebounds, 11.1 points and 2.0 blocks per game.",
+          "Then look at threes. Portland makes 15.1 a game, and Boston allows 13.6. Deni Avdija has been the steady scorer lately, with 20.4 points a game over the last 10."
+        ],
+        "math": [
+          {"label": "Blazers' rebound edge, last 10 games (47.6 to 42.8)", "value": "+4.8"},
+          {"label": "Blazers' threes vs. what Boston allows (15.1 to 13.6)", "value": "+1.5"},
+          {"label": "Points from those extra threes (1.5 × 3)", "value": "+4.5"}
+        ]
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "Tipoff is 4:30 p.m. Pacific. The Blazers are seventh in the West, 7 games behind first-place San Antonio, and the two teams meet again Jan. 2."
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "AP via myMotherLode: Celtics play the Trail Blazers on 10-game win streak", "url": "https://mymotherlode.com/sports/basketball-general-news/11409323/celtics-play-the-trail-blazers-on-10-game-win-streak.html"},
+      {"title": "Athlon Sports: Trail Blazers vs. Celtics injury report", "url": "https://athlonsports.com/nba/boston-celtics/portland-trail-blazers-vs-boston-celtics-injury-report-december-23-2026"}
+    ]
+  },
+  "GSW": {
+    "kind": "recap",
+    "toc": "Mavericks 128, Warriors 118",
+    "kicker": "Warriors · Tue vs. Dallas",
+    "headline": "Mavericks 128, Warriors 118: Dallas wins the three-point battle",
+    "dek": "With Stephen Curry, Draymond Green and Al Horford resting on the first night of a back-to-back, Golden State trailed by as many as 17 and cut it to 10. Brandin Podziemski had 29 points and 11 assists, but Dallas made 18 threes to the Warriors' 15.",
+    "sections": [
+      {
+        "heading": "Where the 10 points came from",
+        "paragraphs": [
+          "Golden State actually took 13 more shots than Dallas, 100 to 87. It forced 16 turnovers and made 12 steals, twice as many as Dallas's 6. But the Mavericks shot 54.0% from the field and the Warriors shot 45.0%. Dallas also went 18 for 41 from three, and Golden State went 15 for 39."
+        ],
+        "math": [
+          {"label": "Dallas's extra points from threes (54 to 45)", "value": "+9"},
+          {"label": "Dallas's extra points from free throws (16 to 13)", "value": "+3"},
+          {"label": "Golden State's extra points on twos (60 to 58)", "value": "−2"},
+          {"label": "Final margin", "value": "10"}
+        ]
+      },
+      {
+        "heading": "Two shooters, then a cold night",
+        "paragraphs": [
+          "Podziemski made 9 of 14 shots, including 7 of 9 from three. Gui Santos added 18 points and made 4 of 6 threes. Will Richard scored 15 off the bench, and Charles Bassey had 13 points and 13 rebounds.",
+          "Podziemski's plus-minus, the score difference while he was on the floor, was −5 even with 29 points. The rest of the team could not match him from deep."
+        ],
+        "stats": [
+          {"value": "29", "label": "Podziemski points"},
+          {"value": "11", "label": "Podziemski assists"},
+          {"value": "7 of 9", "label": "Podziemski threes"}
+        ],
+        "bars": {
+          "rows": [
+            {"label": "Podziemski and Santos", "value": 11, "display": "11 of 15", "color": "var(--GSW)"},
+            {"label": "Everyone else", "value": 4, "display": "4 of 24", "color": "var(--soft)"}
+          ],
+          "note": "Warriors threes made. The rest of the team made about 17% of its threes."
+        }
+      },
+      {
+        "heading": "How Dallas pulled away",
+        "paragraphs": [
+          "The Mavericks won the first three quarters, 34–32, 32–26 and 37–32, and led 103–90 going into the fourth. Golden State won the last quarter 28–25, but that was as close as it got.",
+          "Cooper Flagg, a day after his 20th birthday, scored 29 points on 9-of-17 shooting with 7 assists. Max Christie came off the bench to score 22 and made 6 of his 11 threes."
+        ]
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "Golden State is 15–14 and 10th in the West, in a three-way tie at 15–14 with Oklahoma City and Phoenix. Tonight the Warriors visit the Clippers, who are 5–23, at 7:30 p.m. Pacific."
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "ESPN: Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry", "url": "http://www.espn.com/nba/recap?gameId=401910171"},
+      {"title": "ESPN: Warriors rest Curry, Green, Horford in loss to Mavericks", "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks"}
+    ]
+  },
+  "story": {
+    "toc": "Flagg turns 20 holding the teen records",
+    "kicker": "Story of the day",
+    "headline": "Cooper Flagg turns 20 with the best teenage numbers the NBA has seen",
+    "dek": "Flagg's 20th birthday was Monday, and he leaves the teenage years with 96 games, 2,165 points and most of the age group's records. His start has been the talk of NBA podcasts this week. On Tuesday he opened his 20s with 29 points against the Warriors.",
+    "sections": [
+      {
+        "heading": "The teenage record book",
+        "paragraphs": [
+          "In 96 games before turning 20, Flagg scored 2,165 points, grabbed 644 rebounds, passed for 516 assists and stole the ball 141 times. His 22.5 points a game is the best scoring average ever for a teenager.",
+          "He also owns the top four scoring games by a teen, led by 51 points against Orlando in April. His last game as a teenager was a 48-point, 8-assist, 7-rebound night in a 128–107 win over Chicago."
+        ],
+        "stats": [
+          {"value": "22.5", "label": "Points per game as a teen"},
+          {"value": "51", "label": "Most points by a teen in a game"},
+          {"value": "96", "label": "Games before turning 20"}
+        ]
+      },
+      {
+        "heading": "Flagg vs. LeBron",
+        "paragraphs": [
+          "The comparison everyone makes is LeBron James, who played 12 more games than Flagg as a teenager. James has more career points, assists and steals in those years. Flagg is ahead in points and rebounds per game and in shooting percentage. They are the only two players to score 2,000 points before turning 20, and each has 20 games of 30 or more points.",
+          "The big gap is at 40 points. Only 16 games like that have ever been played by teenagers, and six of them belong to Flagg."
+        ],
+        "bars": {
+          "rows": [
+            {"label": "Cooper Flagg", "value": 6, "display": "6", "color": "var(--acc)"},
+            {"label": "LeBron James", "value": 3, "display": "3", "color": "var(--soft)"},
+            {"label": "All other teens combined", "value": 7, "display": "7", "color": "var(--soft)"}
+          ],
+          "note": "Games of 40 or more points by a teenager. 16 in NBA history."
+        }
+      },
+      {
+        "heading": "Year two keeps climbing",
+        "paragraphs": [
+          "This season Flagg averages 26.6 points, 6.7 rebounds, 7.7 assists and 2.2 steals. D Magazine reports that only Michael Jordan, in his fifth season, has put up that mix. Flagg's scoring is up almost 6 points a game from his Rookie of the Year season. Dallas is 17–11 and sixth in the West."
+        ],
+        "stats": [
+          {"value": "26.6", "label": "Points per game"},
+          {"value": "7.7", "label": "Assists per game"},
+          {"value": "2.2", "label": "Steals per game"}
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "D Magazine: Flagg, James, Mavericks, teenager", "url": "https://www.dmagazine.com/sports/2026/12/flagg-james-mavericks-teenager-nba/"},
+      {"title": "ABC7 Chicago (AP): In final outing as teenager, Cooper Flagg pours in 48 points", "url": "https://abc7chicago.com/post/final-outing-teenager-cooper-flagg-pours-48-points-mavericks-win/20180737/"},
+      {"title": "NBA.com: Visualizing the Game: Cooper Flagg's historic stats", "url": "https://www.nba.com/news/visualizing-the-game-cooper-flagg-teenage-stats"},
+      {"title": "ESPN: Cooper Flagg has 29 points to lead Mavericks past Warriors", "url": "http://www.espn.com/nba/recap?gameId=401910171"}
+    ]
+  },
+  "stat_lab": [
+    {
+      "title": "Points from threes",
+      "intro": "A three-pointer is worth 3 points, so multiply the threes a team made by 3. It shows how much of the score came from far away.",
+      "formula": "Threes made × 3 = Points from threes",
+      "work": [
+        "Dallas: 18 × 3 = **54**",
+        "Golden State: 15 × 3 = **45**",
+        "Dallas got more from threes: 54 − 45 = **9**"
+      ],
+      "try_it": {
+        "question": "Max Christie made 6 threes off Dallas's bench. How many points came from his threes?",
+        "answer": "6 × 3 = **18** points. That was most of his 22."
+      }
+    },
+    {
+      "title": "Assists per turnover",
+      "intro": "A turnover is a time a team loses the ball without a shot. Dividing assists by turnovers shows who passes more carefully.",
+      "formula": "Assists ÷ Turnovers = Assists per turnover",
+      "work": [
+        "Golden State: 35 ÷ 10 = **3.5**",
+        "That is 3.5 assists for every turnover."
+      ],
+      "try_it": {
+        "question": "Dallas had 33 assists and 16 turnovers. What is its assists per turnover?",
+        "answer": "33 ÷ 16 = about **2.1**. The Warriors took better care of the ball."
+      }
+    },
+    {
+      "title": "Points per game",
+      "intro": "Flagg's whole teenage career in one number. Divide his total points by his games.",
+      "formula": "Total points ÷ Games = Points per game",
+      "work": [
+        "Flagg as a teen: 2,165 ÷ 96 = about **22.5**"
+      ],
+      "try_it": {
+        "question": "He also had 516 assists in those 96 games. How many assists per game?",
+        "answer": "516 ÷ 96 = about **5.4** assists per game."
+      }
+    }
   ],
-  "sources": [{"title": "NBA.com: Klay Thompson hits career 3-pointer No. 3,000", "url": "https://www.nba.com/news/klay-thompson-3000-career-3-pointers"}]
- },
- "stat_lab": [
-  {"title": "Points per shot", "intro": "Scoring 30 points sounds great. But how many shots did it take? Divide points by shots to see who made the most of their chances.",
-   "formula": "Points ÷ Shots = Points per shot",
-   "work": ["Curry on Sunday: 31 ÷ 16 = about **1.9**", "Avdija on Monday: 12 ÷ 20 = **0.6**", "Curry got about three times as much out of each shot."],
-   "try_it": {"question": "Lendeborg scored 26 on 16 shots. How many points per shot?", "answer": "26 ÷ 16 = about **1.6** points per shot. Not quite Curry, but very good."}},
-  {"title": "Shooting percentage", "formula": "Made ÷ Tried × 100 = Percent",
-   "work": ["Blazers' threes Monday: 10 ÷ 43 = 0.23 → **23%**", "Nets' threes: 17 ÷ 41 = 0.415 → **41.5%**"],
-   "try_it": {"question": "Klay went 4 for 4 from three last night. What was his percentage?", "answer": "4 ÷ 4 = 1 → **100%**. A perfect night."}},
-  {"title": "Games behind, in four steps", "intro": "How far are the Blazers (17–12) from first-place San Antonio (25–6)?",
-   "steps": ["Wins apart: 25 − 17 = **8**", "Losses apart: 12 − 6 = **6**", "Add them: 8 + 6 = **14**", "Cut it in half: 14 ÷ 2 = **7 games behind**"]}
- ]
+  "closing": "Tonight: Blazers at Celtics, 4:30 p.m. Pacific. Warriors at Clippers, 7:30 p.m. Pacific."
 }
