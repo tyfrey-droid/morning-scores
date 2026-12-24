@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:43:04+00:00",
+ "generated": "2026-12-24T19:13:33+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -70,6 +70,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "These NBA Teams Need a Holiday Reset",
+     "published": "2026-12-24T17:50:57+00:00",
+     "notes": "Holiday pressure mounts as the Golden State Warriors flirt with disaster while the Toronto Raptors and New York Knicks desperately seek a reset ahead of the NBA trade deadline. Wes Goldberg, Matt Moore, and Hayes debate which struggling franchise needs a break most, question if the Raptors’ big gamble on Kawhi Leonard will backfire, and weigh the Knicks’ fading Finals magic as Victor Wembanyama and the Spurs await."
+    },
+    {
      "title": "ROCKETS STATEMENT: Houston HUMILIATE 76ers – Tyrese Maxey, Jaylen Brown SHUT DOWN by Elite Offense",
      "published": "2026-12-24T07:39:01+00:00",
      "notes": "All 30 NBA teams clash on a historic night packed with drama—Luka Dončić goes down with a quad injury, Steph Curry returns but the Golden State Warriors collapse against the Clippers, and the surging Houston Rockets dismantle the Philadelphia 76ers to mark their sixth loss in seven games. Can the 76ers recover their rhythm, or are bigger shakeups coming? Host Tony East and Ryan Blackburn break down standout performances, including Jamal Murray’s 39-point explosion for the Denver Nuggets, Victor Wembanyama’s 25-point, 16-rebound display for the San Antonio Spurs, and Cooper Flagg’s 39-point, 15-assist masterpiece for the Dallas Mavericks. From the Celtics’ relentless rebounding edge to the Kn"
@@ -83,11 +88,6 @@
      "title": "Game Night: Cooper Flagg's Big Night | Encouraging Pistons Win | NBA Expansion is Official!",
      "published": "2026-12-23T06:40:35+00:00",
      "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and John Karalis (Locked On Celtics) react to Cooper Flagg’s big night as the Dallas Mavericks take down the Golden State Warriors to win their fifth game in their last six tries. The guys also talk about the Washington Wizards notching an encouraging win over the Toronto Raptors and the Detroit Pistons holding off the Oklahoma City Thunder. Later, the guys give their takes on the Milwaukee Bucks firing general manager Jon Horst and the NBA officially granting an expansion team to Las Vegas."
-    },
-    {
-     "title": "Potential Knicks Trades & Luka, Reaves as the NBA's Best Duo",
-     "published": "2026-12-22T17:54:58+00:00",
-     "notes": "The New York Knicks face a season-defining crossroads after another loss triggers Josh Hart's stark warning: \"If we don't turn it around, trades will happen.\" With Jalen Brunson the lone untouchable, rumors swirl about potential shake-ups involving OG Anunoby, Mikal Bridges, and Myles McBride. Wes Goldberg, Matt Moore, and Haize debate whether James Dolan’s second apron mandate spells the end for this championship core and what moves could revive the Knicks' chances. Elsewhere, Luka Dončić and Austin Reaves power the Los Angeles Lakers on a five-game winning streak—are they suddenly the NBA’s top duo? The crew ranks the league’s best pairings, spotlighting Victor Wembanyama’s explosive impac"
     }
    ]
   },
@@ -127,6 +127,11 @@
    "show": "Locked On Warriors – Daily Podcast On The Golden State Warriors",
    "episodes": [
     {
+     "title": "First Half Losers In LA - Second Effort!!",
+     "published": "2026-12-24T15:14:14+00:00",
+     "notes": "The Warriors did all of their damage in the first half—unfortunately, that damage was entirely to themselves, as they took themselves right out of the game with abominable shot selection before they even got their halftime orange slices. Way too much dumb stuff tonight, and it's the sort of loss the W's really can't afford! Hopefully we fixed our audio problems! Support Us By Supporting Our Sponsors! KALSHI Today's episode is brought to you by Kalshi. For a limited time, Download Kalshi and use code Locked On to get $25 when you trade $25. Kalshi. Trade what's next. Gametime Today's episode is brought to you by Gametime. Download the Gametime app, create an account, and use code LOCKEDON for"
+    },
+    {
      "title": "Dallas Mavericks Lights Out Shooting Defeats Warriors Unique Gameplan",
      "published": "2026-12-23T17:06:57+00:00",
      "notes": "The Golden State Warriors went with a box and 1 defense on Cooper Flagg, which actually neutralized him for a portion of the first half. Unfortunately, the defense completely backfired as Dallas had their best three-point shooting game of the season, and the Mavericks comfortably coasted past the Warriors at Chase Center."
@@ -141,13 +146,7 @@
   {
    "group": "GSW",
    "show": "Dubs Talk: A Golden State Warriors Podcast",
-   "episodes": [
-    {
-     "title": "Steph Curry the gift that keeps on giving, Yaxel Lendeborg delivers in Milwaukee",
-     "published": "2026-12-21T15:49:52+00:00",
-     "notes": "Steph Curry and Yaxel Lendeborg shine in the second half of the Golden State Warriors' 116-101 victory over the Milwaukee Bucks. On \"Dubs Talk,\" Bonta Hill, Dalton Johnson and Monte Poole evaluate the Warriors following their win, which improves their record to 15-13. Then, the trio discusses what Golden State needs to improve to reach its full potential."
-    }
-   ]
+   "episodes": []
   },
   {
    "group": "GSW",
@@ -162,11 +161,6 @@
      "title": "[49ers +/-] Set Up for Double Revenge in KC?",
      "published": "2026-12-22T16:01:14+00:00",
      "notes": "Tim and Matt Barrows discuss the 49ers' strong motivation to beat the Chiefs on Sunday and what was learned from the past painful losses. Also, why Mike Evans could sit and Deebo Samuel could be ready to play."
-    },
-    {
-     "title": "[TK Show] 2026 in Review with Ann Killion & Marcus Thompson",
-     "published": "2026-12-21T18:00:00+00:00",
-     "notes": "Picking the best, worst and most surprising stories and figures of 2026 Bay Area sports with SF Chronicle columnist Ann Killion and The Athletic's Marcus Thompson."
     }
    ]
   }
