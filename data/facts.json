@@ -1,477 +1,1085 @@
 {
- "generated": "2026-12-23T19:16:34+00:00",
- "issue_date": "2026-12-23",
- "games_date": "2026-12-22",
+ "generated": "2026-12-24T13:43:04+00:00",
+ "issue_date": "2026-12-24",
+ "games_date": "2026-12-23",
  "games": [
   {
-   "id": "401910169",
+   "id": "401910172",
    "state": "post",
    "completed": true,
    "detail": "Final",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "time": "4:00 PT",
    "home": {
-    "abbr": "WAS",
-    "name": "Wizards",
-    "score": 109,
+    "abbr": "ATL",
+    "name": "Hawks",
+    "score": 129,
     "winner": true,
-    "record": "11-19"
-   },
-   "away": {
-    "abbr": "TOR",
-    "name": "Raptors",
-    "score": 102,
-    "winner": false,
-    "record": "12-17"
-   }
-  },
-  {
-   "id": "401910170",
-   "state": "post",
-   "completed": true,
-   "detail": "Final",
-   "date": "2026-12-22",
-   "time": "5:00 PT",
-   "home": {
-    "abbr": "OKC",
-    "name": "Thunder",
-    "score": 117,
-    "winner": false,
-    "record": "15-14"
+    "record": "18-11"
    },
    "away": {
     "abbr": "DET",
     "name": "Pistons",
-    "score": 127,
-    "winner": true,
-    "record": "17-12"
+    "score": 102,
+    "winner": false,
+    "record": "17-13"
    }
   },
   {
-   "id": "401910171",
+   "id": "401910173",
    "state": "post",
    "completed": true,
    "detail": "Final",
-   "date": "2026-12-22",
-   "time": "7:30 PT",
+   "date": "2026-12-23",
+   "time": "4:00 PT",
    "home": {
-    "abbr": "GSW",
-    "name": "Warriors",
-    "score": 118,
+    "abbr": "ORL",
+    "name": "Magic",
+    "score": 114,
     "winner": false,
     "record": "15-14"
    },
    "away": {
+    "abbr": "CHA",
+    "name": "Hornets",
+    "score": 129,
+    "winner": true,
+    "record": "11-18"
+   }
+  },
+  {
+   "id": "401910174",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "4:00 PT",
+   "home": {
+    "abbr": "WAS",
+    "name": "Wizards",
+    "score": 112,
+    "winner": false,
+    "record": "11-20"
+   },
+   "away": {
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "score": 125,
+    "winner": true,
+    "record": "14-17"
+   }
+  },
+  {
+   "id": "401910175",
+   "state": "post",
+   "completed": true,
+   "detail": "Final/OT",
+   "date": "2026-12-23",
+   "time": "4:30 PT",
+   "home": {
+    "abbr": "BOS",
+    "name": "Celtics",
+    "score": 107,
+    "winner": true,
+    "record": "22-8"
+   },
+   "away": {
+    "abbr": "POR",
+    "name": "Blazers",
+    "score": 104,
+    "winner": false,
+    "record": "17-13"
+   }
+  },
+  {
+   "id": "401910176",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "4:30 PT",
+   "home": {
+    "abbr": "BKN",
+    "name": "Nets",
+    "score": 90,
+    "winner": false,
+    "record": "11-19"
+   },
+   "away": {
+    "abbr": "SAS",
+    "name": "Spurs",
+    "score": 94,
+    "winner": true,
+    "record": "26-6"
+   }
+  },
+  {
+   "id": "401910177",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "4:30 PT",
+   "home": {
+    "abbr": "MIA",
+    "name": "Heat",
+    "score": 110,
+    "winner": false,
+    "record": "20-10"
+   },
+   "away": {
+    "abbr": "CHI",
+    "name": "Bulls",
+    "score": 143,
+    "winner": true,
+    "record": "13-17"
+   }
+  },
+  {
+   "id": "401910178",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "4:30 PT",
+   "home": {
+    "abbr": "NYK",
+    "name": "Knicks",
+    "score": 114,
+    "winner": false,
+    "record": "15-15"
+   },
+   "away": {
+    "abbr": "UTA",
+    "name": "Jazz",
+    "score": 127,
+    "winner": true,
+    "record": "8-23"
+   }
+  },
+  {
+   "id": "401910179",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "4:30 PT",
+   "home": {
+    "abbr": "PHI",
+    "name": "76ers",
+    "score": 97,
+    "winner": false,
+    "record": "19-11"
+   },
+   "away": {
+    "abbr": "HOU",
+    "name": "Rockets",
+    "score": 124,
+    "winner": true,
+    "record": "22-8"
+   }
+  },
+  {
+   "id": "401910180",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "5:00 PT",
+   "home": {
+    "abbr": "MEM",
+    "name": "Grizzlies",
+    "score": 141,
+    "winner": true,
+    "record": "21-11"
+   },
+   "away": {
+    "abbr": "TOR",
+    "name": "Raptors",
+    "score": 104,
+    "winner": false,
+    "record": "12-18"
+   }
+  },
+  {
+   "id": "401910181",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "5:00 PT",
+   "home": {
+    "abbr": "MIL",
+    "name": "Bucks",
+    "score": 96,
+    "winner": false,
+    "record": "5-27"
+   },
+   "away": {
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "score": 104,
+    "winner": true,
+    "record": "21-10"
+   }
+  },
+  {
+   "id": "401910182",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "5:00 PT",
+   "home": {
+    "abbr": "NOP",
+    "name": "Pelicans",
+    "score": 98,
+    "winner": false,
+    "record": "8-24"
+   },
+   "away": {
+    "abbr": "OKC",
+    "name": "Thunder",
+    "score": 108,
+    "winner": true,
+    "record": "16-14"
+   }
+  },
+  {
+   "id": "401910183",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "6:00 PT",
+   "home": {
+    "abbr": "PHX",
+    "name": "Suns",
+    "score": 82,
+    "winner": false,
+    "record": "15-15"
+   },
+   "away": {
+    "abbr": "IND",
+    "name": "Pacers",
+    "score": 111,
+    "winner": true,
+    "record": "13-17"
+   }
+  },
+  {
+   "id": "401910184",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "7:00 PT",
+   "home": {
+    "abbr": "LAL",
+    "name": "Lakers",
+    "score": 110,
+    "winner": false,
+    "record": "23-7"
+   },
+   "away": {
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "score": 132,
+    "winner": true,
+    "record": "16-12"
+   }
+  },
+  {
+   "id": "401910185",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "7:00 PT",
+   "home": {
+    "abbr": "SAC",
+    "name": "Kings",
+    "score": 111,
+    "winner": false,
+    "record": "4-25"
+   },
+   "away": {
     "abbr": "DAL",
     "name": "Mavericks",
-    "score": 128,
+    "score": 117,
     "winner": true,
-    "record": "17-11"
+    "record": "18-11"
+   }
+  },
+  {
+   "id": "401910186",
+   "state": "post",
+   "completed": true,
+   "detail": "Final",
+   "date": "2026-12-23",
+   "time": "7:30 PT",
+   "home": {
+    "abbr": "LAC",
+    "name": "Clippers",
+    "score": 114,
+    "winner": true,
+    "record": "6-23"
+   },
+   "away": {
+    "abbr": "GSW",
+    "name": "Warriors",
+    "score": 109,
+    "winner": false,
+    "record": "15-15"
    }
   }
  ],
  "favs": {
   "POR": {
-   "played": false,
-   "game": null,
-   "last": {
-    "date": "2026-12-21",
-    "time": "4:30 PT",
-    "home": false,
-    "opp": "BKN",
-    "opp_name": "Nets",
-    "won": false,
-    "score": 95,
-    "opp_score": 112
+   "played": true,
+   "game": {
+    "id": "401910175",
+    "teams": {
+     "BOS": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "home": true,
+      "score": 107,
+      "winner": true,
+      "quarters": [
+       29,
+       11,
+       28,
+       22,
+       17
+      ],
+      "stats": {
+       "fg": "37-107",
+       "three": "13-50",
+       "ft": "20-23",
+       "reb": "61",
+       "ast": "20",
+       "stl": "13",
+       "blk": "3",
+       "to": "18",
+       "paint": "36",
+       "fastbreak": "4",
+       "lead": "7"
+      }
+     },
+     "POR": {
+      "abbr": "POR",
+      "name": "Blazers",
+      "home": false,
+      "score": 104,
+      "winner": false,
+      "quarters": [
+       31,
+       20,
+       15,
+       24,
+       14
+      ],
+      "stats": {
+       "fg": "37-93",
+       "three": "16-55",
+       "ft": "14-18",
+       "reb": "45",
+       "ast": "24",
+       "stl": "8",
+       "blk": "8",
+       "to": "17",
+       "paint": "40",
+       "fastbreak": "13",
+       "lead": "12"
+      }
+     }
+    },
+    "players": {
+     "POR": [
+      {
+       "name": "Deni Avdija",
+       "starter": true,
+       "min": 44,
+       "pts": 27,
+       "reb": 12,
+       "ast": 9,
+       "stl": 2,
+       "blk": 1,
+       "fg": "9-21",
+       "three": "1-7",
+       "ft": "8-8",
+       "pm": 10
+      },
+      {
+       "name": "Toumani Camara",
+       "starter": true,
+       "min": 41,
+       "pts": 25,
+       "reb": 7,
+       "ast": 2,
+       "stl": 2,
+       "blk": 0,
+       "fg": "9-18",
+       "three": "6-11",
+       "ft": "1-2",
+       "pm": 8
+      },
+      {
+       "name": "Jrue Holiday",
+       "starter": false,
+       "min": 36,
+       "pts": 15,
+       "reb": 2,
+       "ast": 5,
+       "stl": 1,
+       "blk": 0,
+       "fg": "6-17",
+       "three": "2-10",
+       "ft": "1-2",
+       "pm": 0
+      },
+      {
+       "name": "Sidy Cissoko",
+       "starter": false,
+       "min": 27,
+       "pts": 11,
+       "reb": 1,
+       "ast": 2,
+       "stl": 0,
+       "blk": 1,
+       "fg": "4-6",
+       "three": "3-5",
+       "ft": "0-0",
+       "pm": -33
+      },
+      {
+       "name": "Donovan Clingan",
+       "starter": true,
+       "min": 31,
+       "pts": 9,
+       "reb": 6,
+       "ast": 1,
+       "stl": 2,
+       "blk": 3,
+       "fg": "4-7",
+       "three": "1-4",
+       "ft": "0-0",
+       "pm": 0
+      },
+      {
+       "name": "Scoot Henderson",
+       "starter": true,
+       "min": 37,
+       "pts": 7,
+       "reb": 4,
+       "ast": 4,
+       "stl": 1,
+       "blk": 0,
+       "fg": "2-12",
+       "three": "1-9",
+       "ft": "2-2",
+       "pm": -15
+      },
+      {
+       "name": "Micah Potter",
+       "starter": false,
+       "min": 15,
+       "pts": 7,
+       "reb": 3,
+       "ast": 0,
+       "stl": 0,
+       "blk": 1,
+       "fg": "2-6",
+       "three": "2-5",
+       "ft": "1-2",
+       "pm": 20
+      },
+      {
+       "name": "Robert Williams III",
+       "starter": false,
+       "min": 19,
+       "pts": 3,
+       "reb": 8,
+       "ast": 0,
+       "stl": 0,
+       "blk": 2,
+       "fg": "1-1",
+       "three": "0-0",
+       "ft": "1-2",
+       "pm": 3
+      },
+      {
+       "name": "Jayson Kent",
+       "starter": true,
+       "min": 16,
+       "pts": 0,
+       "reb": 2,
+       "ast": 1,
+       "stl": 0,
+       "blk": 0,
+       "fg": "0-5",
+       "three": "0-4",
+       "ft": "0-0",
+       "pm": -8
+      }
+     ],
+     "BOS": [
+      {
+       "name": "Jayson Tatum",
+       "starter": true,
+       "min": 41,
+       "pts": 26,
+       "reb": 6,
+       "ast": 4,
+       "stl": 1,
+       "blk": 1,
+       "fg": "9-27",
+       "three": "2-10",
+       "ft": "6-9",
+       "pm": -2
+      },
+      {
+       "name": "Paul George",
+       "starter": true,
+       "min": 43,
+       "pts": 21,
+       "reb": 3,
+       "ast": 1,
+       "stl": 2,
+       "blk": 0,
+       "fg": "8-22",
+       "three": "3-12",
+       "ft": "2-2",
+       "pm": -4
+      },
+      {
+       "name": "Neemias Queta",
+       "starter": true,
+       "min": 27,
+       "pts": 17,
+       "reb": 16,
+       "ast": 2,
+       "stl": 0,
+       "blk": 1,
+       "fg": "7-14",
+       "three": "3-3",
+       "ft": "0-0",
+       "pm": -3
+      },
+      {
+       "name": "Derrick White",
+       "starter": true,
+       "min": 38,
+       "pts": 15,
+       "reb": 9,
+       "ast": 6,
+       "stl": 4,
+       "blk": 1,
+       "fg": "4-15",
+       "three": "1-7",
+       "ft": "6-6",
+       "pm": 11
+      },
+      {
+       "name": "Payton Pritchard",
+       "starter": false,
+       "min": 30,
+       "pts": 11,
+       "reb": 4,
+       "ast": 2,
+       "stl": 1,
+       "blk": 0,
+       "fg": "4-15",
+       "three": "1-8",
+       "ft": "2-2",
+       "pm": -10
+      },
+      {
+       "name": "Jordan Walsh",
+       "starter": true,
+       "min": 15,
+       "pts": 7,
+       "reb": 6,
+       "ast": 2,
+       "stl": 0,
+       "blk": 0,
+       "fg": "3-5",
+       "three": "1-3",
+       "ft": "0-0",
+       "pm": 14
+      },
+      {
+       "name": "Baylor Scheierman",
+       "starter": false,
+       "min": 28,
+       "pts": 6,
+       "reb": 4,
+       "ast": 1,
+       "stl": 1,
+       "blk": 0,
+       "fg": "2-4",
+       "three": "2-4",
+       "ft": "0-0",
+       "pm": 13
+      },
+      {
+       "name": "Mitchell Robinson",
+       "starter": false,
+       "min": 24,
+       "pts": 4,
+       "reb": 11,
+       "ast": 0,
+       "stl": 3,
+       "blk": 0,
+       "fg": "0-1",
+       "three": "0-0",
+       "ft": "4-4",
+       "pm": -1
+      },
+      {
+       "name": "Sam Hauser",
+       "starter": false,
+       "min": 16,
+       "pts": 0,
+       "reb": 2,
+       "ast": 2,
+       "stl": 1,
+       "blk": 0,
+       "fg": "0-3",
+       "three": "0-2",
+       "ft": "0-0",
+       "pm": -1
+      },
+      {
+       "name": "Hugo Gonzalez",
+       "starter": false,
+       "min": 4,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "stl": 0,
+       "blk": 0,
+       "fg": "0-1",
+       "three": "0-1",
+       "ft": "0-0",
+       "pm": -2
+      }
+     ]
+    }
    },
-   "next": {
+   "last": {
     "date": "2026-12-23",
     "time": "4:30 PT",
     "home": false,
     "opp": "BOS",
-    "opp_name": "Celtics"
+    "opp_name": "Celtics",
+    "won": false,
+    "score": 104,
+    "opp_score": 107
    },
-   "record": "17-12",
-   "rank": 7,
+   "next": {
+    "date": "2026-12-26",
+    "time": "10:00 PT",
+    "home": false,
+    "opp": "WAS",
+    "opp_name": "Wizards"
+   },
+   "record": "17-13",
+   "rank": 8,
    "conf": "West"
   },
   "GSW": {
    "played": true,
    "game": {
-    "id": "401910171",
+    "id": "401910186",
     "teams": {
-     "GSW": {
-      "abbr": "GSW",
-      "name": "Warriors",
+     "LAC": {
+      "abbr": "LAC",
+      "name": "Clippers",
       "home": true,
-      "score": 118,
-      "winner": false,
-      "quarters": [
-       32,
-       26,
-       32,
-       28
-      ],
-      "stats": {
-       "fg": "45-100",
-       "three": "15-39",
-       "ft": "13-16",
-       "reb": "39",
-       "ast": "35",
-       "stl": "12",
-       "blk": "4",
-       "to": "10",
-       "paint": "54",
-       "fastbreak": "7",
-       "lead": "4"
-      }
-     },
-     "DAL": {
-      "abbr": "DAL",
-      "name": "Mavericks",
-      "home": false,
-      "score": 128,
+      "score": 114,
       "winner": true,
       "quarters": [
-       34,
-       32,
-       37,
+       30,
+       28,
+       31,
        25
       ],
       "stats": {
-       "fg": "47-87",
-       "three": "18-41",
-       "ft": "16-22",
-       "reb": "48",
-       "ast": "33",
+       "fg": "39-87",
+       "three": "18-43",
+       "ft": "18-21",
+       "reb": "44",
+       "ast": "32",
+       "stl": "9",
+       "blk": "4",
+       "to": "13",
+       "paint": "32",
+       "fastbreak": "19",
+       "lead": "23"
+      }
+     },
+     "GSW": {
+      "abbr": "GSW",
+      "name": "Warriors",
+      "home": false,
+      "score": 109,
+      "winner": false,
+      "quarters": [
+       22,
+       24,
+       26,
+       37
+      ],
+      "stats": {
+       "fg": "36-94",
+       "three": "14-52",
+       "ft": "23-24",
+       "reb": "47",
+       "ast": "27",
        "stl": "6",
-       "blk": "10",
-       "to": "16",
-       "paint": "56",
-       "fastbreak": "14",
-       "lead": "17"
+       "blk": "5",
+       "to": "13",
+       "paint": "42",
+       "fastbreak": "2",
+       "lead": "5"
       }
      }
     },
     "players": {
-     "DAL": [
+     "GSW": [
       {
-       "name": "Cooper Flagg",
-       "starter": true,
-       "min": 37,
-       "pts": 29,
-       "reb": 8,
-       "ast": 7,
-       "stl": 1,
-       "blk": 2,
-       "fg": "9-17",
-       "three": "3-7",
-       "ft": "8-9",
-       "pm": 9
-      },
-      {
-       "name": "Max Christie",
-       "starter": false,
-       "min": 30,
-       "pts": 22,
-       "reb": 2,
-       "ast": 3,
-       "stl": 0,
-       "blk": 0,
-       "fg": "8-14",
-       "three": "6-11",
-       "ft": "0-0",
-       "pm": 1
-      },
-      {
-       "name": "Zaccharie Risacher",
-       "starter": true,
-       "min": 29,
-       "pts": 20,
-       "reb": 2,
-       "ast": 2,
-       "stl": 1,
-       "blk": 3,
-       "fg": "8-14",
-       "three": "2-5",
-       "ft": "2-2",
-       "pm": 6
-      },
-      {
-       "name": "Morez Johnson Jr.",
+       "name": "Stephen Curry",
        "starter": true,
        "min": 31,
-       "pts": 16,
-       "reb": 13,
-       "ast": 2,
-       "stl": 0,
-       "blk": 1,
-       "fg": "7-10",
-       "three": "0-0",
-       "ft": "2-4",
-       "pm": 9
-      },
-      {
-       "name": "Caleb Martin",
-       "starter": true,
-       "min": 26,
-       "pts": 16,
-       "reb": 1,
-       "ast": 4,
-       "stl": 1,
-       "blk": 1,
-       "fg": "6-14",
-       "three": "4-8",
-       "ft": "0-0",
-       "pm": 12
-      },
-      {
-       "name": "Daniel Gafford",
-       "starter": true,
-       "min": 33,
-       "pts": 13,
-       "reb": 13,
-       "ast": 6,
-       "stl": 1,
-       "blk": 1,
-       "fg": "5-6",
-       "three": "1-1",
-       "ft": "2-3",
-       "pm": 8
-      },
-      {
-       "name": "Santi Aldama",
-       "starter": false,
-       "min": 19,
-       "pts": 6,
-       "reb": 3,
+       "pts": 32,
+       "reb": 10,
        "ast": 3,
-       "stl": 1,
+       "stl": 2,
        "blk": 1,
-       "fg": "2-6",
-       "three": "0-4",
-       "ft": "2-4",
-       "pm": 1
+       "fg": "8-22",
+       "three": "5-17",
+       "ft": "11-11",
+       "pm": 2
       },
-      {
-       "name": "Walter Clayton Jr.",
-       "starter": false,
-       "min": 17,
-       "pts": 3,
-       "reb": 1,
-       "ast": 5,
-       "stl": 0,
-       "blk": 0,
-       "fg": "1-5",
-       "three": "1-4",
-       "ft": "0-0",
-       "pm": 6
-      },
-      {
-       "name": "Naji Marshall",
-       "starter": false,
-       "min": 12,
-       "pts": 3,
-       "reb": 0,
-       "ast": 1,
-       "stl": 1,
-       "blk": 0,
-       "fg": "1-1",
-       "three": "1-1",
-       "ft": "0-0",
-       "pm": -1
-      },
-      {
-       "name": "Moussa Cisse",
-       "starter": false,
-       "min": 5,
-       "pts": 0,
-       "reb": 5,
-       "ast": 0,
-       "stl": 0,
-       "blk": 1,
-       "fg": "0-0",
-       "three": "0-0",
-       "ft": "0-0",
-       "pm": -1
-      }
-     ],
-     "GSW": [
       {
        "name": "Brandin Podziemski",
        "starter": true,
-       "min": 33,
-       "pts": 29,
-       "reb": 4,
-       "ast": 11,
-       "stl": 1,
-       "blk": 0,
-       "fg": "9-14",
-       "three": "7-9",
-       "ft": "4-5",
-       "pm": -5
-      },
-      {
-       "name": "Gui Santos",
-       "starter": true,
-       "min": 27,
-       "pts": 18,
-       "reb": 3,
-       "ast": 3,
-       "stl": 1,
-       "blk": 0,
-       "fg": "6-11",
-       "three": "4-6",
-       "ft": "2-2",
-       "pm": 4
-      },
-      {
-       "name": "Will Richard",
-       "starter": false,
-       "min": 25,
-       "pts": 15,
-       "reb": 2,
-       "ast": 1,
-       "stl": 1,
-       "blk": 0,
-       "fg": "5-9",
-       "three": "1-3",
-       "ft": "4-5",
-       "pm": -11
-      },
-      {
-       "name": "Yaxel Lendeborg",
-       "starter": true,
-       "min": 33,
-       "pts": 13,
-       "reb": 4,
-       "ast": 6,
-       "stl": 1,
-       "blk": 1,
-       "fg": "6-19",
-       "three": "1-3",
-       "ft": "0-0",
-       "pm": -9
-      },
-      {
-       "name": "Charles Bassey",
-       "starter": true,
-       "min": 30,
-       "pts": 13,
-       "reb": 13,
-       "ast": 2,
-       "stl": 0,
-       "blk": 1,
-       "fg": "5-9",
-       "three": "0-0",
-       "ft": "3-4",
-       "pm": -13
-      },
-      {
-       "name": "Georges Niang",
-       "starter": false,
-       "min": 15,
-       "pts": 11,
-       "reb": 2,
-       "ast": 3,
-       "stl": 1,
-       "blk": 0,
-       "fg": "5-12",
-       "three": "1-7",
-       "ft": "0-0",
-       "pm": -2
-      },
-      {
-       "name": "LJ Cryer",
-       "starter": false,
-       "min": 15,
-       "pts": 5,
-       "reb": 2,
+       "min": 37,
+       "pts": 24,
+       "reb": 5,
        "ast": 1,
        "stl": 0,
        "blk": 0,
-       "fg": "2-5",
-       "three": "1-3",
-       "ft": "0-0",
-       "pm": -1
-      },
-      {
-       "name": "Graham Ike",
-       "starter": false,
-       "min": 18,
-       "pts": 4,
-       "reb": 2,
-       "ast": 4,
-       "stl": 2,
-       "blk": 0,
-       "fg": "2-3",
-       "three": "0-0",
-       "ft": "0-0",
-       "pm": 3
+       "fg": "9-18",
+       "three": "5-10",
+       "ft": "1-1",
+       "pm": 11
       },
       {
        "name": "Brandon Williams",
        "starter": false,
        "min": 16,
-       "pts": 4,
+       "pts": 17,
        "reb": 1,
-       "ast": 3,
+       "ast": 2,
        "stl": 3,
        "blk": 0,
-       "fg": "2-9",
-       "three": "0-4",
+       "fg": "5-10",
+       "three": "2-5",
+       "ft": "5-6",
+       "pm": -9
+      },
+      {
+       "name": "Charles Bassey",
+       "starter": false,
+       "min": 16,
+       "pts": 12,
+       "reb": 5,
+       "ast": 0,
+       "stl": 0,
+       "blk": 1,
+       "fg": "5-7",
+       "three": "0-0",
+       "ft": "2-2",
+       "pm": 3
+      },
+      {
+       "name": "Yaxel Lendeborg",
+       "starter": true,
+       "min": 34,
+       "pts": 9,
+       "reb": 10,
+       "ast": 8,
+       "stl": 0,
+       "blk": 0,
+       "fg": "3-13",
+       "three": "1-6",
+       "ft": "2-2",
+       "pm": 9
+      },
+      {
+       "name": "Georges Niang",
+       "starter": false,
+       "min": 16,
+       "pts": 5,
+       "reb": 4,
+       "ast": 2,
+       "stl": 0,
+       "blk": 1,
+       "fg": "1-5",
+       "three": "1-4",
+       "ft": "2-2",
+       "pm": -8
+      },
+      {
+       "name": "Draymond Green",
+       "starter": true,
+       "min": 31,
+       "pts": 4,
+       "reb": 5,
+       "ast": 8,
+       "stl": 0,
+       "blk": 0,
+       "fg": "2-6",
+       "three": "0-2",
        "ft": "0-0",
-       "pm": -3
+       "pm": 4
       },
       {
        "name": "Gary Payton II",
        "starter": false,
        "min": 13,
        "pts": 4,
-       "reb": 3,
+       "reb": 5,
        "ast": 1,
-       "stl": 2,
+       "stl": 0,
        "blk": 0,
-       "fg": "2-8",
-       "three": "0-4",
+       "fg": "2-5",
+       "three": "0-1",
        "ft": "0-0",
-       "pm": -9
+       "pm": -1
       },
       {
-       "name": "Malevy Leons",
+       "name": "Gui Santos",
        "starter": true,
-       "min": 14,
+       "min": 23,
        "pts": 2,
-       "reb": 3,
+       "reb": 1,
+       "ast": 2,
+       "stl": 1,
+       "blk": 2,
+       "fg": "1-3",
+       "three": "0-2",
+       "ft": "0-0",
+       "pm": 8
+      },
+      {
+       "name": "Al Horford",
+       "starter": false,
+       "min": 13,
+       "pts": 0,
+       "reb": 1,
        "ast": 0,
        "stl": 0,
+       "blk": 0,
+       "fg": "0-4",
+       "three": "0-4",
+       "ft": "0-0",
+       "pm": -31
+      },
+      {
+       "name": "Will Richard",
+       "starter": false,
+       "min": 11,
+       "pts": 0,
+       "reb": 0,
+       "ast": 0,
+       "stl": 0,
+       "blk": 0,
+       "fg": "0-1",
+       "three": "0-1",
+       "ft": "0-0",
+       "pm": -13
+      }
+     ],
+     "LAC": [
+      {
+       "name": "Aaron Gordon",
+       "starter": true,
+       "min": 32,
+       "pts": 19,
+       "reb": 4,
+       "ast": 5,
+       "stl": 0,
+       "blk": 0,
+       "fg": "5-11",
+       "three": "2-7",
+       "ft": "7-8",
+       "pm": -13
+      },
+      {
+       "name": "Max Strus",
+       "starter": false,
+       "min": 37,
+       "pts": 18,
+       "reb": 12,
+       "ast": 4,
+       "stl": 2,
+       "blk": 0,
+       "fg": "7-14",
+       "three": "4-10",
+       "ft": "0-0",
+       "pm": 13
+      },
+      {
+       "name": "Brook Lopez",
+       "starter": false,
+       "min": 22,
+       "pts": 18,
+       "reb": 7,
+       "ast": 3,
+       "stl": 0,
+       "blk": 1,
+       "fg": "6-8",
+       "three": "5-7",
+       "ft": "1-1",
+       "pm": 22
+      },
+      {
+       "name": "Kobe Sanders",
+       "starter": false,
+       "min": 26,
+       "pts": 16,
+       "reb": 4,
+       "ast": 0,
+       "stl": 1,
+       "blk": 0,
+       "fg": "6-12",
+       "three": "4-6",
+       "ft": "0-0",
+       "pm": 9
+      },
+      {
+       "name": "Brandon Ingram",
+       "starter": true,
+       "min": 36,
+       "pts": 11,
+       "reb": 3,
+       "ast": 6,
+       "stl": 0,
+       "blk": 0,
+       "fg": "3-13",
+       "three": "1-3",
+       "ft": "4-4",
+       "pm": -2
+      },
+      {
+       "name": "Baba Miller",
+       "starter": true,
+       "min": 27,
+       "pts": 11,
+       "reb": 6,
+       "ast": 3,
+       "stl": 1,
        "blk": 2,
-       "fg": "1-1",
+       "fg": "3-8",
+       "three": "1-3",
+       "ft": "4-6",
+       "pm": -22
+      },
+      {
+       "name": "Yanic Konan Niederhauser",
+       "starter": true,
+       "min": 15,
+       "pts": 8,
+       "reb": 5,
+       "ast": 0,
+       "stl": 0,
+       "blk": 1,
+       "fg": "4-5",
        "three": "0-0",
        "ft": "0-0",
-       "pm": -4
+       "pm": -14
+      },
+      {
+       "name": "Jalen Pickett",
+       "starter": false,
+       "min": 17,
+       "pts": 6,
+       "reb": 0,
+       "ast": 5,
+       "stl": 1,
+       "blk": 0,
+       "fg": "3-8",
+       "three": "0-2",
+       "ft": "0-0",
+       "pm": 19
+      },
+      {
+       "name": "Gradey Dick",
+       "starter": false,
+       "min": 13,
+       "pts": 5,
+       "reb": 3,
+       "ast": 3,
+       "stl": 2,
+       "blk": 0,
+       "fg": "1-5",
+       "three": "1-3",
+       "ft": "2-2",
+       "pm": 13
+      },
+      {
+       "name": "Darius Garland",
+       "starter": true,
+       "min": 8,
+       "pts": 2,
+       "reb": 0,
+       "ast": 2,
+       "stl": 2,
+       "blk": 0,
+       "fg": "1-2",
+       "three": "0-1",
+       "ft": "0-0",
+       "pm": 2
+      },
+      {
+       "name": "Cam Christie",
+       "starter": false,
+       "min": 6,
+       "pts": 0,
+       "reb": 0,
+       "ast": 1,
+       "stl": 0,
+       "blk": 0,
+       "fg": "0-1",
+       "three": "0-1",
+       "ft": "0-0",
+       "pm": -2
       }
      ]
     }
    },
    "last": {
-    "date": "2026-12-22",
-    "time": "7:30 PT",
-    "home": true,
-    "opp": "DAL",
-    "opp_name": "Mavericks",
-    "won": false,
-    "score": 118,
-    "opp_score": 128
-   },
-   "next": {
     "date": "2026-12-23",
     "time": "7:30 PT",
     "home": false,
     "opp": "LAC",
-    "opp_name": "Clippers"
+    "opp_name": "Clippers",
+    "won": false,
+    "score": 109,
+    "opp_score": 114
    },
-   "record": "15-14",
+   "next": {
+    "date": "2026-12-25",
+    "time": "7:30 PT",
+    "home": true,
+    "opp": "DEN",
+    "opp_name": "Nuggets"
+   },
+   "record": "15-15",
    "rank": 10,
    "conf": "West"
   }
@@ -481,7 +1089,7 @@
    {
     "abbr": "BOS",
     "name": "Celtics",
-    "w": 21,
+    "w": 22,
     "l": 8,
     "seed": 1,
     "rank": 1,
@@ -491,24 +1099,24 @@
     "abbr": "MIA",
     "name": "Heat",
     "w": 20,
-    "l": 9,
+    "l": 10,
     "seed": 2,
     "rank": 2,
-    "gb": 1.0
+    "gb": 2.0
    },
    {
     "abbr": "PHI",
     "name": "76ers",
     "w": 19,
-    "l": 10,
+    "l": 11,
     "seed": 3,
     "rank": 3,
-    "gb": 2.0
+    "gb": 3.0
    },
    {
     "abbr": "ATL",
     "name": "Hawks",
-    "w": 17,
+    "w": 18,
     "l": 11,
     "seed": 4,
     "rank": 4,
@@ -518,107 +1126,107 @@
     "abbr": "DET",
     "name": "Pistons",
     "w": 17,
-    "l": 12,
+    "l": 13,
     "seed": 5,
     "rank": 5,
-    "gb": 4.0
+    "gb": 5.0
    },
    {
     "abbr": "ORL",
     "name": "Magic",
     "w": 15,
-    "l": 13,
+    "l": 14,
     "seed": 6,
     "rank": 6,
-    "gb": 5.5
+    "gb": 6.5
    },
    {
     "abbr": "NYK",
     "name": "Knicks",
     "w": 15,
-    "l": 14,
+    "l": 15,
     "seed": 7,
     "rank": 7,
-    "gb": 6.0
+    "gb": 7.0
    },
    {
     "abbr": "CLE",
     "name": "Cavaliers",
-    "w": 13,
+    "w": 14,
     "l": 17,
     "seed": 8,
     "rank": 8,
     "gb": 8.5
    },
    {
-    "abbr": "TOR",
-    "name": "Raptors",
-    "w": 12,
+    "abbr": "CHI",
+    "name": "Bulls",
+    "w": 13,
     "l": 17,
     "seed": 9,
     "rank": 9,
     "gb": 9.0
    },
    {
-    "abbr": "CHI",
-    "name": "Bulls",
-    "w": 12,
+    "abbr": "IND",
+    "name": "Pacers",
+    "w": 13,
     "l": 17,
     "seed": 10,
     "rank": 10,
     "gb": 9.0
    },
    {
-    "abbr": "IND",
-    "name": "Pacers",
+    "abbr": "TOR",
+    "name": "Raptors",
     "w": 12,
-    "l": 17,
+    "l": 18,
     "seed": 11,
     "rank": 11,
-    "gb": 9.0
+    "gb": 10.0
+   },
+   {
+    "abbr": "CHA",
+    "name": "Hornets",
+    "w": 11,
+    "l": 18,
+    "seed": 12,
+    "rank": 12,
+    "gb": 10.5
    },
    {
     "abbr": "BKN",
     "name": "Nets",
     "w": 11,
-    "l": 18,
-    "seed": 12,
-    "rank": 12,
-    "gb": 10.0
+    "l": 19,
+    "seed": 13,
+    "rank": 13,
+    "gb": 11.0
    },
    {
     "abbr": "WAS",
     "name": "Wizards",
     "w": 11,
-    "l": 19,
-    "seed": 13,
-    "rank": 13,
-    "gb": 10.5
-   },
-   {
-    "abbr": "CHA",
-    "name": "Hornets",
-    "w": 10,
-    "l": 18,
+    "l": 20,
     "seed": 14,
     "rank": 14,
-    "gb": 10.5
+    "gb": 11.5
    },
    {
     "abbr": "MIL",
     "name": "Bucks",
     "w": 5,
-    "l": 26,
+    "l": 27,
     "seed": 15,
     "rank": 15,
-    "gb": 17.0
+    "gb": 18.0
    }
   ],
   "West": [
    {
     "abbr": "SAS",
     "name": "Spurs",
-    "w": 25,
+    "w": 26,
     "l": 6,
     "seed": 1,
     "rank": 1,
@@ -628,15 +1236,15 @@
     "abbr": "LAL",
     "name": "Lakers",
     "w": 23,
-    "l": 6,
+    "l": 7,
     "seed": 2,
     "rank": 2,
-    "gb": 1.0
+    "gb": 2.0
    },
    {
     "abbr": "HOU",
     "name": "Rockets",
-    "w": 21,
+    "w": 22,
     "l": 8,
     "seed": 3,
     "rank": 3,
@@ -645,7 +1253,7 @@
    {
     "abbr": "MIN",
     "name": "Timberwolves",
-    "w": 20,
+    "w": 21,
     "l": 10,
     "seed": 4,
     "rank": 4,
@@ -654,7 +1262,7 @@
    {
     "abbr": "MEM",
     "name": "Grizzlies",
-    "w": 20,
+    "w": 21,
     "l": 11,
     "seed": 5,
     "rank": 5,
@@ -663,26 +1271,26 @@
    {
     "abbr": "DAL",
     "name": "Mavericks",
-    "w": 17,
+    "w": 18,
     "l": 11,
     "seed": 6,
     "rank": 6,
     "gb": 6.5
    },
    {
-    "abbr": "POR",
-    "name": "Blazers",
-    "w": 17,
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "w": 16,
     "l": 12,
     "seed": 7,
     "rank": 7,
-    "gb": 7.0
+    "gb": 8.0
    },
    {
-    "abbr": "DEN",
-    "name": "Nuggets",
-    "w": 15,
-    "l": 12,
+    "abbr": "POR",
+    "name": "Blazers",
+    "w": 17,
+    "l": 13,
     "seed": 8,
     "rank": 8,
     "gb": 8.0
@@ -690,7 +1298,7 @@
    {
     "abbr": "OKC",
     "name": "Thunder",
-    "w": 15,
+    "w": 16,
     "l": 14,
     "seed": 9,
     "rank": 9,
@@ -700,42 +1308,42 @@
     "abbr": "GSW",
     "name": "Warriors",
     "w": 15,
-    "l": 14,
+    "l": 15,
     "seed": 10,
     "rank": 10,
-    "gb": 9.0
+    "gb": 10.0
    },
    {
     "abbr": "PHX",
     "name": "Suns",
     "w": 15,
-    "l": 14,
+    "l": 15,
     "seed": 11,
     "rank": 11,
-    "gb": 9.0
+    "gb": 10.0
+   },
+   {
+    "abbr": "UTA",
+    "name": "Jazz",
+    "w": 8,
+    "l": 23,
+    "seed": 12,
+    "rank": 12,
+    "gb": 17.5
    },
    {
     "abbr": "NOP",
     "name": "Pelicans",
     "w": 8,
-    "l": 23,
-    "seed": 12,
-    "rank": 12,
-    "gb": 17.0
-   },
-   {
-    "abbr": "UTA",
-    "name": "Jazz",
-    "w": 7,
-    "l": 23,
+    "l": 24,
     "seed": 13,
     "rank": 13,
-    "gb": 17.5
+    "gb": 18.0
    },
    {
     "abbr": "LAC",
     "name": "Clippers",
-    "w": 5,
+    "w": 6,
     "l": 23,
     "seed": 14,
     "rank": 14,
@@ -745,508 +1353,300 @@
     "abbr": "SAC",
     "name": "Kings",
     "w": 4,
-    "l": 24,
+    "l": 25,
     "seed": 15,
     "rank": 15,
-    "gb": 19.5
+    "gb": 20.5
    }
   ]
  },
  "schedule": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "games": []
+  },
+  {
+   "date": "2026-12-25",
    "games": [
     {
-     "id": "401910172",
+     "id": "401909097",
      "state": "pre",
      "completed": false,
-     "detail": "12/23 - 7:00 PM EST",
-     "date": "2026-12-23",
-     "time": "4:00 PT",
+     "detail": "12/25 - 12:00 PM EST",
+     "date": "2026-12-25",
+     "time": "9:00 PT",
      "home": {
-      "abbr": "ATL",
-      "name": "Hawks",
+      "abbr": "NYK",
+      "name": "Knicks",
       "score": 0,
       "winner": false,
-      "record": "17-11"
-     },
-     "away": {
-      "abbr": "DET",
-      "name": "Pistons",
-      "score": 0,
-      "winner": false,
-      "record": "17-12"
-     }
-    },
-    {
-     "id": "401910173",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 7:00 PM EST",
-     "date": "2026-12-23",
-     "time": "4:00 PT",
-     "home": {
-      "abbr": "ORL",
-      "name": "Magic",
-      "score": 0,
-      "winner": false,
-      "record": "15-13"
-     },
-     "away": {
-      "abbr": "CHA",
-      "name": "Hornets",
-      "score": 0,
-      "winner": false,
-      "record": "10-18"
-     }
-    },
-    {
-     "id": "401910174",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 7:00 PM EST",
-     "date": "2026-12-23",
-     "time": "4:00 PT",
-     "home": {
-      "abbr": "WAS",
-      "name": "Wizards",
-      "score": 0,
-      "winner": false,
-      "record": "11-19"
-     },
-     "away": {
-      "abbr": "CLE",
-      "name": "Cavaliers",
-      "score": 0,
-      "winner": false,
-      "record": "13-17"
-     }
-    },
-    {
-     "id": "401910175",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 7:30 PM EST",
-     "date": "2026-12-23",
-     "time": "4:30 PT",
-     "home": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 0,
-      "winner": false,
-      "record": "21-8"
-     },
-     "away": {
-      "abbr": "POR",
-      "name": "Blazers",
-      "score": 0,
-      "winner": false,
-      "record": "17-12"
-     }
-    },
-    {
-     "id": "401910176",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 7:30 PM EST",
-     "date": "2026-12-23",
-     "time": "4:30 PT",
-     "home": {
-      "abbr": "BKN",
-      "name": "Nets",
-      "score": 0,
-      "winner": false,
-      "record": "11-18"
+      "record": "15-15"
      },
      "away": {
       "abbr": "SAS",
       "name": "Spurs",
       "score": 0,
       "winner": false,
-      "record": "25-6"
+      "record": "26-6"
      }
     },
     {
-     "id": "401910177",
+     "id": "401909098",
      "state": "pre",
      "completed": false,
-     "detail": "12/23 - 7:30 PM EST",
-     "date": "2026-12-23",
-     "time": "4:30 PT",
+     "detail": "12/25 - 2:30 PM EST",
+     "date": "2026-12-25",
+     "time": "11:30 PT",
      "home": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": 0,
+      "winner": false,
+      "record": "22-8"
+     },
+     "away": {
       "abbr": "MIA",
       "name": "Heat",
-      "score": 0,
-      "winner": false,
-      "record": "20-9"
-     },
-     "away": {
-      "abbr": "CHI",
-      "name": "Bulls",
-      "score": 0,
-      "winner": false,
-      "record": "12-17"
-     }
-    },
-    {
-     "id": "401910178",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 7:30 PM EST",
-     "date": "2026-12-23",
-     "time": "4:30 PT",
-     "home": {
-      "abbr": "NYK",
-      "name": "Knicks",
-      "score": 0,
-      "winner": false,
-      "record": "15-14"
-     },
-     "away": {
-      "abbr": "UTA",
-      "name": "Jazz",
-      "score": 0,
-      "winner": false,
-      "record": "7-23"
-     }
-    },
-    {
-     "id": "401910179",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 7:30 PM EST",
-     "date": "2026-12-23",
-     "time": "4:30 PT",
-     "home": {
-      "abbr": "PHI",
-      "name": "76ers",
-      "score": 0,
-      "winner": false,
-      "record": "19-10"
-     },
-     "away": {
-      "abbr": "HOU",
-      "name": "Rockets",
-      "score": 0,
-      "winner": false,
-      "record": "21-8"
-     }
-    },
-    {
-     "id": "401910180",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 8:00 PM EST",
-     "date": "2026-12-23",
-     "time": "5:00 PT",
-     "home": {
-      "abbr": "MEM",
-      "name": "Grizzlies",
-      "score": 0,
-      "winner": false,
-      "record": "20-11"
-     },
-     "away": {
-      "abbr": "TOR",
-      "name": "Raptors",
-      "score": 0,
-      "winner": false,
-      "record": "12-17"
-     }
-    },
-    {
-     "id": "401910181",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 8:00 PM EST",
-     "date": "2026-12-23",
-     "time": "5:00 PT",
-     "home": {
-      "abbr": "MIL",
-      "name": "Bucks",
-      "score": 0,
-      "winner": false,
-      "record": "5-26"
-     },
-     "away": {
-      "abbr": "MIN",
-      "name": "Timberwolves",
       "score": 0,
       "winner": false,
       "record": "20-10"
      }
     },
     {
-     "id": "401910182",
+     "id": "401909099",
      "state": "pre",
      "completed": false,
-     "detail": "12/23 - 8:00 PM EST",
-     "date": "2026-12-23",
-     "time": "5:00 PT",
+     "detail": "12/25 - 5:00 PM EST",
+     "date": "2026-12-25",
+     "time": "2:00 PT",
      "home": {
-      "abbr": "NOP",
-      "name": "Pelicans",
+      "abbr": "LAL",
+      "name": "Lakers",
       "score": 0,
       "winner": false,
-      "record": "8-23"
+      "record": "23-7"
+     },
+     "away": {
+      "abbr": "PHI",
+      "name": "76ers",
+      "score": 0,
+      "winner": false,
+      "record": "19-11"
+     }
+    },
+    {
+     "id": "401909100",
+     "state": "pre",
+     "completed": false,
+     "detail": "12/25 - 8:00 PM EST",
+     "date": "2026-12-25",
+     "time": "5:00 PT",
+     "home": {
+      "abbr": "MIN",
+      "name": "Timberwolves",
+      "score": 0,
+      "winner": false,
+      "record": "21-10"
      },
      "away": {
       "abbr": "OKC",
       "name": "Thunder",
       "score": 0,
       "winner": false,
-      "record": "15-14"
+      "record": "16-14"
      }
     },
     {
-     "id": "401910183",
+     "id": "401909101",
      "state": "pre",
      "completed": false,
-     "detail": "12/23 - 9:00 PM EST",
-     "date": "2026-12-23",
-     "time": "6:00 PT",
+     "detail": "12/25 - 10:30 PM EST",
+     "date": "2026-12-25",
+     "time": "7:30 PT",
      "home": {
-      "abbr": "PHX",
-      "name": "Suns",
+      "abbr": "GSW",
+      "name": "Warriors",
       "score": 0,
       "winner": false,
-      "record": "15-14"
-     },
-     "away": {
-      "abbr": "IND",
-      "name": "Pacers",
-      "score": 0,
-      "winner": false,
-      "record": "12-17"
-     }
-    },
-    {
-     "id": "401910184",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 10:00 PM EST",
-     "date": "2026-12-23",
-     "time": "7:00 PT",
-     "home": {
-      "abbr": "LAL",
-      "name": "Lakers",
-      "score": 0,
-      "winner": false,
-      "record": "23-6"
+      "record": "15-15"
      },
      "away": {
       "abbr": "DEN",
       "name": "Nuggets",
       "score": 0,
       "winner": false,
-      "record": "15-12"
-     }
-    },
-    {
-     "id": "401910185",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 10:00 PM EST",
-     "date": "2026-12-23",
-     "time": "7:00 PT",
-     "home": {
-      "abbr": "SAC",
-      "name": "Kings",
-      "score": 0,
-      "winner": false,
-      "record": "4-24"
-     },
-     "away": {
-      "abbr": "DAL",
-      "name": "Mavericks",
-      "score": 0,
-      "winner": false,
-      "record": "17-11"
-     }
-    },
-    {
-     "id": "401910186",
-     "state": "pre",
-     "completed": false,
-     "detail": "12/23 - 10:30 PM EST",
-     "date": "2026-12-23",
-     "time": "7:30 PT",
-     "home": {
-      "abbr": "LAC",
-      "name": "Clippers",
-      "score": 0,
-      "winner": false,
-      "record": "5-23"
-     },
-     "away": {
-      "abbr": "GSW",
-      "name": "Warriors",
-      "score": 0,
-      "winner": false,
-      "record": "15-14"
+      "record": "16-12"
      }
     }
    ]
-  },
-  {
-   "date": "2026-12-24",
-   "games": []
   }
  ],
  "news": {
   "nba": [
    {
-    "headline": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
-    "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-    "published": "2026-12-23T18:51:25Z",
-    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50867672/fantasy-basketball-tips-nba-betting-picks-today"
+    "headline": "NBA on Christmas Day: 2026 schedule, where to watch",
+    "description": "Marquee NBA games are taking place on Christmas Day.",
+    "published": "2026-12-24T13:15:42Z",
+    "link": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch"
    },
    {
-    "headline": "76ers' Wade says team not panicking ahead of game vs. Rockets",
-    "description": "As the 76ers look to avoid losing six of their last seven games, forward Dean Wade said the team isn't panicking ahead of Wednesday night's game against the Rockets.",
-    "published": "2026-12-23T18:50:30Z",
-    "link": "https://www.espn.com/nba/story/_/id/50867702/76ers-wade-says-team-not-panicking-ahead-game-vs-rockets"
+    "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+    "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
+    "published": "2026-12-24T13:02:16Z",
+    "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
    },
    {
-    "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-    "description": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-    "published": "2026-12-23T15:26:40Z",
-    "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+    "headline": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+    "description": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+    "published": "2026-12-24T11:52:11Z",
+    "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
    },
    {
-    "headline": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
-    "description": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
-    "published": "2026-12-23T14:05:16Z",
-    "link": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings"
+    "headline": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
+    "description": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
+    "published": "2026-12-24T13:24:23Z",
+    "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba"
    },
    {
-    "headline": "NBA Power Rankings: The holiday wish list for every team",
-    "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-    "published": "2026-12-23T12:16:27Z",
-    "link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
+    "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+    "description": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
+    "published": "2026-12-24T13:03:58Z",
+    "link": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
    },
    {
-    "headline": "Why Philly embraced LeBron -- and how it compares to L.A.",
-    "description": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A.",
-    "published": "2026-12-23T12:22:15Z",
-    "link": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la"
+    "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+    "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+    "published": "2026-12-24T08:08:43Z",
+    "link": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
    },
    {
-    "headline": "Los Angeles faces Golden State, aims to break home losing streak",
-    "description": "Golden State Warriors (15-14, 10th in the Western Conference) vs. Los Angeles Clippers (5-23, 14th in the Western Conference)",
-    "published": "2026-12-23T07:43:36Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910186"
+    "headline": "Timberwolves host the Thunder for Christmas day matchup",
+    "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+    "published": "2026-12-24T07:03:34Z",
+    "link": "http://www.espn.com/nba/preview?gameId=401909100"
    },
    {
-    "headline": "Flagg, Mavericks take on the Kings",
-    "description": "Dallas Mavericks (17-11, sixth in the Western Conference) vs. Sacramento Kings (4-24, 15th in the Western Conference)",
-    "published": "2026-12-23T07:43:35Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910185"
+    "headline": "Lakers host the 76ers for Christmas day matchup",
+    "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+    "published": "2026-12-24T07:03:33Z",
+    "link": "http://www.espn.com/nba/preview?gameId=401909099"
    },
    {
-    "headline": "Cleveland takes on Washington for conference matchup",
-    "description": "Cleveland Cavaliers (13-17, eighth in the Eastern Conference) vs. Washington Wizards (11-19, 13th in the Eastern Conference)",
-    "published": "2026-12-23T07:40:36Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910174"
+    "headline": "Knicks host the Spurs in Christmas day action",
+    "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
+    "published": "2026-12-24T07:03:32Z",
+    "link": "http://www.espn.com/nba/preview?gameId=401909097"
    },
    {
-    "headline": "Memphis hosts Toronto after Quickley's 40-point game",
-    "description": "Toronto Raptors (12-17, ninth in the Eastern Conference) vs. Memphis Grizzlies (20-11, fifth in the Western Conference)",
-    "published": "2026-12-23T07:40:35Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910180"
+    "headline": "Boston hosts Miami in Christmas day action",
+    "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
+    "published": "2026-12-24T07:02:45Z",
+    "link": "http://www.espn.com/nba/preview?gameId=401909098"
    },
    {
-    "headline": "Daniels, Hawks to host Thompson and the Pistons",
-    "description": "Detroit Pistons (17-12, fifth in the Eastern Conference) vs. Atlanta Hawks (17-11, fourth in the Eastern Conference)",
-    "published": "2026-12-23T07:40:34Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910172"
+    "headline": "Warriors host the Nuggets in Christmas day action",
+    "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
+    "published": "2026-12-24T07:02:44Z",
+    "link": "http://www.espn.com/nba/preview?gameId=401909101"
    },
    {
-    "headline": "New Orleans hosts Oklahoma City on 8-game home slide",
-    "description": "Oklahoma City Thunder (15-14, ninth in the Western Conference) vs. New Orleans Pelicans (8-23, 12th in the Western Conference)",
-    "published": "2026-12-23T07:40:32Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910182"
+    "headline": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
+    "description": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing.",
+    "published": "2026-12-24T13:32:09Z",
+    "link": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets"
    },
    {
-    "headline": "Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
-    "description": "— Cooper Flagg had 29 points, seven rebounds and seven assists a day after celebrating his 20th birthday, Zaccharie Risacher scored 20, and the Dallas Mavericks beat the undermanned Golden State Warriors missing Stephen Curry 128-118 on Tuesday night.",
-    "published": "2026-12-23T06:57:47Z",
-    "link": "http://www.espn.com/nba/recap?gameId=401910171"
+    "headline": "Golden State Warriors vs. LA Clippers: Game Highlights",
+    "description": "Golden State Warriors vs. LA Clippers: Game Highlights",
+    "published": "2026-12-24T06:23:58Z",
+    "link": "https://www.espn.com/video/clip/_/id/50871498/game-highlights"
    },
    {
-    "headline": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
-    "description": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
-    "published": "2026-12-23T06:04:10Z",
-    "link": "https://www.espn.com/video/clip/_/id/50865072/game-highlights"
+    "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
+    "description": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
+    "published": "2026-12-24T08:20:31Z",
+    "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
    },
    {
-    "headline": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
-    "description": "— Duncan Robinson scored 22 points, Daniss Jenkins had 21 and the Detroit Pistons beat the Oklahoma City Thunder 127-117 on Tuesday night in a matchup of short-handed teams.",
-    "published": "2026-12-23T04:18:32Z",
-    "link": "http://www.espn.com/nba/recap?gameId=401910170"
+    "headline": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
+    "description": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
+    "published": "2026-12-24T06:14:32Z",
+    "link": "http://www.espn.com/nba/recap?gameId=401910186"
    },
    {
-    "headline": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
-    "description": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
-    "published": "2026-12-23T03:53:03Z",
-    "link": "https://www.espn.com/video/clip/_/id/50864388/game-highlights"
+    "headline": "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
+    "description": "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday.",
+    "published": "2026-12-24T06:11:42Z",
+    "link": "http://www.espn.com/nba/recap?gameId=401910185"
    },
    {
-    "headline": "Dybantsa and George each score 23 points as the Wizards beat the Raptors 109-102",
-    "description": "— AJ Dybantsa and Kyshawn George each scored 23 points, and the Washington Wizards beat the Toronto Raptors 109-102 on Tuesday night.",
-    "published": "2026-12-23T03:13:33Z",
-    "link": "http://www.espn.com/nba/recap?gameId=401910169"
+    "headline": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
+    "description": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
+    "published": "2026-12-24T05:55:00Z",
+    "link": "https://www.espn.com/video/clip/_/id/50871433/game-highlights"
    },
    {
-    "headline": "Toronto Raptors vs. Washington Wizards: Game Highlights",
-    "description": "Toronto Raptors vs. Washington Wizards: Game Highlights",
-    "published": "2026-12-23T03:06:11Z",
-    "link": "https://www.espn.com/video/clip/_/id/50864032/game-highlights"
+    "headline": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
+    "description": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
+    "published": "2026-12-24T05:48:56Z",
+    "link": "https://www.espn.com/video/clip/_/id/50871422/game-highlights"
    },
    {
-    "headline": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
-    "description": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
-    "published": "2026-12-22T23:26:27Z",
-    "link": "https://www.espn.com/video/clip/_/id/50862454/dunk-halls-spurs-knicks-christmas-day"
+    "headline": "Lakers' Luka Doncic injures right quad against Nuggets",
+    "description": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said.",
+    "published": "2026-12-24T07:11:23Z",
+    "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets"
    },
    {
-    "headline": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
-    "description": "The Bucks have fired general manager Jon Horst in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
-    "published": "2026-12-23T13:09:07Z",
-    "link": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+    "headline": "Heat say dancer awake and alert after medical emergency during halftime performance",
+    "description": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team.",
+    "published": "2026-12-24T05:17:46Z",
+    "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
    },
    {
-    "headline": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
-    "description": "The 76ers, who were already going to be without Joel Embiid, have now ruled LeBron James out for Wednesday night's game against the Rockets.",
-    "published": "2026-12-22T23:14:31Z",
-    "link": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
+    "headline": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
+    "description": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
+    "published": "2026-12-24T04:36:25Z",
+    "link": "https://www.espn.com/video/clip/_/id/50871167/game-highlights"
    },
    {
-    "headline": "NBA owners unanimously approve Las Vegas expansion team",
-    "description": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is $10.5 billion.",
-    "published": "2026-12-23T11:40:40Z",
-    "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+    "headline": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
+    "description": "— Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns' winning streak at five games.",
+    "published": "2026-12-24T04:27:33Z",
+    "link": "http://www.espn.com/nba/recap?gameId=401910183"
    },
    {
-    "headline": "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
-    "description": "The NBA is nearing official expansion into Las Vegas and Seattle. Here's what that means for the league and cities involved.",
-    "published": "2026-12-22T22:37:37Z",
-    "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates"
+    "headline": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+    "description": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
+    "published": "2026-12-24T13:01:15Z",
+    "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal"
    },
    {
-    "headline": "Windy: Bucks facing brutal future after cap circumvention punishment",
-    "description": "Windy: Bucks facing brutal future after cap circumvention punishment ",
-    "published": "2026-12-22T21:57:04Z",
-    "link": "https://www.espn.com/video/clip/_/id/50861798/bucks-facing-brutal-future-cap-circumvention-punishment"
+    "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
+    "description": "— Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
+    "published": "2026-12-24T04:35:32Z",
+    "link": "http://www.espn.com/nba/recap?gameId=401910180"
    },
    {
-    "headline": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
-    "description": "Here's what to know about the animated showdown between the Knicks and Spurs.",
-    "published": "2026-12-23T15:03:37Z",
-    "link": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game"
+    "headline": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
+    "description": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
+    "published": "2026-12-24T03:50:43Z",
+    "link": "https://www.espn.com/video/clip/_/id/50870909/game-highlights"
    }
   ],
   "POR": [
+   {
+    "headline": "Tatum scores 26, Celtics came alive in second half to beat Trail Blazers 107-104 in OT",
+    "description": "— Jayson Tatum scored 26 points, including five in overtime, and the Boston Celtics rallied in the second half to extend their win streak to 10 games with a 107-104 victory over the Portland Trail Blazers on Wednesday night.",
+    "published": "2026-12-24T03:43:32Z",
+    "link": "http://www.espn.com/nba/recap?gameId=401910175"
+   },
+   {
+    "headline": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
+    "description": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
+    "published": "2026-12-24T03:33:37Z",
+    "link": "https://www.espn.com/video/clip/_/id/50870807/game-highlights"
+   },
    {
     "headline": "NBA Power Rankings: The holiday wish list for every team",
     "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
@@ -1384,21 +1784,39 @@
     "description": "Shams Charania: Damian Lillard's possible new blood clot under NBA review",
     "published": "2026-12-15T21:07:36Z",
     "link": "https://www.espn.com/video/clip/_/id/50791603/damian-lillard-possible-new-blood-clot-nba-review"
-   },
-   {
-    "headline": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-    "description": "Damian Lillard is under review by the NBA's Fitness to Play panel over the possibility of a new blood clot in his right calf, sources told ESPN.",
-    "published": "2026-12-16T03:42:05Z",
-    "link": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot"
-   },
-   {
-    "headline": "NBA trade deadline: Every player who can and cannot be dealt",
-    "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-    "published": "2026-12-15T23:12:29Z",
-    "link": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
    }
   ],
   "GSW": [
+   {
+    "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+    "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
+    "published": "2026-12-24T13:02:16Z",
+    "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+   },
+   {
+    "headline": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+    "description": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+    "published": "2026-12-24T11:52:11Z",
+    "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+   },
+   {
+    "headline": "Warriors host the Nuggets in Christmas day action",
+    "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
+    "published": "2026-12-24T07:02:44Z",
+    "link": "http://www.espn.com/nba/preview?gameId=401909101"
+   },
+   {
+    "headline": "Golden State Warriors vs. LA Clippers: Game Highlights",
+    "description": "Golden State Warriors vs. LA Clippers: Game Highlights",
+    "published": "2026-12-24T06:23:58Z",
+    "link": "https://www.espn.com/video/clip/_/id/50871498/game-highlights"
+   },
+   {
+    "headline": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
+    "description": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
+    "published": "2026-12-24T06:14:32Z",
+    "link": "http://www.espn.com/nba/recap?gameId=401910186"
+   },
    {
     "headline": "NBA Power Rankings: The holiday wish list for every team",
     "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
@@ -1518,36 +1936,6 @@
     "description": "The Warriors were without Stephen Curry against the Pacers because of inflammation in his right elbow.",
     "published": "2026-12-17T02:32:38Z",
     "link": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
-   },
-   {
-    "headline": "NBA Power Rankings: Every team's most impactful bench player",
-    "description": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
-    "published": "2026-12-16T16:40:45Z",
-    "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
-   },
-   {
-    "headline": "NBA trade deadline: Every player who can and cannot be dealt",
-    "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-    "published": "2026-12-15T23:12:29Z",
-    "link": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
-   },
-   {
-    "headline": "Curry leads Golden State against Indiana after 40-point game",
-    "description": "Golden State Warriors (14-11, ninth in the Western Conference) vs. Indiana Pacers (10-15, 11th in the Eastern Conference)",
-    "published": "2026-12-15T07:02:41Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910120"
-   },
-   {
-    "headline": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
-    "description": "On the same night Warriors star Stephen Curry reached 40 points for the 79th time in his illustrious career, second-year Grizzlies guard Cedric Coward outdueled him with 44 points of his own in a 135-129 win.",
-    "published": "2026-12-15T13:41:56Z",
-    "link": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors"
-   },
-   {
-    "headline": "Coward scores career-high 44 as Grizzlies overcome Curry's 40 and beat Warriors 135-129",
-    "description": "— Cedric Coward scored a career-high 44 points and the Memphis Grizzlies overcame a 40-point effort from Stephen Curry to beat the Golden State Warriors 135-129 on Monday night.",
-    "published": "2026-12-15T04:19:39Z",
-    "link": "http://www.espn.com/nba/recap?gameId=401910110"
    }
   ]
  },
