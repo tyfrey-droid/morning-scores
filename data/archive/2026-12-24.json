@@ -1,0 +1,339 @@
+{
+  "issue_date": "2026-12-24",
+  "number_of_day": {
+    "value": "27,000",
+    "text": "Career points for Stephen Curry after last night, making him the 15th player in NBA history to reach that mark."
+  },
+  "POR": {
+    "kind": "recap",
+    "toc": "Celtics 107, Blazers 104 (OT)",
+    "kicker": "Blazers · Wed at Boston",
+    "headline": "Celtics 107, Blazers 104 in OT: Portland lets a late lead get away",
+    "dek": "Portland led 90–86 with 33 seconds left in regulation. Then Jayson Tatum tied it with a layup under three seconds from the end, and Boston, winner of 10 straight, ran off 11 points in a row in overtime.",
+    "sections": [
+      {
+        "heading": "Where the lead went",
+        "paragraphs": [
+          "The Blazers won the first quarter 31–29 and the second 20–11 to lead 51–40 at halftime. Then the third quarter flipped. Boston won it 28–15 and went up 68–66.",
+          "Jrue Holiday's basket made it 90–86 with 33 seconds left. Paul George answered with a layup, and Tatum drove for the tying layup with 2.8 seconds on the clock. Deni Avdija's three at the buzzer missed. In overtime, Portland led 95–90 before Boston scored 11 straight."
+        ],
+        "math": [
+          {
+            "label": "Blazers' lead at halftime (51 to 40)",
+            "value": "+11"
+          },
+          {
+            "label": "Third quarter (15 to 28)",
+            "value": "−13"
+          },
+          {
+            "label": "Fourth quarter (24 to 22)",
+            "value": "+2"
+          },
+          {
+            "label": "Overtime (14 to 17)",
+            "value": "−3"
+          },
+          {
+            "label": "Final margin",
+            "value": "−3"
+          }
+        ]
+      },
+      {
+        "heading": "Boston's extra shots",
+        "paragraphs": [
+          "Boston shot poorly, 37 of 107 (34.6%). Portland shot 37 of 93 (39.8%) and made 16 threes to Boston's 13. But the Celtics got 14 more shots because they owned the glass. They grabbed 26 offensive rebounds, rebounds off their own misses, to Portland's 7."
+        ],
+        "stats": [
+          {
+            "value": "+14",
+            "label": "Boston's extra shots"
+          },
+          {
+            "value": "61–45",
+            "label": "Total rebounds"
+          },
+          {
+            "value": "26–7",
+            "label": "Offensive rebounds"
+          }
+        ]
+      },
+      {
+        "heading": "Avdija comes close",
+        "paragraphs": [
+          "Avdija played 44 minutes and had 27 points, 12 rebounds and 9 assists, one assist short of a triple-double. Toumani Camara scored 25 and made 6 of 11 threes. Tatum led Boston with 26, five of them in overtime."
+        ],
+        "bars": {
+          "rows": [
+            {
+              "label": "Deni Avdija",
+              "value": 27,
+              "display": "27",
+              "color": "var(--POR)"
+            },
+            {
+              "label": "Toumani Camara",
+              "value": 25,
+              "display": "25",
+              "color": "var(--POR)"
+            },
+            {
+              "label": "Jrue Holiday",
+              "value": 15,
+              "display": "15",
+              "color": "var(--POR)"
+            },
+            {
+              "label": "Sidy Cissoko",
+              "value": 11,
+              "display": "11",
+              "color": "var(--POR)"
+            }
+          ],
+          "note": "Blazers' top scorers"
+        }
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "Portland is 17–13 and eighth in the West. Boston is 22–8 and has won 10 in a row, or 11 counting the NBA Cup final. The Blazers play Saturday at Washington at 10:00 a.m. Pacific."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ESPN: Tatum scores 26, Celtics beat Trail Blazers 107-104 in OT",
+        "url": "http://www.espn.com/nba/recap?gameId=401910175"
+      },
+      {
+        "title": "NBA.com: Keys to the Game, Celtics 107, Trail Blazers 104 (OT)",
+        "url": "https://www.nba.com/celtics/news/game-recap-keys-20261223-porbos"
+      },
+      {
+        "title": "Yahoo Sports: Trail Blazers Push Celtics to Overtime but Fall Short in Boston",
+        "url": "https://sports.yahoo.com/nba/articles/trail-blazers-push-celtics-overtime-041737659.html"
+      }
+    ]
+  },
+  "GSW": {
+    "kind": "recap",
+    "toc": "Clippers 114, Warriors 109",
+    "kicker": "Warriors · Wed at the Clippers",
+    "headline": "Clippers 114, Warriors 109: Curry reaches 27,000, but the rally falls short",
+    "dek": "Stephen Curry came back from a sore right elbow with 32 points and became the 15th player in NBA history to reach 27,000. But the Clippers, 5–23 coming in, led by as many as 23 and ended an eight-game losing streak.",
+    "sections": [
+      {
+        "heading": "A rally that came too late",
+        "paragraphs": [
+          "Golden State trailed 58–46 at halftime and 89–72 after three quarters. Then the Warriors scored 37 points in the fourth, their best quarter of the night, while the Clippers scored 25. It got the gap down to 5, but no closer."
+        ],
+        "math": [
+          {
+            "label": "Clippers' lead after three quarters (89 to 72)",
+            "value": "+17"
+          },
+          {
+            "label": "Warriors' fourth-quarter edge (37 to 25)",
+            "value": "−12"
+          },
+          {
+            "label": "Final margin",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "heading": "Curry's night",
+        "paragraphs": [
+          "Curry hit 27,000 career points late in the first half, on the second of three free throws. He finished with 32 points and 10 rebounds in 31 minutes. His shots were off: 8 of 22 from the field and 5 of 17 from three. He made all 11 free throws. Coach Steve Kerr said the team isn't sure how much the elbow will need to be managed going forward."
+        ],
+        "bars": {
+          "rows": [
+            {
+              "label": "Threes (5 × 3)",
+              "value": 15,
+              "display": "15",
+              "color": "var(--GSW)"
+            },
+            {
+              "label": "Free throws",
+              "value": 11,
+              "display": "11",
+              "color": "var(--gold)"
+            },
+            {
+              "label": "Twos (3 × 2)",
+              "value": 6,
+              "display": "6",
+              "color": "var(--soft)"
+            }
+          ],
+          "note": "How Curry's 32 points added up"
+        }
+      },
+      {
+        "heading": "Running the floor",
+        "paragraphs": [
+          "The Clippers made 18 of 43 threes (41.9%) and the Warriors made 14 of 52 (26.9%). The Clippers also won the race down the court, scoring 19 fast-break points, points off quick runs after a steal or a miss, to Golden State's 2. Brandin Podziemski scored 24, and Brandon Williams added 17 in just 16 minutes off the bench. Aaron Gordon, in his second game for LA, scored 19."
+        ],
+        "bars": {
+          "rows": [
+            {
+              "label": "Clippers",
+              "value": 19,
+              "display": "19",
+              "color": "var(--soft)"
+            },
+            {
+              "label": "Warriors",
+              "value": 2,
+              "display": "2",
+              "color": "var(--GSW)"
+            }
+          ],
+          "note": "Fast-break points"
+        }
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "Golden State is 15–15 and 10th in the West. Curry is expected to play on Christmas night when the Warriors host Denver at 7:30 p.m. Pacific."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ESPN: Clippers spoil Stephen Curry's milestone night for their 6th victory",
+        "url": "http://www.espn.com/nba/recap?gameId=401910186"
+      },
+      {
+        "title": "ABC News (AP): Clippers spoil Stephen Curry's milestone night",
+        "url": "https://abcnews.com/Sports/wireStory/clippers-spoil-stephen-currys-milestone-night-6th-victory-139163044"
+      },
+      {
+        "title": "Yahoo Sports: Steve Kerr's Stephen Curry update is ominous even after big game vs. Clippers",
+        "url": "https://sports.yahoo.com/nba/articles/steve-kerr-stephen-curry-ominous-082734418.html"
+      }
+    ]
+  },
+  "story": {
+    "toc": "Doncic hurt in Lakers' loss",
+    "kicker": "Around the NBA · Lakers",
+    "headline": "Luka Doncic hurt in Lakers' loss; Christmas status still unknown",
+    "dek": "A knee to the leg ended Luka Doncic's night in the third quarter of a 132–110 loss to Denver. The NBA's leading scorer has a bruised right thigh, and the Lakers haven't said whether he will play the 76ers on Christmas.",
+    "sections": [
+      {
+        "heading": "What happened",
+        "paragraphs": [
+          "Denver led 88–70 midway through the third quarter when Nuggets forward Rui Hachimura's knee hit Doncic's right leg as he drove to the basket. He was ruled out for the rest of the game with 24 points and 8 assists. Denver won 132–110, and the Lakers fell to 23–7.",
+          "The injury is a right quad contusion. The quad is the big muscle on the front of the thigh, and a contusion is a deep bruise. ESPN's Dave McMenamin reported, citing a source, that no scans are expected to be needed. Doncic has played 25 of the Lakers' 30 games, missing three earlier this season with a bruised right calf."
+        ],
+        "stats": [
+          {
+            "value": "24",
+            "label": "Points before leaving"
+          },
+          {
+            "value": "8",
+            "label": "Assists before leaving"
+          },
+          {
+            "value": "25 of 30",
+            "label": "Games played"
+          }
+        ]
+      },
+      {
+        "heading": "A historic scoring pace",
+        "paragraphs": [
+          "A scoring tracker from RG.org on Dec. 22 had Doncic at 36.4 points per game, with 837 points in 23 games. If he kept that up all year, it would be the best average since Michael Jordan's 37.1 in 1986–87. Last season Doncic led the league at 33.5."
+        ],
+        "stats": [
+          {
+            "value": "36.4",
+            "label": "Doncic this season"
+          },
+          {
+            "value": "37.1",
+            "label": "Jordan, 1986–87"
+          },
+          {
+            "value": "36.1",
+            "label": "Harden, 2018–19"
+          }
+        ]
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "The Lakers are second in the West and host the 76ers on Christmas at 2:00 p.m. Pacific, with LeBron James, now a 76er, returning to Los Angeles. Doncic's status should get clearer after he is re-checked Thursday and the injury report comes out."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Yahoo Sports: Lakers crumble after Luka Doncic's injury",
+        "url": "https://sports.yahoo.com/nba/articles/lakers-crumble-luka-doncic-injury-084656839.html"
+      },
+      {
+        "title": "IBTimes: Luka Doncic Injury Update, Quad Contusion Clouds Christmas Showdown",
+        "url": "https://www.ibtimes.com.au/luka-doncic-christmas-day-availability-quad-injury-1881759"
+      },
+      {
+        "title": "The Big Lead: Luka Doncic injury update",
+        "url": "https://www.thebiglead.com/luka-doncic-injury-update-lakers-star-good-news-76ers-game/"
+      },
+      {
+        "title": "RG.org: Luka Doncic's 36.4-point pace is the NBA's best since Michael Jordan",
+        "url": "https://rg.org/research/instant-insights/luka-doncics-36-4-point-pace-is-the-nbas-best-since-michael-jordan"
+      }
+    ]
+  },
+  "stat_lab": [
+    {
+      "title": "Free throw percentage",
+      "intro": "A free throw is a free shot worth 1 point. Divide the shots a team made by the shots it tried, then multiply by 100 to make a percent.",
+      "formula": "Made ÷ Tried = Decimal",
+      "work": [
+        "Warriors: 23 ÷ 24 = about **0.958**",
+        "As a percent: 0.958 × 100 = **95.8%**",
+        "Clippers: 18 ÷ 21 = about **0.857**",
+        "As a percent: 0.857 × 100 = **85.7%**"
+      ],
+      "try_it": {
+        "question": "The Blazers made 14 of 18 free throws. What is their free throw percentage?",
+        "answer": "14 ÷ 18 = about **0.778**, which is about **77.8%**."
+      }
+    },
+    {
+      "title": "Share of the rebounds",
+      "intro": "Every missed shot is a chance for a rebound. Add both teams' rebounds to get all of them, then see what share one team grabbed.",
+      "formula": "Team rebounds ÷ All rebounds = Share",
+      "steps": [
+        "All rebounds: 61 + 45 = **106**",
+        "Boston's share: 61 ÷ 106 = about **0.575**",
+        "As a percent: 0.575 × 100 = **57.5%**"
+      ],
+      "try_it": {
+        "question": "What share of the rebounds did the Blazers grab?",
+        "answer": "45 ÷ 106 = about **0.425**, which is about **42.5%**."
+      }
+    },
+    {
+      "title": "Scoring pace",
+      "intro": "Multiply a scorer's average by the 82 games in a season to see how many points he would score if he never missed a game.",
+      "formula": "Points per game × Games = Season total",
+      "work": [
+        "Doncic's average: 837 ÷ 23 = about **36.4**",
+        "Pace for 82 games: 36.4 × 82 = about **2,985**"
+      ],
+      "try_it": {
+        "question": "At 36.4 points a night, how many points would Doncic score in 5 games?",
+        "answer": "36.4 × 5 = **182** points."
+      }
+    }
+  ],
+  "closing": "Merry Christmas! No games tonight. Friday brings five, ending with the Nuggets at the Warriors at 7:30 p.m. Pacific. The Blazers are back Saturday."
+}
