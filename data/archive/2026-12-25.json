@@ -1,0 +1,350 @@
+{
+ "issue_date": "2026-12-25",
+ "number_of_day": {
+  "value": "244 days",
+  "text": "The time between Donte DiVincenzo's torn Achilles on April 25 and his return tonight, one of the fastest comebacks from that injury the NBA has seen."
+ },
+ "POR": {
+  "kind": "feature",
+  "toc": "Blazers hold eighth in a tight West race",
+  "kicker": "Blazers · Saturday at Washington",
+  "headline": "Blazers sit eighth in a crowded West race and head to Washington",
+  "dek": "Portland is 17–13 and holds the eighth spot, but five teams are packed within three wins of each other. After a loss in overtime at Boston, the Blazers get a Wizards team that is 11–20.",
+  "sections": [
+   {
+    "heading": "A packed middle of the West",
+    "paragraphs": [
+     "Teams ranked sixth through tenth in the West are separated by just 3 wins. Dallas is sixth at 18–11. Denver is seventh at 16–12, Portland is eighth at 17–13, Oklahoma City is ninth at 16–14 and Golden State is tenth at 15–15.",
+     "Why is Denver ahead of Portland with fewer wins? The standings go by winning percentage, which is wins divided by games played. Denver's is .571 and Portland's is .567. The Blazers are 1.5 games behind sixth-place Dallas and 2 games ahead of the Warriors."
+    ],
+    "bars": {
+     "rows": [
+      {
+       "label": "Mavericks (6th)",
+       "value": 18,
+       "display": "18–11",
+       "color": "var(--soft)"
+      },
+      {
+       "label": "Nuggets (7th)",
+       "value": 16,
+       "display": "16–12",
+       "color": "var(--soft)"
+      },
+      {
+       "label": "Blazers (8th)",
+       "value": 17,
+       "display": "17–13",
+       "color": "var(--POR)"
+      },
+      {
+       "label": "Thunder (9th)",
+       "value": 16,
+       "display": "16–14",
+       "color": "var(--soft)"
+      },
+      {
+       "label": "Warriors (10th)",
+       "value": 15,
+       "display": "15–15",
+       "color": "var(--GSW)"
+      }
+     ],
+     "note": "Bars show wins. The records are wins–losses."
+    }
+   },
+   {
+    "heading": "Four games, two stories",
+    "paragraphs": [
+     "Portland beat Indiana 108–100, with Ja Morant scoring 21 points and handing out 13 assists. Then came a 119–108 overtime win over Charlotte, where Morant scored a season-high 31 and Toumani Camara scored 8 of his 23 points in the extra period.",
+     "The last two games went the other way. Brooklyn won 112–95, and Boston won 107–104 in overtime. Morant broke his nose in the Brooklyn game and missed the Boston game, so his status is the thing to watch."
+    ],
+    "math": [
+     {
+      "label": "Win over Indiana",
+      "value": "+8"
+     },
+     {
+      "label": "Win over Charlotte",
+      "value": "+11"
+     },
+     {
+      "label": "Loss to Brooklyn",
+      "value": "−17"
+     },
+     {
+      "label": "Loss to Boston",
+      "value": "−3"
+     },
+     {
+      "label": "Total margin over the four games",
+      "value": "−1"
+     }
+    ]
+   },
+   {
+    "heading": "Saturday at Washington",
+    "paragraphs": [
+     "The Blazers play the Wizards at 10 a.m. Pacific. Washington is 11–20 and 14th in the East. Anthony Davis leads the Wizards with 24.3 points and 11.3 rebounds a game.",
+     "Portland has Deni Avdija, who averages 23.4 points, 7.5 rebounds and 6.4 assists. The Blazers are 10–7 on the road this season, but only 8–12 against teams with winning records. A win over a team below .500 is the kind that keeps them ahead of the pack."
+    ],
+    "stats": [
+     {
+      "value": "17–13",
+      "label": "Blazers' record"
+     },
+     {
+      "value": "1.5",
+      "label": "Games behind Dallas"
+     },
+     {
+      "value": "10–7",
+      "label": "Blazers on the road"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: Washington plays Portland in non-conference matchup",
+    "url": "http://www.espn.com/nba/preview?gameId=401910187"
+   },
+   {
+    "title": "MyMotherLode: Washington plays Portland in non-conference matchup",
+    "url": "https://mymotherlode.com/sports/basketball-general-news/11414627/washington-plays-portland-in-non-conference-matchup.html"
+   },
+   {
+    "title": "ESPN: Blazers beat the Pacers 108-100",
+    "url": "http://www.espn.com/nba/recap?gameId=401910130"
+   },
+   {
+    "title": "ESPN: Camara's overtime help ends Hornets' win streak",
+    "url": "http://www.espn.com/nba/recap?gameId=401910145"
+   },
+   {
+    "title": "ESPN: Nets beat the Blazers 112-95",
+    "url": "http://www.espn.com/nba/recap?gameId=401910162"
+   },
+   {
+    "title": "Heavy: Celtics vs. Blazers injury news",
+    "url": "https://heavy.com/sports/nba/boston-celtics/celtics-ja-morant-injury-news-christmas-day/"
+   }
+  ]
+ },
+ "GSW": {
+  "kind": "feature",
+  "toc": "Curry's Christmas night vs. Denver",
+  "kicker": "Warriors · Christmas night vs. Denver",
+  "headline": "Curry is hot, but Christmas has never been his best night",
+  "dek": "The Warriors host the Nuggets tonight at 7:30 Pacific in their 14th straight Christmas game. Stephen Curry has scored 34 points a night lately, but he averages just 18.1 on Dec. 25.",
+  "sections": [
+   {
+    "heading": "Curry's Christmas problem",
+    "paragraphs": [
+     "In 12 Christmas games, Curry averages 18.1 points while shooting 35.0% from the field and 27.2% from three. His best was 38 points in 2024, in a close loss to the Lakers.",
+     "His recent games are a different story. He scored 40 at Memphis, 31 against Milwaukee and 32 at the Clippers, which is an average of about 34.3. In that last game he also passed 27,000 career points."
+    ],
+    "bars": {
+     "rows": [
+      {
+       "label": "Curry's Christmas average",
+       "value": 18.1,
+       "display": "18.1",
+       "color": "var(--soft)"
+      },
+      {
+       "label": "Dec. 23 at Clippers",
+       "value": 32,
+       "display": "32",
+       "color": "var(--GSW)"
+      },
+      {
+       "label": "Dec. 20 vs. Bucks",
+       "value": 31,
+       "display": "31",
+       "color": "var(--GSW)"
+      },
+      {
+       "label": "Dec. 15 at Memphis",
+       "value": 40,
+       "display": "40",
+       "color": "var(--GSW)"
+      }
+     ],
+     "note": "Points per game, Curry's Christmas career against his last three games."
+    }
+   },
+   {
+    "heading": "A team that needs him",
+    "paragraphs": [
+     "Golden State is 15–15 and tenth in the West. Denver is 16–12 and seventh. The Warriors are 11–6 with Curry in the lineup and 4–9 without him.",
+     "His right shooting elbow is the worry. Coach Steve Kerr has called the problem \"a little bit of a mystery,\" and tests showed no structural damage. Curry is expected to play."
+    ]
+   },
+   {
+    "heading": "Christmas history",
+    "paragraphs": [
+     "The Warriors are 16–19 all-time on Christmas, and 11–6 when they are at home. Last year they beat Dallas 126–116, with 23 points from Curry.",
+     "Denver's Nikola Jokic averages 23.6 points, 10.1 rebounds and 8.9 assists a game, one of the most complete stat lines in the league."
+    ],
+    "stats": [
+     {
+      "value": "16–19",
+      "label": "Warriors' all-time Christmas record"
+     },
+     {
+      "value": "11–6",
+      "label": "Warriors with Curry this season"
+     },
+     {
+      "value": "4–9",
+      "label": "Warriors without Curry"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "NBC Sports Bay Area: Christmas Day schedule reveal",
+    "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/christmas-day-schedule-reveal-2026/1955748/"
+   },
+   {
+    "title": "CBS Sports: Curry nears 27,000 points as Warriors visit Clippers",
+    "url": "https://www.cbssports.com/nba/news/stephen-curry-nears-27000-points-as-warriors-visit-reeling-clippers/"
+   },
+   {
+    "title": "Yardbarker: Curry elbow mystery leaves Warriors guessing",
+    "url": "https://www.yardbarker.com/nba/articles/stephen_curry_elbow_mystery_leaves_warriors_guessing/s1_17812_44725870"
+   },
+   {
+    "title": "IBTimes: Nuggets vs. Warriors Christmas Day preview",
+    "url": "https://www.ibtimes.com.au/nuggets-warriors-christmas-day-jokic-curry-preview-1881801"
+   },
+   {
+    "title": "ESPN: Curry plays through elbow injury as Warriors lose to Clippers",
+    "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+   }
+  ]
+ },
+ "story": {
+  "toc": "DiVincenzo returns from a torn Achilles",
+  "kicker": "Timberwolves · Christmas Day vs. Thunder",
+  "headline": "Donte DiVincenzo returns on Christmas, eight months after a torn Achilles",
+  "dek": "Minnesota guard Donte DiVincenzo will play his first game of the season today, exactly eight months after he ruptured his right Achilles tendon in the playoffs. ESPN called it one of the fastest Achilles recoveries in NBA history.",
+  "sections": [
+   {
+    "heading": "The injury and the comeback",
+    "paragraphs": [
+     "The Achilles is the thick tendon that connects the calf muscle to the heel bone. DiVincenzo ruptured his on April 25, in the first round of the playoffs against Denver, and had surgery the next day.",
+     "On Nov. 24 the Timberwolves cleared him for team basketball activities. Now he is set to return when Minnesota hosts Oklahoma City at 5 p.m. Pacific, the fourth game of this year's Christmas slate."
+    ],
+    "stats": [
+     {
+      "value": "244",
+      "label": "Days from injury to return"
+     },
+     {
+      "value": "82",
+      "label": "Games he played last season"
+     }
+    ]
+   },
+   {
+    "heading": "What he brings back",
+    "paragraphs": [
+     "Last season DiVincenzo played all 82 games and started every one. He averaged 12.2 points, 3.8 assists and 30.4 minutes a night.",
+     "His best weapon is the three-pointer. He made 37.9% of his threes while attempting 7.9 a game, which works out to about 3 made threes every night. Minnesota is 21–10 and fourth in the West."
+    ]
+   },
+   {
+    "heading": "More help on the way",
+    "paragraphs": [
+     "Teammate Anthony Edwards has begun on-court workouts, and ESPN's Shams Charania reports he is aiming to return in mid-to-late January."
+    ],
+    "math": [
+     {
+      "label": "April 25 to Dec. 25, in days",
+      "value": "244"
+     },
+     {
+      "label": "The same time in weeks (244 ÷ 7)",
+      "value": "34.9"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Yahoo Sports: DiVincenzo to complete one of fastest Achilles recoveries ever",
+    "url": "https://sports.yahoo.com/nba/articles/timberwolves-donte-divincenzo-complete-one-151639304.html"
+   },
+   {
+    "title": "Hoops Rumors: DiVincenzo to make season debut on Friday",
+    "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-to-make-season-debut-on-friday.html"
+   },
+   {
+    "title": "NBA.com: DiVincenzo injury update",
+    "url": "https://www.nba.com/timberwolves/news/donte-divincenzo-injury-update-3"
+   },
+   {
+    "title": "ESPN: DiVincenzo and one of the fastest Achilles recoveries",
+    "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba"
+   },
+   {
+    "title": "ESPN: Edwards starts on-court workouts, targeting January return",
+    "url": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
+   }
+  ]
+ },
+ "stat_lab": [
+  {
+   "title": "Win percentage, with and without Curry",
+   "intro": "Win percentage is wins divided by games played. Multiply by 100 to turn the decimal into a percent.",
+   "formula": "Wins ÷ Games played = Win percentage",
+   "steps": [
+    "Games with Curry: 11 + 6 = **17**",
+    "With Curry: 11 ÷ 17 = about **0.647**, or **64.7%**",
+    "Games without Curry: 4 + 9 = **13**",
+    "Without Curry: 4 ÷ 13 = about **0.308**, or **30.8%**"
+   ],
+   "try_it": {
+    "question": "The Blazers are 17–13. What is their win percentage?",
+    "answer": "17 + 13 = 30 games, then 17 ÷ 30 = about **0.567**, or **56.7%**."
+   }
+  },
+  {
+   "title": "Counting the days",
+   "intro": "DiVincenzo tore his Achilles on April 25 and returns on Dec. 25. Add up the days in each month in between, one step at a time.",
+   "steps": [
+    "Rest of April: 30 − 25 = **5**",
+    "Add May: 5 + 31 = **36**",
+    "Add June: 36 + 30 = **66**",
+    "Add July: 66 + 31 = **97**",
+    "Add August: 97 + 31 = **128**",
+    "Add September: 128 + 30 = **158**",
+    "Add October: 158 + 31 = **189**",
+    "Add November: 189 + 30 = **219**",
+    "Add 25 days of December: 219 + 25 = **244**"
+   ],
+   "try_it": {
+    "question": "About how many weeks is 244 days? There are 7 days in a week.",
+    "answer": "244 ÷ 7 = about **34.9** weeks."
+   }
+  },
+  {
+   "title": "Threes per night",
+   "intro": "A shooting percentage tells you how often shots go in. Turn it into a decimal, then multiply by the shots he tries.",
+   "formula": "Shots tried × Decimal = Shots made",
+   "work": [
+    "37.9% as a decimal: 37.9 ÷ 100 = **0.379**",
+    "Threes made a night: 7.9 × 0.379 = about **3.0**",
+    "Points from them: 3 × 3 = **9**"
+   ],
+   "try_it": {
+    "question": "If Curry makes 3 threes in a game, how many points come from threes?",
+    "answer": "3 × 3 = **9** points."
+   }
+  }
+ ],
+ "closing": "Merry Christmas, and enjoy the five games today."
+}
