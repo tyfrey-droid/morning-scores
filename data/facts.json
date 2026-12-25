@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:42:59+00:00",
+ "generated": "2026-12-25T18:58:32+00:00",
  "issue_date": "2026-12-25",
  "games_date": "2026-12-24",
  "games": [],
@@ -335,22 +335,22 @@
    "games": [
     {
      "id": "401909097",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "12/25 - 12:00 PM EST",
+     "detail": "1:02 - 3rd",
      "date": "2026-12-25",
      "time": "9:00 PT",
      "home": {
       "abbr": "NYK",
       "name": "Knicks",
-      "score": 0,
+      "score": 61,
       "winner": false,
       "record": "15-15"
      },
      "away": {
       "abbr": "SAS",
       "name": "Spurs",
-      "score": 0,
+      "score": 68,
       "winner": false,
       "record": "26-6"
      }
@@ -630,6 +630,54 @@
  "news": {
   "nba": [
    {
+    "headline": "Shaqtin' a Fool: Christmas edition",
+    "description": "Shaqtin' a Fool: Christmas edition",
+    "published": "2026-12-25T17:12:53Z",
+    "link": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+   },
+   {
+    "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+    "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+    "published": "2026-12-25T17:05:06Z",
+    "link": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+   },
+   {
+    "headline": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+    "description": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+    "published": "2026-12-25T16:22:20Z",
+    "link": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
+   },
+   {
+    "headline": "How sustainable is Lakers' early-season success?",
+    "description": "How sustainable is Lakers' early-season success?",
+    "published": "2026-12-25T14:23:27Z",
+    "link": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+   },
+   {
+    "headline": "NBA Christmas Day matchups that lived up to the hype",
+    "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+    "published": "2026-12-25T16:56:07Z",
+    "link": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+   },
+   {
+    "headline": "Why did KAT's Knicks extension come together now?",
+    "description": "Why did KAT's Knicks extension come together now?",
+    "published": "2026-12-25T13:56:03Z",
+    "link": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+   },
+   {
+    "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+    "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+    "published": "2026-12-25T16:56:42Z",
+    "link": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+   },
+   {
+    "headline": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
+    "description": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
+    "published": "2026-12-25T16:55:11Z",
+    "link": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches"
+   },
+   {
     "headline": "NBA awards watch: The latest on the MVP, Rookie of the Year and other races",
     "description": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid.",
     "published": "2026-12-25T12:40:28Z",
@@ -698,7 +746,7 @@
    {
     "headline": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
     "description": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
-    "published": "2026-12-25T01:03:00Z",
+    "published": "2026-12-25T18:04:50Z",
     "link": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
    },
    {
@@ -730,54 +778,6 @@
     "description": "Sixers star Jaylen Brown partnered with Chinese company ANTA to power his independently owned brand, 741 Performance, globally, sources told ESPN.",
     "published": "2026-12-24T18:00:01Z",
     "link": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
-   },
-   {
-    "headline": "David Dennis Jr.: 'Joel Embiid looks like a shell of himself'",
-    "description": "David Dennis Jr.: 'Joel Embiid looks like a shell of himself'",
-    "published": "2026-12-24T18:24:27Z",
-    "link": "https://www.espn.com/video/clip/_/id/50874247/joel-embiid-looks-shell-himself"
-   },
-   {
-    "headline": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
-    "description": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
-    "published": "2026-12-24T16:37:00Z",
-    "link": "https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike"
-   },
-   {
-    "headline": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-    "description": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-    "published": "2026-12-24T16:25:41Z",
-    "link": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
-   },
-   {
-    "headline": "Kevin Durant: 'My heart is with Nike at all times'",
-    "description": "Kevin Durant: 'My heart is with Nike at all times'",
-    "published": "2026-12-24T14:25:47Z",
-    "link": "https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s"
-   },
-   {
-    "headline": "NBA on Christmas Day: 2026 schedule, where to watch",
-    "description": "Marquee NBA games are taking place on Christmas Day.",
-    "published": "2026-12-24T13:15:42Z",
-    "link": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch"
-   },
-   {
-    "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-    "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
-    "published": "2026-12-24T13:02:16Z",
-    "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
-   },
-   {
-    "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-    "description": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-    "published": "2026-12-25T01:56:24Z",
-    "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-   },
-   {
-    "headline": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
-    "description": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
-    "published": "2026-12-24T13:44:45Z",
-    "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba"
    }
   ],
   "POR": [
@@ -934,6 +934,24 @@
   ],
   "GSW": [
    {
+    "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+    "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+    "published": "2026-12-25T17:05:06Z",
+    "link": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+   },
+   {
+    "headline": "NBA Christmas Day matchups that lived up to the hype",
+    "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+    "published": "2026-12-25T16:56:07Z",
+    "link": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+   },
+   {
+    "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+    "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+    "published": "2026-12-25T16:56:42Z",
+    "link": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+   },
+   {
     "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
     "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
     "published": "2026-12-24T13:02:16Z",
@@ -1064,24 +1082,6 @@
     "description": "— Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
     "published": "2026-12-18T04:31:52Z",
     "link": "http://www.espn.com/nba/recap?gameId=401910120"
-   },
-   {
-    "headline": "Raptors face the Warriors on 3-game skid",
-    "description": "Golden State Warriors (14-12, 10th in the Western Conference) vs. Toronto Raptors (10-16, 11th in the Eastern Conference)",
-    "published": "2026-12-17T09:48:40Z",
-    "link": "http://www.espn.com/nba/preview?gameId=401910139"
-   },
-   {
-    "headline": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
-    "description": "Golden State Warriors vs. Indiana Pacers: Game Highlights",
-    "published": "2026-12-17T02:39:51Z",
-    "link": "https://www.espn.com/video/clip/_/id/50805052/game-highlights"
-   },
-   {
-    "headline": "Warriors without Steph Curry vs. Pacers due to right elbow inflammation",
-    "description": "The Warriors were without Stephen Curry against the Pacers because of inflammation in his right elbow.",
-    "published": "2026-12-17T02:32:38Z",
-    "link": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers"
    }
   ]
  },

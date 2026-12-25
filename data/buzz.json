@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:43:00+00:00",
+ "generated": "2026-12-25T18:58:33+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -44,6 +44,11 @@
    "show": "The Ringer NBA Show",
    "episodes": [
     {
+     "title": "Ringer NBA Lore: The 2000-2001 Philadelphia 76ers with Chris Ryan",
+     "published": "2026-12-25T15:50:00+00:00",
+     "notes": "Welcome to another episode of Ringer NBA Lore, where we remember iconic teams and moments in NBA history. On today’s edition, Logan Murdock is joined by Philadelphia native Chris Ryan to relive the 2000-01 Eastern Conference champion Philadelphia 76ers season, led by MVP Allen Iverson and Coach of the Year Larry Brown. Chris and Logan reflect on the key moments that led to the Sixers finals run and ultimately losing to the juggernaut Lakers with Kobe Bryant and Shaquille O’Neal.Real Ones Phoenix live show tickets! - Logan MurdockGuest: Chris RyanProducers: Logan Murdock, Ben Cruz, and Conor NevinsVideo Producer: Victoria ValenciaAudio Producer: Clifford Augustin Learn more about your ad choi"
+    },
+    {
      "title": "NBA Festivus: Airing Grievances on Charge Calls, Media Ethics, Ketchup, and More | Group Chat",
      "published": "2026-12-23T19:17:00+00:00",
      "notes": "Justin, Rob, and J. Kyle Mann are here to celebrate Festivus! The guys air out a bunch of their grievances related to the NBA, media, and other aspects of life. (00:00) Intro (2:45) NBA-related grievances (34:38) Media-related grievances (57:14) All other grievances Email us at ringergroupchat@gmail.com! Hosts: Justin Verrier, Rob Mahoney, and J. Kyle Mann Producers: Victoria Valencia and Isaiah Blakely The Ringer is committed to responsible gaming. Please visit to learn more about the resources and helplines. Learn more about your ad choices. Visit podcastchoices.com/adchoices"
@@ -65,6 +70,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "Drafting the Best Christmas Day Matchups & Storylines",
+     "published": "2026-12-25T16:00:00+00:00",
+     "notes": "NBA Christmas Day delivers high-stakes drama: Will LeBron James's showdown with Luka Dončić mark his final holiday appearance? Knicks-Spurs revisits Finals intrigue as Victor Wembanyama faces New York's relentless paint protection, while Heat-Celtics renew their fierce rivalry—can Miami's physicality overpower Boston's precision defense?"
+    },
+    {
      "title": "GAME NIGHT: RANKING EVERY NBA Christmas Game",
      "published": "2026-12-25T01:00:00+00:00",
      "notes": "NBA Christmas Day schedule promises must-see rivalries and superstars as Heat-Celtics headlines the action. Will Giannis Antetokounmpo and Jayson Tatum ignite a new chapter in their storied Eastern Conference feud, or will Jimmy Butler and Bam Adebayo spoil Boston’s hot streak? Rylan Stiles and David Ramill rank every matchup, spotlighting why Sixers-Lakers, Knicks-Spurs, Nuggets-Warriors, and Thunder-Timberwolves could define which team seizes momentum for a playoff run. The hosts debate which squads should be buyers or sellers at the NBA trade deadline, breaking down Miami Heat’s roster moves, Denver Nuggets’ future with Nikola Jokic and Jamal Murray, and whether the Dallas Mavericks shoul"
@@ -78,11 +88,6 @@
      "title": "ROCKETS STATEMENT: Houston HUMILIATE 76ers – Tyrese Maxey, Jaylen Brown SHUT DOWN by Elite Offense",
      "published": "2026-12-24T07:39:01+00:00",
      "notes": "All 30 NBA teams clash on a historic night packed with drama—Luka Dončić goes down with a quad injury, Steph Curry returns but the Golden State Warriors collapse against the Clippers, and the surging Houston Rockets dismantle the Philadelphia 76ers to mark their sixth loss in seven games. Can the 76ers recover their rhythm, or are bigger shakeups coming? Host Tony East and Ryan Blackburn break down standout performances, including Jamal Murray’s 39-point explosion for the Denver Nuggets, Victor Wembanyama’s 25-point, 16-rebound display for the San Antonio Spurs, and Cooper Flagg’s 39-point, 15-assist masterpiece for the Dallas Mavericks. From the Celtics’ relentless rebounding edge to the Kn"
-    },
-    {
-     "title": "Bucks Fire Horst & Las Vegas Expansion Team Plan",
-     "published": "2026-12-23T17:25:08+00:00",
-     "notes": "Milwaukee Bucks face a franchise-altering crossroads as longtime GM Jon Horst is dismissed following a suspension tied to a Gary Trent Jr. deal. Wes Goldberg, Matt Moore and Haize discuss what’s next for the Bucks amid dead cap money, lost draft control, and an aging core? The conversation focused on the team’s struggles to replenish young talent after their championship run, the risks of aggressively retaining Giannis Antetokounmpo, and whether rebuilding around prospects like Ryan Rollins or Braden Burries is realistic with the current CBA. Meanwhile, the NBA’s Las Vegas expansion gains official momentum, sparking debate on how to construct a team from scratch. One concept discussed was wh"
     }
    ]
   },
@@ -146,13 +151,7 @@
   {
    "group": "GSW",
    "show": "The TK Show: A Show about sports in the Bay Area",
-   "episodes": [
-    {
-     "title": "[49ers +/-] Set Up for Double Revenge in KC?",
-     "published": "2026-12-22T16:01:14+00:00",
-     "notes": "Tim and Matt Barrows discuss the 49ers' strong motivation to beat the Chiefs on Sunday and what was learned from the past painful losses. Also, why Mike Evans could sit and Deebo Samuel could be ready to play."
-    }
-   ]
+   "episodes": []
   }
  ],
  "errors": []
