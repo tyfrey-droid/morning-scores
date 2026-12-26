@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:43:03+00:00",
+ "generated": "2026-12-26T17:49:54+00:00",
  "issue_date": "2026-12-26",
  "games_date": "2026-12-25",
  "games": [
@@ -1237,6 +1237,12 @@
  "news": {
   "nba": [
    {
+    "headline": "Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday",
+    "description": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+    "published": "2026-12-26T17:29:09Z",
+    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50884610/fantasy-basketball-tips-nba-betting-picks-today"
+   },
+   {
     "headline": "Minnesota faces Golden State, looks for 4th straight road win",
     "description": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
     "published": "2026-12-26T07:43:32Z",
@@ -1379,12 +1385,6 @@
     "description": "San Antonio Spurs vs New York Knicks: Game Highlights",
     "published": "2026-12-25T21:00:34Z",
     "link": "https://www.espn.com/video/clip/_/id/50879675/game-highlights"
-   },
-   {
-    "headline": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
-    "description": "— Victor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Friday in the first meeting between the teams since the NBA Finals.",
-    "published": "2026-12-25T20:02:34Z",
-    "link": "http://www.espn.com/nba/recap?gameId=401909097"
    }
   ],
   "POR": [
