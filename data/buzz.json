@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:49:55+00:00",
+ "generated": "2026-12-27T13:43:03+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -10,24 +10,12 @@
   {
    "group": "nba",
    "show": "Brian Windhorst & The Hoop Collective",
-   "episodes": [
-    {
-     "title": "What Every NBA Team Playing On Christmas Day NEEDS Most",
-     "published": "2026-12-24T10:00:00+00:00",
-     "notes": "Brian Windhorst is joined by ESPN's Tim MacMahon and Bobby Marks to do a special holiday Hoop Collective breaking down what every team playing on Christmas Day needs to get this holiday season. Learn more about your ad choices. Visit megaphone.fm/adchoices"
-    }
-   ]
+   "episodes": []
   },
   {
    "group": "nba",
    "show": "The Bill Simmons Podcast",
-   "episodes": [
-    {
-     "title": "RIP Clint Eastwood, Plus a Holiday Mega-Mailbag and Week 16 NFL Picks With Joe House",
-     "published": "2026-12-23T20:55:00+00:00",
-     "notes": "The Ringer’s Bill Simmons remembers the late Clint Eastwood. Then, Joe House comes on to talk about the Chiefs before answering mailbag questions and ending with their Ringer 107 picks for the week. (0:00) Intro (1:41) Remembering Clint Eastwood (20:17) Counting out the Chiefs (26:06) Mailbag questions (01:09:48) Ringer 107 picks, Week 16 Host: Bill Simmons Guest: Joe House Producers: Chia Hao Tat and Eduardo Ocampo This episode is brought to you by State Farm. Create a Personalized Price Plan® today. Roblox Kids accounts for ages 5 to 8, Select accounts for 9 to 15, so what they play stays age-appropriate as they get older. The Ringer is committed to responsible gaming. Please visit to lear"
-    }
-   ]
+   "episodes": []
   },
   {
    "group": "nba",
@@ -45,6 +33,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "ASCENT: Dallas Mavericks’ Cooper Flagg SHINES—Why His NBA Stardom Can’t Be Ignored",
+     "published": "2026-12-27T07:34:41+00:00",
+     "notes": "Hosts Ryan Blackburn and Abdullah Ayubi break down pivotal performances across eight NBA games, including Cooper Flagg's continued ascendance."
+    },
+    {
      "title": "GAME NIGHT: WEMBY 40-BALL ON CHRISTMAS! Celtics Title FAVORITES?!",
      "published": "2026-12-26T08:02:05+00:00",
      "notes": "Swipa & Ryan Blackburn recap the NBA's Christmas slate, including Victor Wembanyama's dominant fourth quarter, a Celtics blowout, the Nuggets renaissance, and more."
@@ -58,11 +51,6 @@
      "title": "GAME NIGHT: RANKING EVERY NBA Christmas Game",
      "published": "2026-12-25T01:00:00+00:00",
      "notes": "NBA Christmas Day schedule promises must-see rivalries and superstars as Heat-Celtics headlines the action. Will Giannis Antetokounmpo and Jayson Tatum ignite a new chapter in their storied Eastern Conference feud, or will Jimmy Butler and Bam Adebayo spoil Boston’s hot streak? Rylan Stiles and David Ramill rank every matchup, spotlighting why Sixers-Lakers, Knicks-Spurs, Nuggets-Warriors, and Thunder-Timberwolves could define which team seizes momentum for a playoff run. The hosts debate which squads should be buyers or sellers at the NBA trade deadline, breaking down Miami Heat’s roster moves, Denver Nuggets’ future with Nikola Jokic and Jamal Murray, and whether the Dallas Mavericks shoul"
-    },
-    {
-     "title": "These NBA Teams Need a Holiday Reset",
-     "published": "2026-12-24T17:50:57+00:00",
-     "notes": "Holiday pressure mounts as the Golden State Warriors flirt with disaster while the Toronto Raptors and New York Knicks desperately seek a reset ahead of the NBA trade deadline. Wes Goldberg, Matt Moore, and Hayes debate which struggling franchise needs a break most, question if the Raptors’ big gamble on Kawhi Leonard will backfire, and weigh the Knicks’ fading Finals magic as Victor Wembanyama and the Spurs await."
     }
    ]
   },
@@ -71,14 +59,9 @@
    "show": "Locked On Blazers – Daily Podcast On The Portland Trail Blazers",
    "episodes": [
     {
-     "title": "Trail Blazers Fumble Away a Chance in Boston, Lose to Celtics in OT | Salvaging the Road Trip",
-     "published": "2026-12-24T08:00:00+00:00",
-     "notes": "The Trail Blazers were staring down an impressive road win in Boston until they blinked in the final minute of regulation and lost in overtime. This road trip is still salvageable though!"
-    },
-    {
-     "title": "BLAZERS POSTCAST | SO CLOSE! Portland Falls To Boston In OT Thriller",
-     "published": "2026-12-24T04:01:58+00:00",
-     "notes": "The Portland Trail Blazers suffer a heartbreaking loss to the Boston Celtics at TD Garden."
+     "title": "BLAZERS POSTCAST | The Blazers Have A Problem: Portland Falls To Washington",
+     "published": "2026-12-26T21:10:05+00:00",
+     "notes": "The Portland Trail Blazers suffer a frustrating loss to the Washington Wizards in a game they should have been capable of winning."
     }
    ]
   },
