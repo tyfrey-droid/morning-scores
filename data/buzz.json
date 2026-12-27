@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:43:03+00:00",
+ "generated": "2026-12-27T18:13:42+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -16,6 +16,17 @@
    "group": "nba",
    "show": "The Bill Simmons Podcast",
    "episodes": []
+  },
+  {
+   "group": "nba",
+   "show": "The Ringer NBA Show",
+   "episodes": [
+    {
+     "title": "Ringer NBA Lore: The 2000-2001 Philadelphia 76ers with Chris Ryan",
+     "published": "2026-12-25T15:50:00+00:00",
+     "notes": "Welcome to another episode of Ringer NBA Lore, where we remember iconic teams and moments in NBA history. On today’s edition, Logan Murdock is joined by Philadelphia native Chris Ryan to relive the 2000-01 Eastern Conference champion Philadelphia 76ers season, led by MVP Allen Iverson and Coach of the Year Larry Brown. Chris and Logan reflect on the key moments that led to the Sixers finals run and ultimately losing to the juggernaut Lakers with Kobe Bryant and Shaquille O’Neal.Real Ones Phoenix live show tickets! - Logan MurdockGuest: Chris RyanProducers: Logan Murdock, Ben Cruz, and Conor NevinsVideo Producer: Victoria ValenciaAudio Producer: Clifford Augustin Learn more about your ad choi"
+    }
+   ]
   },
   {
    "group": "nba",
@@ -78,11 +89,6 @@
      "title": "Golden State Warriors Loss To Denver Starts At The Top, Steve Kerr Was BAD",
      "published": "2026-12-26T07:53:30+00:00",
      "notes": "The Golden State Warriors dropped their third straight and have now lost six of seven, following a 116-108 home loss to the Denver Nuggets on Christmas. Chuck Walter explains why Steve Kerr has himself to blame following that performance."
-    },
-    {
-     "title": "First Half Losers In LA - Second Effort!!",
-     "published": "2026-12-24T15:14:14+00:00",
-     "notes": "The Warriors did all of their damage in the first half—unfortunately, that damage was entirely to themselves, as they took themselves right out of the game with abominable shot selection before they even got their halftime orange slices. Way too much dumb stuff tonight, and it's the sort of loss the W's really can't afford! Hopefully we fixed our audio problems! Support Us By Supporting Our Sponsors! KALSHI Today's episode is brought to you by Kalshi. For a limited time, Download Kalshi and use code Locked On to get $25 when you trade $25. Kalshi. Trade what's next. Gametime Today's episode is brought to you by Gametime. Download the Gametime app, create an account, and use code LOCKEDON for"
     }
    ]
   },
@@ -102,7 +108,5 @@
    "episodes": []
   }
  ],
- "errors": [
-  "podcast The Ringer NBA Show: not well-formed (invalid token): line 6075, column 99"
- ]
+ "errors": []
 }

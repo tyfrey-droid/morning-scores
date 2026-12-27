@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:43:03+00:00",
+ "generated": "2026-12-27T18:13:40+00:00",
  "issue_date": "2026-12-27",
  "games_date": "2026-12-26",
  "games": [
@@ -349,7 +349,7 @@
        "stl": 1,
        "blk": 0,
        "fg": "1-3",
-       "three": "1-1",
+       "three": "1-2",
        "ft": "0-0",
        "pm": 6
       },
@@ -1229,6 +1229,12 @@
  "news": {
   "nba": [
    {
+    "headline": "Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
+    "description": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+    "published": "2026-12-27T15:52:03Z",
+    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50890572/fantasy-basketball-tips-nba-betting-picks-today"
+   },
+   {
     "headline": "Lopez and Los Angeles take on the 76ers in non-conference play",
     "description": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
     "published": "2026-12-27T07:43:32Z",
@@ -1309,7 +1315,7 @@
    {
     "headline": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
     "description": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school.",
-    "published": "2026-12-27T05:30:37Z",
+    "published": "2026-12-27T16:59:31Z",
     "link": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury"
    },
    {
@@ -1371,12 +1377,6 @@
     "description": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
     "published": "2026-12-27T01:59:45Z",
     "link": "https://www.espn.com/video/clip/_/id/50888058/game-highlights"
-   },
-   {
-    "headline": "Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
-    "description": "— Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah's comeback attempt to slip past the Jazz 118-114 on Saturday.",
-    "published": "2026-12-27T01:10:32Z",
-    "link": "http://www.espn.com/nba/recap?gameId=401910189"
    }
   ],
   "POR": [
