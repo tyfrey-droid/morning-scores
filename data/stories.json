@@ -1,202 +1,276 @@
 {
-  "issue_date": "2026-12-27",
-  "number_of_day": {
-    "value": "40 and 15",
-    "text": "Cooper Flagg, age 20, is the youngest player in NBA history to score at least 40 points and hand out at least 15 assists in one game."
-  },
-  "POR": {
-    "kind": "recap",
-    "toc": "Blazers lose at Washington after a slow start",
-    "kicker": "Blazers · Sat at Washington",
-    "headline": "Wizards 123, Blazers 113: a 14-point first quarter hole costs Portland",
-    "dek": "Washington led 36–22 after one quarter, and the Blazers spent the rest of the night chasing. Ja Morant scored 35, but Portland shot just 10 of 40 on threes and lost its third game in a row.",
-    "sections": [
-      {
-        "heading": "The first quarter was the game",
-        "paragraphs": [
-          "The Wizards scored 36 points in the first quarter to Portland's 22, and they were up by as many as 18 at one point. The Blazers' biggest lead of the night was just 2.",
-          "Here is the odd part. After that quarter, Portland outscored Washington 91 to 87. The Blazers won the second quarter 34–28 and the fourth 29–28, and lost the third by only 31–28. They fixed the problem, but too late."
-        ],
-        "stats": [
-          {"value": "36–22", "label": "First quarter, Wizards"},
-          {"value": "91–87", "label": "Last three quarters, Blazers"}
-        ]
-      },
-      {
-        "heading": "Where the margin came from",
-        "paragraphs": [
-          "Portland took 107 shots to Washington's 84, which is 23 more, but made only 39.3% of them. The Wizards made 48.8%. From three-point range the gap was bigger: Portland went 10 of 40 (25.0%) and Washington went 15 of 36 (41.7%).",
-          "Washington also lived at the free throw line, making 26 of 31 to Portland's 19 of 24. The Blazers did win the two-point battle by 12 points, but that was not enough to cover the rest."
-        ],
-        "math": [
-          {"label": "Wizards' extra points from threes (45 to 30)", "value": "+15"},
-          {"label": "Wizards' extra points from free throws (26 to 19)", "value": "+7"},
-          {"label": "Blazers' extra points from two-pointers (64 to 52)", "value": "−12"},
-          {"label": "Final margin", "value": "10"}
-        ]
-      },
-      {
-        "heading": "Morant and Clingan did their part",
-        "paragraphs": [
-          "Morant made 12 of 26 shots for 35 points, with 9 assists and 8 rebounds. Center Donovan Clingan was even more efficient: 22 points on 11-of-18 shooting, 14 rebounds and 4 blocks in only 24 minutes.",
-          "The rest of the lineup struggled. Deni Avdija made 3 of 11 shots, and his plus-minus (the score difference while he was on the floor) was −17, the worst on the team. Gary Trent Jr. missed all 7 of his shots in his first game with Portland.",
-          "For Washington, AJ Dybantsa scored 25, with 15 of those points at the free throw line, where he made 15 of 16. Will Riley and Alex Sarr each added 24."
-        ]
-      },
-      {
-        "heading": "What's next",
-        "paragraphs": [
-          "Portland is 17–14 and still eighth in the West. The Blazers play at Detroit today at 4:00 Pacific. The Pistons are 18–13 and fifth in the East."
-        ]
-      }
+ "issue_date": "2026-12-28",
+ "number_of_day": {
+  "value": "26 secs",
+  "text": "That is how much time was left when Yaxel Lendeborg made two free throws to give the Warriors a 105–104 lead,."
+ },
+ "POR": {
+  "kind": "recap",
+  "toc": "Blazers fall to Detroit, 4th loss in a row",
+  "kicker": "Blazers · Sun at Detroit",
+  "headline": "Pistons 104, Blazers 97: Portland's rally comes up seven short",
+  "dek": "Detroit led by 31 points in the first half, and the Blazers needed a big fourth quarter just to make it close. They outscored the Pistons 83 to 70 over the last three quarters but lost their fourth game in a row.",
+  "sections": [
+   {
+    "heading": "A 20-point first quarter hole",
+    "paragraphs": [
+     "The Pistons won the first quarter 34 to 14, and they were up 48 to 17 less than 17 minutes into the game. Portland's biggest lead all night was just 3 points, and Detroit's biggest lead reached 32.",
+     "Turnovers were the problem. Portland gave the ball away nine times in the first quarter alone, and Detroit turned those into 15 points. For the night the Blazers had 22 turnovers to Detroit's 13, and the Pistons added 15 steals."
     ],
-    "sources": [
-      {"title": "ESPN: Dybantsa and Riley lead the Wizards past the Trail Blazers", "url": "http://www.espn.com/nba/recap?gameId=401910187"},
-      {"title": "ESPN: Portland faces Detroit on 3-game losing streak", "url": "http://www.espn.com/nba/preview?gameId=401910201"},
-      {"title": "TalkBasket: AJ Dybantsa matches career high as Wizards beat Trail Blazers", "url": "https://talkbasket.net/236526-aj-dybantsa-matches-career-high-as-wizards-beat-trail-blazers"}
+    "stats": [
+     {
+      "value": "34–14",
+      "label": "First quarter, Pistons"
+     },
+     {
+      "value": "83–70",
+      "label": "Last three quarters, Blazers"
+     },
+     {
+      "value": "22",
+      "label": "Blazers turnovers"
+     }
     ]
-  },
-  "GSW": {
-    "kind": "feature",
-    "toc": "Warriors try to stop a slide vs. Minnesota",
-    "kicker": "Warriors · Sun vs. Minnesota",
-    "headline": "Warriors try to stop a slide against the team Curry scored 44 on",
-    "dek": "Golden State has lost six of its last seven games and sits at 15–16, tenth in the West. Today's opponent is Minnesota, the team Stephen Curry torched for 44 points back in October.",
-    "sections": [
-      {
-        "heading": "The slide, in numbers",
-        "paragraphs": [
-          "The Warriors were 15–13 before dropping three games in a row, including a 116–108 loss to Denver on Christmas. Over the last seven games they are 1–6. Coach Steve Kerr has said the team is tired.",
-          "The standings are tight, so the hole is not deep yet. Portland holds eighth place in the West at 17–14, which puts Golden State two games behind."
-        ],
-        "stats": [
-          {"value": "1–6", "label": "Last seven games"},
-          {"value": "15–16", "label": "Record"},
-          {"value": "2", "label": "Games behind eighth place"}
-        ]
-      },
-      {
-        "heading": "Curry's 44 in Minnesota",
-        "paragraphs": [
-          "On Oct. 28 the Warriors won 119–114 in Minneapolis, and Curry did most of the work. He made 11 of 27 shots, including 6 threes, and went a perfect 16 of 16 at the free throw line. He also had 8 rebounds and 6 assists. Rookie Yaxel Lendeborg added 26.",
-          "Golden State led by as many as 24 before Minnesota rallied in the fourth quarter. Jaden McDaniels missed two threes in the final minute that could have made it a one-possession game. Minnesota's Jonathan Kuminga, a former Warrior, scored 20."
-        ],
-        "math": [
-          {"label": "6 threes at 3 points each", "value": "18"},
-          {"label": "5 two-pointers at 2 points each", "value": "10"},
-          {"label": "16 free throws at 1 point each", "value": "16"},
-          {"label": "Curry's total", "value": "44"}
-        ]
-      },
-      {
-        "heading": "What to watch tonight",
-        "paragraphs": [
-          "The game tips off at 5:30 Pacific at Chase Center. Minnesota is 21–11 and fifth in the West. Curry is listed as probable with a sore right elbow. He has played through it, scoring 23 points in 30 minutes against Denver.",
-          "Then comes a quick turnaround: the Warriors play at Phoenix on Monday. Kerr has hinted Curry could use some rest, so keep an eye on whether he plays both nights."
-        ]
-      }
+   },
+   {
+    "heading": "Where the margin came from",
+    "paragraphs": [
+     "The Blazers actually won the three-point battle, making 13 of 43 (30.2%) to Detroit's 12 of 35 (34.3%). Both teams made 20 free throws. The game was lost inside the arc, where Detroit scored 10 more points on two-pointers."
     ],
-    "sources": [
-      {"title": "CBS Minnesota: Curry scores 44 as Warriors beat Timberwolves 119-114", "url": "https://www.cbsnews.com/minnesota/news/golden-state-warriors-beat-minnesota-timberwolves-119-114/"},
-      {"title": "Heavy: Warriors injury report vs. Timberwolves (Dec. 27)", "url": "https://heavy.com/sports/nba/golden-state-warriors/injury-report-vs-timberwolves-december-27/"},
-      {"title": "Hoops Rumors: Warriors Notes", "url": "https://hoopsrumors.com/2026/12/warriors-notes-curry-green-kerr-davis.html"},
-      {"title": "Yahoo Sports: Steve Kerr admits Warriors have hit a wall", "url": "https://sports.yahoo.com/nba/articles/steve-kerr-admits-warriors-hit-130435780.html"},
-      {"title": "ESPN: Jokic has triple-double, leads Nuggets past Warriors", "url": "http://www.espn.com/nba/recap?gameId=401909101"}
+    "math": [
+     {
+      "label": "Blazers' extra points from threes (39 to 36)",
+      "value": "+3"
+     },
+     {
+      "label": "Extra points from free throws (20 to 20)",
+      "value": "0"
+     },
+     {
+      "label": "Blazers' extra points from two-pointers (38 to 48)",
+      "value": "−10"
+     },
+     {
+      "label": "Final margin",
+      "value": "7"
+     }
     ]
-  },
-  "story": {
-    "toc": "Flagg is the youngest ever with 40 and 15",
-    "kicker": "NBA · Dallas",
-    "headline": "Cooper Flagg, 20, is the youngest ever with 40 points and 15 assists",
-    "dek": "Flagg scored 41 and handed out 15 assists on Saturday as the Mavericks came back from 14 down to beat Phoenix 117–109. No one younger has ever put up both numbers in the same game.",
-    "sections": [
-      {
-        "heading": "The line",
-        "paragraphs": [
-          "Flagg made 13 of 23 shots and 15 of 16 free throws. All 13 of his baskets were two-pointers, because 13 times 2 plus 15 free throws makes exactly 41.",
-          "He is only the second Maverick with a 40-point, 15-assist game. The first was Luka Doncic, who did it twice."
-        ],
-        "stats": [
-          {"value": "41", "label": "Points"},
-          {"value": "15", "label": "Assists"},
-          {"value": "15 of 16", "label": "Free throws"}
-        ]
-      },
-      {
-        "heading": "The comeback",
-        "paragraphs": [
-          "Dallas trailed by 14 late in the third quarter. The Mavericks then finished on a big run and shot 56.3% as a team. With the score tied at 109, Flagg threw an alley-oop to Daniel Gafford with 1:29 left, and Dallas took its first lead since the middle of the second quarter.",
-          "Devin Booker scored 31 for Phoenix but missed two free throws with 1:14 to go while his team trailed by two. Dallas is now 19–11, with four straight wins and seven wins in its last eight. Phoenix fell to 15–16."
-        ]
-      },
-      {
-        "heading": "A hot week",
-        "paragraphs": [
-          "This was no one-night surprise. Flagg scored 48 in a game before facing the Warriors on Dec. 22, then kept going. Across those four games he scored 157 points, just over 39 a night.",
-          "Dallas hosts Miami on Monday."
-        ],
-        "bars": {
-          "rows": [
-            {"label": "vs. Warriors (Tue)", "value": 29, "display": "29", "color": "var(--soft)"},
-            {"label": "at Kings (Wed)", "value": 39, "display": "39", "color": "var(--acc)"},
-            {"label": "vs. Suns (Sat)", "value": 41, "display": "41", "color": "var(--gold)"}
-          ],
-          "note": "Flagg's last three games, in points"
-        }
-      }
-    ],
-    "sources": [
-      {"title": "Yahoo Sports: Cooper Flagg becomes youngest player in NBA history with 40 points, 15 assists", "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html"},
-      {"title": "theScore: Flagg becomes youngest player to have 40-point, 15-assist game", "url": "https://www.thescore.com/nba/news/3693555/flagg-becomes-youngest-player-to-have-40-point-15-assist-game"},
-      {"title": "CBS Texas: Cooper Flagg's 41 points, 15 assists power Mavericks' comeback win", "url": "https://www.cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026/"},
-      {"title": "AP via WRAL: Flagg's 39 points, 15 assists help Mavericks beat Kings", "url": "https://www.wral.com/news/ap/f82d9-cooper-flaggs-39-points-career-high-15-assists-help-mavericks-escape-with-117-111-win-over-kings/"},
-      {"title": "ESPN: Flagg has 41 points, 15 assists as Mavericks rally past Suns", "url": "http://www.espn.com/nba/recap?gameId=401910193"}
+   },
+   {
+    "heading": "The push that fell short",
+    "paragraphs": [
+     "Down 87 to 65 after three quarters, Portland opened the fourth with a 19 to 7 run and cut it to 94 to 84 with 5:21 left. It got within eight in the last two minutes, but a Daniss Jenkins layup made it 104 to 94 with 50 seconds to go.",
+     "Toumani Camara led the way with 24 points and 11 rebounds, and he made 6 of 14 threes. Jrue Holiday scored 15 in 29 minutes, and Scoot Henderson added 14 off the bench. Donovan Clingan had 10 points and 10 rebounds, then left with a right ankle injury. Damian Lillard (calf) missed his 14th game in a row."
     ]
-  },
-  "stat_lab": [
-    {
-      "title": "Where Flagg's 41 points came from",
-      "intro": "Every basket is worth a set number of points. Multiply the baskets by their worth, then add the pieces.",
-      "work": [
-        "Two-pointers: 13 × 2 = **26**",
-        "Free throws: 15 × 1 = **15**"
-      ],
-      "steps": [
-        "Add the pieces: 26 + 15 = **41**"
-      ],
-      "try_it": {
-        "question": "Dybantsa made 5 two-pointers. How many points came from them?",
-        "answer": "5 × 2 = **10** points."
-      }
-    },
-    {
-      "title": "Free throw percentage",
-      "intro": "Divide the shots made by the shots tried. Then multiply by 100 to turn it into a percent.",
-      "formula": "Made ÷ Tried = Decimal, then Decimal × 100 = Percent",
-      "work": [
-        "Flagg: 15 ÷ 16 = about **0.94**",
-        "Percent: 0.94 × 100 = about **94%**"
-      ],
-      "try_it": {
-        "question": "The Blazers made 19 of 24 free throws. What is the decimal?",
-        "answer": "19 ÷ 24 = about **0.79**, which is 79%."
-      }
-    },
-    {
-      "title": "Threes tell the story",
-      "intro": "A three-pointer is worth 3, so multiply the threes made by 3. Then subtract to find the gap.",
-      "work": [
-        "Blazers: 10 × 3 = **30**",
-        "Wizards: 15 × 3 = **45**"
-      ],
-      "steps": [
-        "The gap: 45 − 30 = **15**"
-      ],
-      "try_it": {
-        "question": "Will Riley made 4 threes for Washington. How many points is that?",
-        "answer": "4 × 3 = **12** points."
-      }
-    }
+   },
+   {
+    "heading": "What's next",
+    "paragraphs": [
+     "Portland is 17–15 after a 15–7 start, ninth in the West and one game behind eighth-place Oklahoma City. The Blazers host Brooklyn (12–20) on Tuesday at 7:00 Pacific, hoping to end the skid."
+    ]
+   }
   ],
-  "closing": "Tomorrow: how the Blazers did in Detroit and how the Warriors fared against Minnesota."
+  "sources": [
+   {
+    "title": "ESPN: Reed and Thompson lead short-handed Pistons past the Trail Blazers",
+    "url": "https://www.espn.com/nba/story/_/id/50897340"
+   },
+   {
+    "title": "ABC News/AP: Pistons 104, Trail Blazers 97",
+    "url": "https://abcnews.com/Sports/wireStory/reed-thompson-lead-short-handed-pistons-104-97-139202852"
+   }
+  ]
+ },
+ "GSW": {
+  "kind": "recap",
+  "toc": "Warriors win by 1; Curry hurts his knee",
+  "kicker": "Warriors · Sun vs. Minnesota",
+  "headline": "Warriors 105, Timberwolves 104: Lendeborg's free throws end the slide",
+  "dek": "Golden State led by as many as 20, lost the lead, and trailed 104 to 100 late. Rookie Yaxel Lendeborg scored 28 and made the go-ahead free throws with 26 seconds left. The win came with a scare: Stephen Curry hurt his knee.",
+  "sections": [
+   {
+    "heading": "The finish",
+    "paragraphs": [
+     "Golden State was down 104 to 100 with under a minute to play. Lendeborg hit a three to make it 104 to 103 with 48 seconds left, blocked LaMelo Ball at the other end, then drew a foul and made both free throws. That made it 105 to 104 with 26 seconds to go.",
+     "Minnesota had one more chance. Ayo Dosunmu missed a jumper, and then missed a 35-foot shot at the buzzer."
+    ],
+    "stats": [
+     {
+      "value": "28",
+      "label": "Lendeborg points"
+     },
+     {
+      "value": "9 of 16",
+      "label": "Lendeborg shots"
+     },
+     {
+      "value": "6 of 6",
+      "label": "Lendeborg free throws"
+     }
+    ]
+   },
+   {
+    "heading": "From 33–16 to a nail-biter",
+    "paragraphs": [
+     "The Warriors won the first quarter 33 to 16 and were up by as many as 20. Then the game turned. Minnesota won the second quarter 32 to 22 and the third 31 to 20, outscoring Golden State 88 to 72 over the last three quarters, and took the lead in the third.",
+     "The Wolves shot 47.1% to Golden State's 36.5% and scored 54 points in the paint to the Warriors' 34. The Warriors survived because of their threes and their ball control."
+    ],
+    "math": [
+     {
+      "label": "Warriors' extra points from threes (51 to 30)",
+      "value": "+21"
+     },
+     {
+      "label": "Extra points from free throws (18 to 12)",
+      "value": "+6"
+     },
+     {
+      "label": "Warriors' extra points from two-pointers (36 to 62)",
+      "value": "−26"
+     },
+     {
+      "label": "Final margin",
+      "value": "1"
+     }
+    ]
+   },
+   {
+    "heading": "Curry's knee",
+    "paragraphs": [
+     "Stephen Curry had 23 points and 8 rebounds, and the Warriors were 14 points better than Minnesota while he played. But he hurt his right knee grabbing a rebound in the last three minutes. Coach Steve Kerr said he hyperextended it, which means the knee bent back farther than normal. Curry went back into the game.",
+     "He will have an MRI and will miss Monday's game at Phoenix. Gui Santos added 14 points and 10 rebounds."
+    ]
+   },
+   {
+    "heading": "What's next",
+    "paragraphs": [
+     "The win snapped a three-game losing streak and moved Golden State to 16–16, tenth in the West and two games behind eighth-place Oklahoma City. The Warriors play today at Phoenix (15–16) at 6:00 Pacific."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: Warriors' Stephen Curry to have MRI on hyperextended knee",
+    "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
+   },
+   {
+    "title": "ABC News/AP: Lendeborg scores 28 points as Warriors beat T'Wolves 105-104",
+    "url": "https://abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778"
+   }
+  ]
+ },
+ "story": {
+  "toc": "Sick Reaves scores 40 for the Lakers",
+  "kicker": "League · Sun, Lakers vs. Grizzlies",
+  "headline": "Austin Reaves had a fever on Saturday. On Sunday he scored 40.",
+  "dek": "Reaves spent two days in bed with a fever after Christmas, then decided to play about an hour before tipoff. He led the Lakers past Memphis 110 to 98 with Luka Doncic out for a second straight game.",
+  "sections": [
+   {
+    "heading": "From the sickbed to the scoreboard",
+    "paragraphs": [
+     "After the Lakers lost on Christmas, Reaves had a sleepless night with a fever and was in bed for most of the next two days. He skipped the morning shootaround and was listed as questionable. By afternoon he felt better, warmed up as usual and chose to play.",
+     "He finished with 40 points and nine assists, the most points in the game. Cramps bothered him in the second half, but he kept going. It was his second 40-point game of the season."
+    ],
+    "stats": [
+     {
+      "value": "40",
+      "label": "Points"
+     },
+     {
+      "value": "17",
+      "label": "Third-quarter points"
+     },
+     {
+      "value": "110–98",
+      "label": "Lakers win"
+     }
+    ]
+   },
+   {
+    "heading": "A third quarter to remember",
+    "paragraphs": [
+     "Reaves scored 17 of his 40 in the third quarter, which is 42.5% of his total in just one quarter of the game. That stretch helped Los Angeles take control. Coach JJ Redick praised the team's \"gutsy performance\" after a Christmas loss he had harshly criticized.",
+     "The win ended the Lakers' first two-game losing streak of the year. Doncic missed his second game in a row with a bruised right thigh, so the Lakers needed someone to carry the scoring."
+    ],
+    "math": [
+     {
+      "label": "Reaves' points",
+      "value": "40"
+     },
+     {
+      "label": "Lakers' other points",
+      "value": "70"
+     },
+     {
+      "label": "Reaves' share of the Lakers' 110",
+      "value": "36.4%"
+     }
+    ]
+   },
+   {
+    "heading": "A career year",
+    "paragraphs": [
+     "Reaves is averaging 25.7 points a game, a career high and tied for 12th in the NBA. Sunday's 40 was 14.3 points above that average. The Lakers are 24–8, second in the West and three games behind San Antonio (28–6)."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: Austin Reaves sheds fever, sparks Lakers' win over Grizzlies",
+    "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies"
+   },
+   {
+    "title": "ESPN: Reaves leads Los Angeles against Houston after 40-point game",
+    "url": "http://www.espn.com/nba/preview?gameId=401910219"
+   }
+  ]
+ },
+ "stat_lab": [
+  {
+   "title": "What a turnover costs",
+   "intro": "The Blazers turned the ball over a lot in Detroit. Here is how to measure the damage.",
+   "formula": "Blazers turnovers − Pistons turnovers = Extra turnovers",
+   "work": [
+    "Blazers: 22 turnovers",
+    "Pistons: 13 turnovers",
+    "22 − 13 = **9** extra turnovers",
+    "In the first quarter, 9 turnovers led to 15 Detroit points",
+    "15 ÷ 9 = about **1.7** points per turnover"
+   ],
+   "try_it": {
+    "question": "Detroit scored 15 points off nine first-quarter turnovers. If that same rate held for all 22 Blazers turnovers, about how many points would it be? Use 1.7 points each.",
+    "answer": "22 × 1.7 = about **37** points"
+   }
+  },
+  {
+   "title": "The Blazers' slide, in percent",
+   "intro": "Win percentage is wins divided by games played. Multiply by 100 to turn it into a percent.",
+   "formula": "Wins ÷ Games = Win rate",
+   "work": [
+    "After 22 games: 15 wins",
+    "15 ÷ 22 = 0.682",
+    "0.682 × 100 = **68.2%**",
+    "After 32 games: 17 wins",
+    "17 ÷ 32 = 0.531",
+    "0.531 × 100 = **53.1%**"
+   ],
+   "steps": [
+    "Compare the two: 68.2 − 53.1 = **15.1** points of win rate lost"
+   ]
+  },
+  {
+   "title": "How big a piece of the offense?",
+   "intro": "Reaves scored 40 of the Lakers' 110 points. Divide, then multiply by 100 to make a percent.",
+   "formula": "Player points ÷ Team points = Share",
+   "work": [
+    "40 ÷ 110 = 0.364",
+    "0.364 × 100 = **36.4%**"
+   ],
+   "try_it": {
+    "question": "Yaxel Lendeborg scored 28 of the Warriors' 105 points. What percent is that?",
+    "answer": "28 ÷ 105 = 0.267, and 0.267 × 100 = about **26.7%**"
+   }
+  }
+ ],
+ "closing": "The Warriors play at Phoenix tonight, and the Blazers host Brooklyn on Tuesday. See you tomorrow."
 }
