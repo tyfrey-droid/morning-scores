@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:43:05+00:00",
+ "generated": "2026-12-28T22:57:12+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -32,13 +32,7 @@
   {
    "group": "nba",
    "show": "The Ringer NBA Show",
-   "episodes": [
-    {
-     "title": "Ringer NBA Lore: The 2000-2001 Philadelphia 76ers with Chris Ryan",
-     "published": "2026-12-25T15:50:00+00:00",
-     "notes": "Welcome to another episode of Ringer NBA Lore, where we remember iconic teams and moments in NBA history. On today’s edition, Logan Murdock is joined by Philadelphia native Chris Ryan to relive the 2000-01 Eastern Conference champion Philadelphia 76ers season, led by MVP Allen Iverson and Coach of the Year Larry Brown. Chris and Logan reflect on the key moments that led to the Sixers finals run and ultimately losing to the juggernaut Lakers with Kobe Bryant and Shaquille O’Neal.Real Ones Phoenix live show tickets! - Logan MurdockGuest: Chris RyanProducers: Logan Murdock, Ben Cruz, and Conor NevinsVideo Producer: Victoria ValenciaAudio Producer: Clifford Augustin Learn more about your ad choi"
-    }
-   ]
+   "episodes": []
   },
   {
    "group": "nba",
@@ -56,6 +50,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "Winners & Losers: Cooper Flagg, Karl-Anthony Towns and Miami Heat",
+     "published": "2026-12-28T17:57:35+00:00",
+     "notes": "Cooper Flagg's top-5 NBA status, Karl-Anthony Towns' Knicks extension, and losing streaks for Heat and Blazers discussed on Locked On NBA Daily."
+    },
+    {
      "title": "Game Night: Austin Reaves Drops 40! | Concern for the Miami Heat?! | Is Denver FIXED?!",
      "published": "2026-12-28T06:37:52+00:00",
      "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and Swipa (Locked On Nuggets break down all of the NBA action from Sunday, Dec. 27. The guys begin by discussing Austin Reaves and the Los Angeles Lakers earning a big win over the Memphis Grizzlies thanks to Reaves’ 40-point performance in the absence of Luka Doncic. Next, the guys discuss the Denver Nuggets, who have won four straight games since making a big trade. The guys also discuss what’s wrong with the Miami Heat after three straight losses."
@@ -69,11 +68,6 @@
      "title": "GAME NIGHT: WEMBY 40-BALL ON CHRISTMAS! Celtics Title FAVORITES?!",
      "published": "2026-12-26T08:02:05+00:00",
      "notes": "Swipa & Ryan Blackburn recap the NBA's Christmas slate, including Victor Wembanyama's dominant fourth quarter, a Celtics blowout, the Nuggets renaissance, and more."
-    },
-    {
-     "title": "Drafting the Best Christmas Day Matchups & Storylines",
-     "published": "2026-12-25T16:00:00+00:00",
-     "notes": "NBA Christmas Day delivers high-stakes drama: Will LeBron James's showdown with Luka Dončić mark his final holiday appearance? Knicks-Spurs revisits Finals intrigue as Victor Wembanyama faces New York's relentless paint protection, while Heat-Celtics renew their fierce rivalry—can Miami's physicality overpower Boston's precision defense?"
     }
    ]
   },
@@ -108,6 +102,11 @@
    "show": "Locked On Warriors – Daily Podcast On The Golden State Warriors",
    "episodes": [
     {
+     "title": "Warriors Pull Off HUGE Win Over Wolves... Thanks to Yaxel",
+     "published": "2026-12-28T17:10:03+00:00",
+     "notes": "The Golden State Warriors pulled off a gutsy 105-104 win over the Minnesota Timberwolves at Chase Center — and they have Yaxel Lendeborg to thank. Golden State led by 20 in the second quarter before the Wolves stormed back behind Rudy Gobert, LaMelo Ball and Jonathan Kuminga, and Minnesota led 104-100 in the final minute. Lendeborg scored 16 of his game-high 28 points in the fourth quarter, hit a corner three to cut it to one, blocked Ball at the rim, and sank the tying and go-ahead free throws with 25.5 seconds left. Charlie breaks down the blown lead, the frantic finish, the Stephen Curry injury scare, and what Lendeborg's breakout means for the Warriors going forward. Support Us By Suppor"
+    },
+    {
      "title": "Golden State Warriors Loss To Denver Starts At The Top, Steve Kerr Was BAD",
      "published": "2026-12-26T07:53:30+00:00",
      "notes": "The Golden State Warriors dropped their third straight and have now lost six of seven, following a 116-108 home loss to the Denver Nuggets on Christmas. Chuck Walter explains why Steve Kerr has himself to blame following that performance."
@@ -127,7 +126,13 @@
   {
    "group": "GSW",
    "show": "The TK Show: A Show about sports in the Bay Area",
-   "episodes": []
+   "episodes": [
+    {
+     "title": "[49ers +/-] Psyched Out in KC",
+     "published": "2026-12-28T14:06:37+00:00",
+     "notes": "Tim and Matt Barrows discuss the 49ers' bad loss in Kansas City and indications that Patrick Mahomes and Steve Spagnuolo are a little bit in their heads. But if there's a next time, the 49ers will have Mike Evans and Deebo Samuel."
+    }
+   ]
   }
  ],
  "errors": []
