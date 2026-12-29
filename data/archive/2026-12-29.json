@@ -1,0 +1,234 @@
+{
+ "issue_date": "2026-12-29",
+ "number_of_day": {
+  "value": "0 for 26",
+  "text": "That is Rudy Gobert's record on regular-season threes in his career before last night, when a shot that looked like his first was ruled a two because his toe touched the line."
+ },
+ "POR": {
+  "kind": "feature",
+  "toc": "Will Lillard end his month away tonight?",
+  "kicker": "Blazers · Tue vs. Brooklyn",
+  "headline": "Damian Lillard is questionable to return as the Blazers try to end a four-game skid",
+  "dek": "Portland has lost four in a row and fell from 17–11 to 17–15 in the process. Damian Lillard, the team's nine-time All-Star guard, has been upgraded to questionable for tonight's home game against Brooklyn. He has not played since Nov. 25.",
+  "sections": [
+   {
+    "heading": "A guard who has been missing for 34 days",
+    "paragraphs": [
+     "Lillard last played on Nov. 25, a win over San Antonio. The Blazers have called his absence calf injury management, and it has now stretched across 14 games. Portland has played 32 games this season, so he has been on the floor for only 18 of them.",
+     "When he does play, he scores. In those 18 games he averaged 20.9 points and 4.2 assists. Coach Micah Nori has said Lillard is day-to-day and that the team will only state what is confirmed."
+    ],
+    "stats": [
+     {
+      "value": "18 of 32",
+      "label": "Games Lillard has played"
+     },
+     {
+      "value": "20.9",
+      "label": "Points per game when healthy"
+     },
+     {
+      "value": "34",
+      "label": "Days since his last game"
+     }
+    ]
+   },
+   {
+    "heading": "What a slide looks like",
+    "paragraphs": [
+     "After a 119–108 overtime win over Charlotte on Dec. 19, Portland stood at 17–11 and sixth in the West. Four losses later it is 17–15 and ninth. The Blazers lost to Brooklyn by 17, to Boston in overtime by 3, to Washington by 10 and to Detroit by 7.",
+     "Four different players have led the team in scoring over those games: Jrue Holiday, Deni Avdija, Ja Morant and Toumani Camara. That shows depth, but it also hints that no one has been the go-to scorer."
+    ],
+    "math": [
+     {
+      "label": "Margin in the loss to Brooklyn (95 to 112)",
+      "value": "17"
+     },
+     {
+      "label": "Margin in the loss to Boston (104 to 107)",
+      "value": "3"
+     },
+     {
+      "label": "Margin in the loss to Washington (113 to 123)",
+      "value": "10"
+     },
+     {
+      "label": "Margin in the loss to Detroit (97 to 104)",
+      "value": "7"
+     }
+    ]
+   },
+   {
+    "heading": "Tonight's chance",
+    "paragraphs": [
+     "The Nets are 12–20 and sit 13th in the East, but they beat Portland 112–95 on Dec. 21, so the Blazers have a score to settle. Tipoff is at 7:00 p.m. Pacific at home, the first of three straight home games. Watch the pregame injury report: Lillard's status will decide how the night goes."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "OPB: Damian Lillard says he doesn't have a blood clot as Blazers await clearance",
+    "url": "https://www.opb.org/article/2026/12/16/portland-trail-blazers-damian-lillard-says-no-blood-clot/"
+   },
+   {
+    "title": "Yahoo Sports: Blazers' Damian Lillard upgraded to questionable for return vs. Nets",
+    "url": "https://sports.yahoo.com/nba/articles/blazers-damian-lillard-upgraded-questionable-030000449.html"
+   }
+  ]
+ },
+ "GSW": {
+  "kind": "recap",
+  "toc": "Warriors rally from 23 down, fall by 3",
+  "kicker": "Warriors · Mon at Phoenix",
+  "headline": "Suns 110, Warriors 107: Brandon Williams scores 34, but the rally stops short",
+  "dek": "Golden State played without Stephen Curry and trailed by as many as 23 points. A fourth-quarter charge cut the gap to one, but the Warriors could not get a final shot to fall. They are now 16–17.",
+  "sections": [
+   {
+    "heading": "The hole and the climb",
+    "paragraphs": [
+     "Phoenix scored 39 points in the second quarter and led 60 to 47 at halftime. The lead hit 23, and the Suns were still up 107 to 97 with 2:33 left.",
+     "Then the Warriors made their run. Williams, who came off the bench and played just 22 minutes, made two free throws with 18 seconds left to make it 108 to 107. Devin Booker answered with two free throws at 6.3 seconds. Yaxel Lendeborg's corner three for the tie rimmed out."
+    ],
+    "stats": [
+     {
+      "value": "34",
+      "label": "Williams, game-high points"
+     },
+     {
+      "value": "13 of 15",
+      "label": "Williams at the free-throw line"
+     },
+     {
+      "value": "27–19",
+      "label": "Warriors' fourth quarter"
+     }
+    ]
+   },
+   {
+    "heading": "Where the margin came from",
+    "paragraphs": [
+     "Golden State was better at the line, 19 of 24 to 12 of 18, and won the rebounding battle 43 to 37. But the Warriors turned the ball over 17 times to Phoenix's 8, and the Suns had 12 steals.",
+     "Phoenix also made 12 threes to Golden State's 10. Georges Niang helped, with 17 points on 7-of-9 shooting, and Booker led the Suns with 32. Lendeborg scored 16 but made only 7 of 20 shots."
+    ],
+    "math": [
+     {
+      "label": "Suns' extra points from threes (36 to 30)",
+      "value": "+6"
+     },
+     {
+      "label": "Suns' extra points from free throws (12 to 19)",
+      "value": "−7"
+     },
+     {
+      "label": "Suns' extra points from two-pointers (62 to 58)",
+      "value": "+4"
+     },
+     {
+      "label": "Final margin",
+      "value": "3"
+     }
+    ]
+   },
+   {
+    "heading": "What's next",
+    "paragraphs": [
+     "Curry has a right knee bone bruise. An MRI showed no structural damage, and he is day-to-day. Draymond Green and Al Horford also sat out. Golden State is 4–10 when Curry misses a game. The Warriors are 11th in the West and host Houston (22–9) on Wednesday at 7:00 p.m. Pacific."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN/AP: Booker scores 32, Suns hold off Curry-less Warriors 110-107",
+    "url": "https://abcnews.com/Sports/wireStory/booker-scores-32-suns-hold-off-curry-warriors-139228136"
+   },
+   {
+    "title": "Yahoo Sports: Takeaways from Warriors' loss to Suns",
+    "url": "https://sports.yahoo.com/nba/articles/takeaways-warriors-loss-suns-williams-050155276.html"
+   },
+   {
+    "title": "ESPN: Warriors' Stephen Curry day-to-day with right knee bone bruise",
+    "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
+   }
+  ]
+ },
+ "story": {
+  "toc": "Gobert's first three-pointer, a toe short",
+  "kicker": "League · Mon, Wolves 113, Nuggets 101",
+  "headline": "A toe short: Rudy Gobert's first NBA three-pointer is ruled a two",
+  "dek": "Rudy Gobert has never made a three in a regular-season game. Last night he thought he finally had one, but his sneaker was touching the line. The shot counted for two, and the Timberwolves rolled over Denver anyway.",
+  "sections": [
+   {
+    "heading": "One toe, one point",
+    "paragraphs": [
+     "In the fourth quarter, Gobert, a four-time Defensive Player of the Year and the Wolves' center, launched a long jumper. It went in. He pointed toward the Minnesota bench as he ran back down the court, sure he had made his first career three.",
+     "A close look showed his right sneaker barely on the line. A shot only counts as a three if the shooter's feet are behind the arc, so it went in the books as a two. He had scored earlier on a hook shot and a free throw for a three-point play, then hit the near-three. Afterward he said, \"I'm not chasing it. Whenever it comes, it comes.\""
+    ],
+    "stats": [
+     {
+      "value": "0 for 26",
+      "label": "Gobert's career regular-season threes"
+     },
+     {
+      "value": "0 for 4",
+      "label": "His threes this season"
+     },
+     {
+      "value": "6",
+      "label": "NBA seasons without a three attempt"
+     }
+    ]
+   },
+   {
+    "heading": "The rest of the night",
+    "paragraphs": [
+     "Gobert finished with 17 points and 20 rebounds, and Jaden McDaniels led Minnesota with 25. The banged-up Wolves won 113 to 101 and improved to 22–12. Denver trailed by as many as 25.",
+     "Nikola Jokic had 32 points and seven rebounds for the Nuggets, but he could not turn the game around."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
+    "url": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line"
+   }
+  ]
+ },
+ "stat_lab": [
+  {
+   "title": "Free throw percentage",
+   "intro": "Brandon Williams went to the line 15 times against Phoenix. How good was he?",
+   "formula": "Made ÷ Tries = Percent as a decimal, then × 100",
+   "work": [
+    "Williams: 13 ÷ 15 = about **0.867**",
+    "0.867 × 100 = about **86.7%**"
+   ],
+   "try_it": {
+    "question": "The Suns made 12 of 18 free throws. What was their percentage?",
+    "answer": "12 ÷ 18 = about 0.667, and 0.667 × 100 = about **66.7%**"
+   }
+  },
+  {
+   "title": "The Blazers' slide, in percent",
+   "intro": "A win percentage shows how often a team wins. Compare Portland before and after its four losses.",
+   "steps": [
+    "Before: 17 wins ÷ 28 games = about **0.607**",
+    "0.607 × 100 = about **60.7%**",
+    "Now: 17 wins ÷ 32 games = about **0.531**",
+    "0.531 × 100 = about **53.1%**"
+   ],
+   "try_it": {
+    "question": "Portland has played 32 games and Lillard missed 14. How many did he play?",
+    "answer": "32 − 14 = **18**"
+   }
+  },
+  {
+   "title": "What if Gobert's shot had counted?",
+   "intro": "Pretend the toe-on-the-line shot had been a three. Then his career would be 1 make in 27 tries.",
+   "formula": "Makes ÷ Tries = decimal, then × 100",
+   "work": [
+    "1 ÷ 27 = about **0.037**",
+    "0.037 × 100 = about **3.7%**"
+   ]
+  }
+ ],
+ "closing": "Lillard's status could decide the Blazers' night, and the Warriors host Houston on Wednesday. See you tomorrow."
+}

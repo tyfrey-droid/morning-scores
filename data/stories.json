@@ -1,276 +1,234 @@
 {
- "issue_date": "2026-12-28",
+ "issue_date": "2026-12-29",
  "number_of_day": {
-  "value": "26 secs",
-  "text": "That is how much time was left when Yaxel Lendeborg made two free throws to give the Warriors a 105–104 lead,."
+  "value": "0 for 26",
+  "text": "That is Rudy Gobert's record on regular-season threes in his career before last night, when a shot that looked like his first was ruled a two because his toe touched the line."
  },
  "POR": {
-  "kind": "recap",
-  "toc": "Blazers fall to Detroit, 4th loss in a row",
-  "kicker": "Blazers · Sun at Detroit",
-  "headline": "Pistons 104, Blazers 97: Portland's rally comes up seven short",
-  "dek": "Detroit led by 31 points in the first half, and the Blazers needed a big fourth quarter just to make it close. They outscored the Pistons 83 to 70 over the last three quarters but lost their fourth game in a row.",
+  "kind": "feature",
+  "toc": "Will Lillard end his month away tonight?",
+  "kicker": "Blazers · Tue vs. Brooklyn",
+  "headline": "Damian Lillard is questionable to return as the Blazers try to end a four-game skid",
+  "dek": "Portland has lost four in a row and fell from 17–11 to 17–15 in the process. Damian Lillard, the team's nine-time All-Star guard, has been upgraded to questionable for tonight's home game against Brooklyn. He has not played since Nov. 25.",
   "sections": [
    {
-    "heading": "A 20-point first quarter hole",
+    "heading": "A guard who has been missing for 34 days",
     "paragraphs": [
-     "The Pistons won the first quarter 34 to 14, and they were up 48 to 17 less than 17 minutes into the game. Portland's biggest lead all night was just 3 points, and Detroit's biggest lead reached 32.",
-     "Turnovers were the problem. Portland gave the ball away nine times in the first quarter alone, and Detroit turned those into 15 points. For the night the Blazers had 22 turnovers to Detroit's 13, and the Pistons added 15 steals."
+     "Lillard last played on Nov. 25, a win over San Antonio. The Blazers have called his absence calf injury management, and it has now stretched across 14 games. Portland has played 32 games this season, so he has been on the floor for only 18 of them.",
+     "When he does play, he scores. In those 18 games he averaged 20.9 points and 4.2 assists. Coach Micah Nori has said Lillard is day-to-day and that the team will only state what is confirmed."
     ],
     "stats": [
      {
-      "value": "34–14",
-      "label": "First quarter, Pistons"
+      "value": "18 of 32",
+      "label": "Games Lillard has played"
      },
      {
-      "value": "83–70",
-      "label": "Last three quarters, Blazers"
+      "value": "20.9",
+      "label": "Points per game when healthy"
      },
      {
-      "value": "22",
-      "label": "Blazers turnovers"
+      "value": "34",
+      "label": "Days since his last game"
+     }
+    ]
+   },
+   {
+    "heading": "What a slide looks like",
+    "paragraphs": [
+     "After a 119–108 overtime win over Charlotte on Dec. 19, Portland stood at 17–11 and sixth in the West. Four losses later it is 17–15 and ninth. The Blazers lost to Brooklyn by 17, to Boston in overtime by 3, to Washington by 10 and to Detroit by 7.",
+     "Four different players have led the team in scoring over those games: Jrue Holiday, Deni Avdija, Ja Morant and Toumani Camara. That shows depth, but it also hints that no one has been the go-to scorer."
+    ],
+    "math": [
+     {
+      "label": "Margin in the loss to Brooklyn (95 to 112)",
+      "value": "17"
+     },
+     {
+      "label": "Margin in the loss to Boston (104 to 107)",
+      "value": "3"
+     },
+     {
+      "label": "Margin in the loss to Washington (113 to 123)",
+      "value": "10"
+     },
+     {
+      "label": "Margin in the loss to Detroit (97 to 104)",
+      "value": "7"
+     }
+    ]
+   },
+   {
+    "heading": "Tonight's chance",
+    "paragraphs": [
+     "The Nets are 12–20 and sit 13th in the East, but they beat Portland 112–95 on Dec. 21, so the Blazers have a score to settle. Tipoff is at 7:00 p.m. Pacific at home, the first of three straight home games. Watch the pregame injury report: Lillard's status will decide how the night goes."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "OPB: Damian Lillard says he doesn't have a blood clot as Blazers await clearance",
+    "url": "https://www.opb.org/article/2026/12/16/portland-trail-blazers-damian-lillard-says-no-blood-clot/"
+   },
+   {
+    "title": "Yahoo Sports: Blazers' Damian Lillard upgraded to questionable for return vs. Nets",
+    "url": "https://sports.yahoo.com/nba/articles/blazers-damian-lillard-upgraded-questionable-030000449.html"
+   }
+  ]
+ },
+ "GSW": {
+  "kind": "recap",
+  "toc": "Warriors rally from 23 down, fall by 3",
+  "kicker": "Warriors · Mon at Phoenix",
+  "headline": "Suns 110, Warriors 107: Brandon Williams scores 34, but the rally stops short",
+  "dek": "Golden State played without Stephen Curry and trailed by as many as 23 points. A fourth-quarter charge cut the gap to one, but the Warriors could not get a final shot to fall. They are now 16–17.",
+  "sections": [
+   {
+    "heading": "The hole and the climb",
+    "paragraphs": [
+     "Phoenix scored 39 points in the second quarter and led 60 to 47 at halftime. The lead hit 23, and the Suns were still up 107 to 97 with 2:33 left.",
+     "Then the Warriors made their run. Williams, who came off the bench and played just 22 minutes, made two free throws with 18 seconds left to make it 108 to 107. Devin Booker answered with two free throws at 6.3 seconds. Yaxel Lendeborg's corner three for the tie rimmed out."
+    ],
+    "stats": [
+     {
+      "value": "34",
+      "label": "Williams, game-high points"
+     },
+     {
+      "value": "13 of 15",
+      "label": "Williams at the free-throw line"
+     },
+     {
+      "value": "27–19",
+      "label": "Warriors' fourth quarter"
      }
     ]
    },
    {
     "heading": "Where the margin came from",
     "paragraphs": [
-     "The Blazers actually won the three-point battle, making 13 of 43 (30.2%) to Detroit's 12 of 35 (34.3%). Both teams made 20 free throws. The game was lost inside the arc, where Detroit scored 10 more points on two-pointers."
+     "Golden State was better at the line, 19 of 24 to 12 of 18, and won the rebounding battle 43 to 37. But the Warriors turned the ball over 17 times to Phoenix's 8, and the Suns had 12 steals.",
+     "Phoenix also made 12 threes to Golden State's 10. Georges Niang helped, with 17 points on 7-of-9 shooting, and Booker led the Suns with 32. Lendeborg scored 16 but made only 7 of 20 shots."
     ],
     "math": [
      {
-      "label": "Blazers' extra points from threes (39 to 36)",
-      "value": "+3"
-     },
-     {
-      "label": "Extra points from free throws (20 to 20)",
-      "value": "0"
-     },
-     {
-      "label": "Blazers' extra points from two-pointers (38 to 48)",
-      "value": "−10"
-     },
-     {
-      "label": "Final margin",
-      "value": "7"
-     }
-    ]
-   },
-   {
-    "heading": "The push that fell short",
-    "paragraphs": [
-     "Down 87 to 65 after three quarters, Portland opened the fourth with a 19 to 7 run and cut it to 94 to 84 with 5:21 left. It got within eight in the last two minutes, but a Daniss Jenkins layup made it 104 to 94 with 50 seconds to go.",
-     "Toumani Camara led the way with 24 points and 11 rebounds, and he made 6 of 14 threes. Jrue Holiday scored 15 in 29 minutes, and Scoot Henderson added 14 off the bench. Donovan Clingan had 10 points and 10 rebounds, then left with a right ankle injury. Damian Lillard (calf) missed his 14th game in a row."
-    ]
-   },
-   {
-    "heading": "What's next",
-    "paragraphs": [
-     "Portland is 17–15 after a 15–7 start, ninth in the West and one game behind eighth-place Oklahoma City. The Blazers host Brooklyn (12–20) on Tuesday at 7:00 Pacific, hoping to end the skid."
-    ]
-   }
-  ],
-  "sources": [
-   {
-    "title": "ESPN: Reed and Thompson lead short-handed Pistons past the Blazers",
-    "url": "https://www.espn.com/nba/story/_/id/50897340"
-   },
-   {
-    "title": "ABC News/AP: Pistons 104, Blazers 97",
-    "url": "https://abcnews.com/Sports/wireStory/reed-thompson-lead-short-handed-pistons-104-97-139202852"
-   }
-  ]
- },
- "GSW": {
-  "kind": "recap",
-  "toc": "Warriors win by 1; Curry hurts his knee",
-  "kicker": "Warriors · Sun vs. Minnesota",
-  "headline": "Warriors 105, Timberwolves 104: Lendeborg's free throws end the slide",
-  "dek": "Golden State led by as many as 20, lost the lead, and trailed 104 to 100 late. Rookie Yaxel Lendeborg scored 28 and made the go-ahead free throws with 26 seconds left. The win came with a scare: Stephen Curry hurt his knee.",
-  "sections": [
-   {
-    "heading": "The finish",
-    "paragraphs": [
-     "Golden State was down 104 to 100 with under a minute to play. Lendeborg hit a three to make it 104 to 103 with 48 seconds left, blocked LaMelo Ball at the other end, then drew a foul and made both free throws. That made it 105 to 104 with 26 seconds to go.",
-     "Minnesota had one more chance. Ayo Dosunmu missed a jumper, and then missed a 35-foot shot at the buzzer."
-    ],
-    "stats": [
-     {
-      "value": "28",
-      "label": "Lendeborg points"
-     },
-     {
-      "value": "9 of 16",
-      "label": "Lendeborg shots"
-     },
-     {
-      "value": "6 of 6",
-      "label": "Lendeborg free throws"
-     }
-    ]
-   },
-   {
-    "heading": "From 33–16 to a nail-biter",
-    "paragraphs": [
-     "The Warriors won the first quarter 33 to 16 and were up by as many as 20. Then the game turned. Minnesota won the second quarter 32 to 22 and the third 31 to 20, outscoring Golden State 88 to 72 over the last three quarters, and took the lead in the third.",
-     "The Wolves shot 47.1% to Golden State's 36.5% and scored 54 points in the paint to the Warriors' 34. The Warriors survived because of their threes and their ball control."
-    ],
-    "math": [
-     {
-      "label": "Warriors' extra points from threes (51 to 30)",
-      "value": "+21"
-     },
-     {
-      "label": "Extra points from free throws (18 to 12)",
+      "label": "Suns' extra points from threes (36 to 30)",
       "value": "+6"
      },
      {
-      "label": "Warriors' extra points from two-pointers (36 to 62)",
-      "value": "−26"
+      "label": "Suns' extra points from free throws (12 to 19)",
+      "value": "−7"
+     },
+     {
+      "label": "Suns' extra points from two-pointers (62 to 58)",
+      "value": "+4"
      },
      {
       "label": "Final margin",
-      "value": "1"
+      "value": "3"
      }
-    ]
-   },
-   {
-    "heading": "Curry's knee",
-    "paragraphs": [
-     "Stephen Curry had 23 points and 8 rebounds, and the Warriors were 14 points better than Minnesota while he played. But he hurt his right knee grabbing a rebound in the last three minutes. Coach Steve Kerr said he hyperextended it, which means the knee bent back farther than normal. Curry went back into the game.",
-     "He will have an MRI and will miss Monday's game at Phoenix. Gui Santos added 14 points and 10 rebounds."
     ]
    },
    {
     "heading": "What's next",
     "paragraphs": [
-     "The win snapped a three-game losing streak and moved Golden State to 16–16, tenth in the West and two games behind eighth-place Oklahoma City. The Warriors play today at Phoenix (15–16) at 6:00 Pacific."
+     "Curry has a right knee bone bruise. An MRI showed no structural damage, and he is day-to-day. Draymond Green and Al Horford also sat out. Golden State is 4–10 when Curry misses a game. The Warriors are 11th in the West and host Houston (22–9) on Wednesday at 7:00 p.m. Pacific."
     ]
    }
   ],
   "sources": [
    {
-    "title": "ESPN: Warriors' Stephen Curry to have MRI on hyperextended knee",
-    "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
+    "title": "ESPN/AP: Booker scores 32, Suns hold off Curry-less Warriors 110-107",
+    "url": "https://abcnews.com/Sports/wireStory/booker-scores-32-suns-hold-off-curry-warriors-139228136"
    },
    {
-    "title": "ABC News/AP: Lendeborg scores 28 points as Warriors beat T'Wolves 105-104",
-    "url": "https://abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778"
+    "title": "Yahoo Sports: Takeaways from Warriors' loss to Suns",
+    "url": "https://sports.yahoo.com/nba/articles/takeaways-warriors-loss-suns-williams-050155276.html"
+   },
+   {
+    "title": "ESPN: Warriors' Stephen Curry day-to-day with right knee bone bruise",
+    "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
    }
   ]
  },
  "story": {
-  "toc": "Sick Reaves scores 40 for the Lakers",
-  "kicker": "League · Sun, Lakers vs. Grizzlies",
-  "headline": "Austin Reaves had a fever on Saturday. On Sunday he scored 40.",
-  "dek": "Reaves spent two days in bed with a fever after Christmas, then decided to play about an hour before tipoff. He led the Lakers past Memphis 110 to 98 with Luka Doncic out for a second straight game.",
+  "toc": "Gobert's first three-pointer, a toe short",
+  "kicker": "League · Mon, Wolves 113, Nuggets 101",
+  "headline": "A toe short: Rudy Gobert's first NBA three-pointer is ruled a two",
+  "dek": "Rudy Gobert has never made a three in a regular-season game. Last night he thought he finally had one, but his sneaker was touching the line. The shot counted for two, and the Timberwolves rolled over Denver anyway.",
   "sections": [
    {
-    "heading": "From the sickbed to the scoreboard",
+    "heading": "One toe, one point",
     "paragraphs": [
-     "After the Lakers lost on Christmas, Reaves had a sleepless night with a fever and was in bed for most of the next two days. He skipped the morning shootaround and was listed as questionable. By afternoon he felt better, warmed up as usual and chose to play.",
-     "He finished with 40 points and nine assists, the most points in the game. Cramps bothered him in the second half, but he kept going. It was his second 40-point game of the season."
+     "In the fourth quarter, Gobert, a four-time Defensive Player of the Year and the Wolves' center, launched a long jumper. It went in. He pointed toward the Minnesota bench as he ran back down the court, sure he had made his first career three.",
+     "A close look showed his right sneaker barely on the line. A shot only counts as a three if the shooter's feet are behind the arc, so it went in the books as a two. He had scored earlier on a hook shot and a free throw for a three-point play, then hit the near-three. Afterward he said, \"I'm not chasing it. Whenever it comes, it comes.\""
     ],
     "stats": [
      {
-      "value": "40",
-      "label": "Points"
+      "value": "0 for 26",
+      "label": "Gobert's career regular-season threes"
      },
      {
-      "value": "17",
-      "label": "Third-quarter points"
+      "value": "0 for 4",
+      "label": "His threes this season"
      },
      {
-      "value": "110–98",
-      "label": "Lakers win"
+      "value": "6",
+      "label": "NBA seasons without a three attempt"
      }
     ]
    },
    {
-    "heading": "A third quarter to remember",
+    "heading": "The rest of the night",
     "paragraphs": [
-     "Reaves scored 17 of his 40 in the third quarter, which is 42.5% of his total in just one quarter of the game. That stretch helped Los Angeles take control. Coach JJ Redick praised the team's \"gutsy performance\" after a Christmas loss he had harshly criticized.",
-     "The win ended the Lakers' first two-game losing streak of the year. Doncic missed his second game in a row with a bruised right thigh, so the Lakers needed someone to carry the scoring."
-    ],
-    "math": [
-     {
-      "label": "Reaves' points",
-      "value": "40"
-     },
-     {
-      "label": "Lakers' other points",
-      "value": "70"
-     },
-     {
-      "label": "Reaves' share of the Lakers' 110",
-      "value": "36.4%"
-     }
-    ]
-   },
-   {
-    "heading": "A career year",
-    "paragraphs": [
-     "Reaves is averaging 25.7 points a game, a career high and tied for 12th in the NBA. Sunday's 40 was 14.3 points above that average. The Lakers are 24–8, second in the West and three games behind San Antonio (28–6)."
+     "Gobert finished with 17 points and 20 rebounds, and Jaden McDaniels led Minnesota with 25. The banged-up Wolves won 113 to 101 and improved to 22–12. Denver trailed by as many as 25.",
+     "Nikola Jokic had 32 points and seven rebounds for the Nuggets, but he could not turn the game around."
     ]
    }
   ],
   "sources": [
    {
-    "title": "ESPN: Austin Reaves sheds fever, sparks Lakers' win over Grizzlies",
-    "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies"
-   },
-   {
-    "title": "ESPN: Reaves leads Los Angeles against Houston after 40-point game",
-    "url": "http://www.espn.com/nba/preview?gameId=401910219"
+    "title": "ESPN: Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
+    "url": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line"
    }
   ]
  },
  "stat_lab": [
   {
-   "title": "What a turnover costs",
-   "intro": "The Blazers turned the ball over a lot in Detroit. Here is how to measure the damage.",
-   "formula": "Blazers turnovers − Pistons turnovers = Extra turnovers",
+   "title": "Free throw percentage",
+   "intro": "Brandon Williams went to the line 15 times against Phoenix. How good was he?",
+   "formula": "Made ÷ Tries = Percent as a decimal, then × 100",
    "work": [
-    "Blazers: 22 turnovers",
-    "Pistons: 13 turnovers",
-    "22 − 13 = **9** extra turnovers",
-    "In the first quarter, 9 turnovers led to 15 Detroit points",
-    "15 ÷ 9 = about **1.7** points per turnover"
+    "Williams: 13 ÷ 15 = about **0.867**",
+    "0.867 × 100 = about **86.7%**"
    ],
    "try_it": {
-    "question": "Detroit scored 15 points off nine first-quarter turnovers. If that same rate held for all 22 Blazers turnovers, about how many points would it be? Use 1.7 points each.",
-    "answer": "22 × 1.7 = about **37** points"
+    "question": "The Suns made 12 of 18 free throws. What was their percentage?",
+    "answer": "12 ÷ 18 = about 0.667, and 0.667 × 100 = about **66.7%**"
    }
   },
   {
    "title": "The Blazers' slide, in percent",
-   "intro": "Win percentage is wins divided by games played. Multiply by 100 to turn it into a percent.",
-   "formula": "Wins ÷ Games = Win rate",
-   "work": [
-    "After 22 games: 15 wins",
-    "15 ÷ 22 = 0.682",
-    "0.682 × 100 = **68.2%**",
-    "After 32 games: 17 wins",
-    "17 ÷ 32 = 0.531",
-    "0.531 × 100 = **53.1%**"
-   ],
+   "intro": "A win percentage shows how often a team wins. Compare Portland before and after its four losses.",
    "steps": [
-    "Compare the two: 68.2 − 53.1 = **15.1** points of win rate lost"
-   ]
-  },
-  {
-   "title": "How big a piece of the offense?",
-   "intro": "Reaves scored 40 of the Lakers' 110 points. Divide, then multiply by 100 to make a percent.",
-   "formula": "Player points ÷ Team points = Share",
-   "work": [
-    "40 ÷ 110 = 0.364",
-    "0.364 × 100 = **36.4%**"
+    "Before: 17 wins ÷ 28 games = about **0.607**",
+    "0.607 × 100 = about **60.7%**",
+    "Now: 17 wins ÷ 32 games = about **0.531**",
+    "0.531 × 100 = about **53.1%**"
    ],
    "try_it": {
-    "question": "Yaxel Lendeborg scored 28 of the Warriors' 105 points. What percent is that?",
-    "answer": "28 ÷ 105 = 0.267, and 0.267 × 100 = about **26.7%**"
+    "question": "Portland has played 32 games and Lillard missed 14. How many did he play?",
+    "answer": "32 − 14 = **18**"
    }
+  },
+  {
+   "title": "What if Gobert's shot had counted?",
+   "intro": "Pretend the toe-on-the-line shot had been a three. Then his career would be 1 make in 27 tries.",
+   "formula": "Makes ÷ Tries = decimal, then × 100",
+   "work": [
+    "1 ÷ 27 = about **0.037**",
+    "0.037 × 100 = about **3.7%**"
+   ]
   }
  ],
- "closing": "The Warriors play at Phoenix tonight, and the Blazers host Brooklyn on Tuesday. See you tomorrow."
+ "closing": "Lillard's status could decide the Blazers' night, and the Warriors host Houston on Wednesday. See you tomorrow."
 }
