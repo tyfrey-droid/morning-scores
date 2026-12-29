@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:43:08+00:00",
+ "generated": "2026-12-29T20:26:44+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -50,6 +50,16 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "BREAKING NEWS: Warriors Trade For Anthony Davis",
+     "published": "2026-12-29T19:26:06+00:00",
+     "notes": "Wes Goldberg and Matt Moore react to breaking news that the Golden State Warriors are trading for Anthony Davis. They break down Davis' fit with Stephen Curry, the end of Draymond Green's time in Golden State and grade the deal for both the Warriors and Washington Wizards."
+    },
+    {
+     "title": "Celtics Win Streak, DeRozan's Future & Markkanen Trade Market",
+     "published": "2026-12-29T17:57:34+00:00",
+     "notes": "The Celtics’ win streak, DeMar DeRozan’s Nuggets exit, and Lauri Markkanen trade rumors shake up the NBA. Analysis, trade talks, and MVP debates."
+    },
+    {
      "title": "GAME NIGHT: The New Orleans Pelicans Are an Abject DISASTER and Joe Dumars Won't Admit It",
      "published": "2026-12-29T07:32:47+00:00",
      "notes": "Nick Angstadt & Andy Kamenetzky react to Joe Dumars saying the New Orleans Pelicans are one of the best teams in the NBA for the first 44 minutes of games, just before a 108-95 loss to a Toronto Raptors team missing Kawhi Leonard and Scottie Barnes. The hosts question the Pelicans' direction, from Derik Queen's bench role to Zion Williamson's wasted season. The shorthanded Minnesota Timberwolves beat the Denver Nuggets behind Jaden McDaniels and Rudy Gobert, and the hosts make McDaniels' All-Star case. They also discuss Denver parting ways with DeMar DeRozan and what the Nuggets are still missing. Payton Pritchard scores 28 off the bench as the Boston Celtics pull away from the Cleveland Cav"
@@ -58,16 +68,6 @@
      "title": "Winners & Losers: Cooper Flagg, Karl-Anthony Towns and Miami Heat",
      "published": "2026-12-28T17:57:35+00:00",
      "notes": "Cooper Flagg's top-5 NBA status, Karl-Anthony Towns' Knicks extension, and losing streaks for Heat and Blazers discussed on Locked On NBA Daily."
-    },
-    {
-     "title": "Game Night: Austin Reaves Drops 40! | Concern for the Miami Heat?! | Is Denver FIXED?!",
-     "published": "2026-12-28T06:37:52+00:00",
-     "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and Swipa (Locked On Nuggets break down all of the NBA action from Sunday, Dec. 27. The guys begin by discussing Austin Reaves and the Los Angeles Lakers earning a big win over the Memphis Grizzlies thanks to Reaves’ 40-point performance in the absence of Luka Doncic. Next, the guys discuss the Denver Nuggets, who have won four straight games since making a big trade. The guys also discuss what’s wrong with the Miami Heat after three straight losses."
-    },
-    {
-     "title": "ASCENT: Dallas Mavericks’ Cooper Flagg SHINES—Why His NBA Stardom Can’t Be Ignored",
-     "published": "2026-12-27T07:34:41+00:00",
-     "notes": "Hosts Ryan Blackburn and Abdullah Ayubi break down pivotal performances across eight NBA games, including Cooper Flagg's continued ascendance."
     }
    ]
   },
@@ -107,6 +107,11 @@
    "show": "Locked On Warriors – Daily Podcast On The Golden State Warriors",
    "episodes": [
     {
+     "title": "BREAKING: Golden State Warriors Trade For Anthony Davis",
+     "published": "2026-12-29T20:10:00+00:00",
+     "notes": "BREAKING: The Golden State Warriors are trading for Anthony Davis! The Washington Wizards are trading Anthony Davis to the Golden State Warriors. Locked On Warriors host Chuck Walter reacts to the stunning deal, breaking down the latest reporting from NBA Insider Shams Charania. How good is this deal for the Dubs? Anthony Davis joins Stephen Curry, Jimmy Butler, and the Warriors, a deal that reshapes the Western Conference — and the Los Angeles Lakers, San Antonio Spurs, Denver Nuggets, OKC Thunder, and Houston Rockets all have to take notice. Follow & Subscribe on all Podcast platforms… Locked On NBA League-Wide: Every Team, Fantasy, Draft, WNBA & More The Locked On Warriors crew breaks dow"
+    },
+    {
      "title": "Golden State Warriors Almost Stun Suns, But We Learned A Few Things, I Think?",
      "published": "2026-12-29T06:37:17+00:00",
      "notes": "The Golden State Warriors nearly stunned the Phoenix Suns. Down 23, Golden State stormed back and had it down to one late before falling 110-107. Chuck and Kolsky react live: Brandon Williams erupts for a career-high 34 points off the bench, Yaxel Lendeborg's roller-coaster night, the missed calls and free throws that swung the finish, and what a shorthanded loss like this says about the Warriors' trade options and offseason flexibility. Support Us By Supporting Our Sponsors! KALSHI Today's episode is brought to you by Kalshi. For a limited time, Download Kalshi and use code Locked On to get $25 when you trade $25. Kalshi. Trade what's next. Omaha Steaks It's time to bring home the legendary"
@@ -121,17 +126,34 @@
   {
    "group": "GSW",
    "show": "Dubs Talk: A Golden State Warriors Podcast",
-   "episodes": []
+   "episodes": [
+    {
+     "title": "Brandon Williams has career game vs. Suns, but undermanned Warriors fall short in Phoenix",
+     "published": "2026-12-29T14:00:00+00:00",
+     "notes": "“Dubs Talk” co-hosts Dalton Johnson and Monte Poole react to the Warriors’ 110-107 loss to the Phoenix Suns on Monday and discuss Brandon Williams’ career game off the bench. Dalton and Monte also look ahead to Golden State’s upcoming homestand, plus the imminent return of guard Moses Moody."
+    }
+   ]
   },
   {
    "group": "GSW",
    "show": "Warriors Plus Minus: A show about the Golden State Warriors",
-   "episodes": []
+   "episodes": [
+    {
+     "title": "Monday Was a Good Day for Dubs",
+     "published": "2026-12-29T14:55:17+00:00",
+     "notes": "The Warriors lost to Phoenix, dropping back under .500, but still left the Valley of the Sun feeling good. Earlier in the day they learned Steph Curry's injury is just a bone bruise and he's day-to-day. Then they rallied from 23 down, while shorthanded, and nearly stunned the Suns. And a big part was the emergence of Brandon Williams, who set a career-high. Marcus Thompson talks all of that plus Draymond Green and the trade market."
+    }
+   ]
   },
   {
    "group": "GSW",
    "show": "The TK Show: A Show about sports in the Bay Area",
    "episodes": [
+    {
+     "title": "[North & South] 2026 Awards and Consequences",
+     "published": "2026-12-29T18:52:57+00:00",
+     "notes": "Tim and Dylan Hernandez celebrate and criticize the best and worst of LA and Bay Area sports this year, from the Valkyries' championship to UCLA's rise to the Giants' crash and the Dodgers' playoff loss."
+    },
     {
      "title": "[49ers +/-] Psyched Out in KC",
      "published": "2026-12-28T14:06:37+00:00",
