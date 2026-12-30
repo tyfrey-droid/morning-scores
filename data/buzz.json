@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:26:44+00:00",
+ "generated": "2026-12-30T13:42:55+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -11,6 +11,11 @@
    "group": "nba",
    "show": "Brian Windhorst & The Hoop Collective",
    "episodes": [
+    {
+     "title": "EMERGENCY POD: Wizards Trade Anthony Davis To Warriors Reaction",
+     "published": "2026-12-30T01:58:00+00:00",
+     "notes": "Brian Windhorst is joined by ESPN's Tim MacMahon and Anthony Slater to react to the blockbuster trade that sends Anthony Davis to the Warriors and Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick to Washington. The guys break down what this means for Golden State for the rest of the season including if the Warriors can really give Steph Curry one last chance at a title. Plus, how does this shape the future for the Wizards and did they get enough? Finally, what does the future hold for Draymond Green? Chapters: 00:00 Intro 01:15 Wizards trade AD to Warriors in blockbuster 11:22 Why did this deal happen now? 15:55 How much does AD improve Golden State? 2"
+    },
     {
      "title": "KAT Extension Huge For Knicks, But Will NY Stay Together? + 6 Teams You Need To Watch Out For",
      "published": "2026-12-28T10:00:00+00:00",
@@ -34,6 +39,11 @@
    "show": "The Ringer NBA Show",
    "episodes": [
     {
+     "title": "Instant Reactions to the Anthony Davis–Draymond Green Trade | Real Ones",
+     "published": "2026-12-30T00:43:00+00:00",
+     "notes": "Logan Murdock and Raja Bell are here with another edition of Real Ones! The guys start with their immediate thoughts about Anthony Davis getting traded to the Warriors for Draymond Green.(00:00) Intro(1:19) Instant reactionsHit the mailbag: ⁠⁠realonesmailbag@gmail.com⁠⁠And don’t forget, Real Ones is doing a LIVE show on Saturday, February 20, at The Tempe Improv in Tempe, Arizona. Buy your tickets here!Hosts: Logan Murdock and Raja BellProducers: Victoria Valencia and Isaiah BlakelyProduction Supervision: Ben Cruz and Conor NevinsThe Ringer is committed to responsible gaming. Please visit to learn more about the resources and helplines. Learn more about your ad choices. Visit podcastchoices."
+    },
+    {
      "title": "An All-NBA Gut Check. Plus, Should the Knicks Retool? | Group Chat",
      "published": "2026-12-29T03:12:00+00:00",
      "notes": "Justin, Rob, and J. Kyle Mann are here to do an All-NBA check-in. Each guy shares their three All-NBA teams.(00:00) Intro(2:40) All-NBA first team(30:11) All-NBA second team(56:20) All-NBA third teamEmail us at ringergroupchat@gmail.com!Hosts: Justin Verrier, Rob Mahoney, and J. Kyle MannProducers: Victoria Valencia and Isaiah BlakelyAdditional Production Supervision: Ben CruzThe Ringer is committed to responsible gaming. Please visit to learn more about the resources and helplines. Learn more about your ad choices. Visit podcastchoices.com/adchoices"
@@ -43,12 +53,23 @@
   {
    "group": "nba",
    "show": "Dunc'd On Basketball NBA Podcast",
-   "episodes": []
+   "episodes": [
+    {
+     "title": "AD Trade",
+     "published": "2026-12-30T04:47:10+00:00",
+     "notes": "Nate and Danny break down Anthony Davis heading to Golden State for Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first. We reflect on Draymond’s incredible and complicated Warriors career, debate the price of the trade and Davis’ next contract, and assess how the new-look Warriors fit around Steph Curry and Jimmy Butler. What does the deal do for Washington’s rebuild? 0:00 Draymond Green’s Warriors Legacy 12:09 Evaluating the Anthony Davis Trade 20:18 Davis’ Next Contract 23:14 Golden State’s Ceiling 31:14 The Curry/Davis/Butler Fit 47:20 Washington’s Side"
+    }
+   ]
   },
   {
    "group": "nba",
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
+    {
+     "title": "Game Night: Luka Doncic's Big Return | Cooper Flagg With HUGE Triple Double!",
+     "published": "2026-12-30T07:09:55+00:00",
+     "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and John Karalis (Locked On Celtics) discuss all of the NBA action from Tuesday, Dec. 29. The guys start by breaking down Luka Doncic’s return to action with another 40-point game in a Lakers win over the Houston Rockets. Next, the guys discuss Cooper Flagg’s huge night for the Mavericks and another insane Victor Wembanyama stat."
+    },
     {
      "title": "BREAKING NEWS: Warriors Trade For Anthony Davis",
      "published": "2026-12-29T19:26:06+00:00",
@@ -63,11 +84,6 @@
      "title": "GAME NIGHT: The New Orleans Pelicans Are an Abject DISASTER and Joe Dumars Won't Admit It",
      "published": "2026-12-29T07:32:47+00:00",
      "notes": "Nick Angstadt & Andy Kamenetzky react to Joe Dumars saying the New Orleans Pelicans are one of the best teams in the NBA for the first 44 minutes of games, just before a 108-95 loss to a Toronto Raptors team missing Kawhi Leonard and Scottie Barnes. The hosts question the Pelicans' direction, from Derik Queen's bench role to Zion Williamson's wasted season. The shorthanded Minnesota Timberwolves beat the Denver Nuggets behind Jaden McDaniels and Rudy Gobert, and the hosts make McDaniels' All-Star case. They also discuss Denver parting ways with DeMar DeRozan and what the Nuggets are still missing. Payton Pritchard scores 28 off the bench as the Boston Celtics pull away from the Cleveland Cav"
-    },
-    {
-     "title": "Winners & Losers: Cooper Flagg, Karl-Anthony Towns and Miami Heat",
-     "published": "2026-12-28T17:57:35+00:00",
-     "notes": "Cooper Flagg's top-5 NBA status, Karl-Anthony Towns' Knicks extension, and losing streaks for Heat and Blazers discussed on Locked On NBA Daily."
     }
    ]
   },
@@ -75,6 +91,16 @@
    "group": "POR",
    "show": "Locked On Blazers – Daily Podcast On The Portland Trail Blazers",
    "episodes": [
+    {
+     "title": "Damian Lillard Returns, Deni Avdija Does Too as Trail Blazers Cut Down the Brooklyn Nets",
+     "published": "2026-12-30T09:54:32+00:00",
+     "notes": "Damian Lillard returns after a month off, Deni Avdija snaps out an extended funk and the Trail Blazers held off the hot shooting Brooklyn Nets to earn a much needed win."
+    },
+    {
+     "title": "BLAZERS POSTCAST | THIS Is The Blazers Team We've Been Waiting For!",
+     "published": "2026-12-30T07:00:13+00:00",
+     "notes": "The Portland Trail Blazers are finally back in the win column after getting revenge on the Brooklyn Nets at Moda Center!"
+    },
     {
      "title": "Damian Lillard May Finally Be Getting Closer to a Return as the Trail Blazers Play Host to the Nets",
      "published": "2026-12-29T08:00:00+00:00",
@@ -84,16 +110,6 @@
      "title": "Trail Blazers Continue Slide with 4th Straight Loss | Deni's Struggles Persist | Trent Jr Returns",
      "published": "2026-12-28T04:45:39+00:00",
      "notes": "Things are getting ugly for the Trail Blazers after losses in Washington and Detroit. Deni Avdija offers some explanation for his recent struggles, and Gary Trent Jr. returns to Portland on a one-year deal."
-    },
-    {
-     "title": "BLAZERS POSTCAST | DISASTER In Detroit... Blazers Get Stomped By Pistons!",
-     "published": "2026-12-28T03:12:43+00:00",
-     "notes": "The Portland Trail Blazers suffer an embarrassing loss to the Detroit Pistons, dropping their fourth consecutive game and finishing their six game roadtrip with a disappointing 2-4 record."
-    },
-    {
-     "title": "BLAZERS POSTCAST | The Blazers Have A Problem: Portland Falls To Washington",
-     "published": "2026-12-26T21:10:05+00:00",
-     "notes": "The Portland Trail Blazers suffer a frustrating loss to the Washington Wizards in a game they should have been capable of winning."
     }
    ]
   },
@@ -109,7 +125,7 @@
     {
      "title": "BREAKING: Golden State Warriors Trade For Anthony Davis",
      "published": "2026-12-29T20:10:00+00:00",
-     "notes": "BREAKING: The Golden State Warriors are trading for Anthony Davis! The Washington Wizards are trading Anthony Davis to the Golden State Warriors. Locked On Warriors host Chuck Walter reacts to the stunning deal, breaking down the latest reporting from NBA Insider Shams Charania. How good is this deal for the Dubs? Anthony Davis joins Stephen Curry, Jimmy Butler, and the Warriors, a deal that reshapes the Western Conference — and the Los Angeles Lakers, San Antonio Spurs, Denver Nuggets, OKC Thunder, and Houston Rockets all have to take notice. Follow & Subscribe on all Podcast platforms… Locked On NBA League-Wide: Every Team, Fantasy, Draft, WNBA & More The Locked On Warriors crew breaks dow"
+     "notes": "BREAKING: The Golden State Warriors are trading for Anthony Davis! Locked On Warriors host Chuck Walter reacts to the stunning deal, breaking down the latest reporting from NBA Insider Shams Charania."
     },
     {
      "title": "Golden State Warriors Almost Stun Suns, But We Learned A Few Things, I Think?",
@@ -128,6 +144,11 @@
    "show": "Dubs Talk: A Golden State Warriors Podcast",
    "episodes": [
     {
+     "title": "Emergency Podcast: Warriors acquire Anthony Davis, trade Draymond Green, more",
+     "published": "2026-12-29T22:56:46+00:00",
+     "notes": "On this emergency episode of “Dubs Talk,” Bonta Hill, Monte Poole and Dalton Johnson break down the Warriors’ blockbuster trade to acquire Anthony Davis in exchange for Draymond Green, Kristaps Porziņģis and more. The crew shares their initial reactions and analyzes how the deal reshapes Golden State’s roster and future."
+    },
+    {
      "title": "Brandon Williams has career game vs. Suns, but undermanned Warriors fall short in Phoenix",
      "published": "2026-12-29T14:00:00+00:00",
      "notes": "“Dubs Talk” co-hosts Dalton Johnson and Monte Poole react to the Warriors’ 110-107 loss to the Phoenix Suns on Monday and discuss Brandon Williams’ career game off the bench. Dalton and Monte also look ahead to Golden State’s upcoming homestand, plus the imminent return of guard Moses Moody."
@@ -138,6 +159,11 @@
    "group": "GSW",
    "show": "Warriors Plus Minus: A show about the Golden State Warriors",
    "episodes": [
+    {
+     "title": "Emergency: Anthony Davis/Draymond Green Trade",
+     "published": "2026-12-30T02:42:17+00:00",
+     "notes": "Marcus, Tim and Nick discuss the Warriors' acquisition of Anthony Davis from the Wizards in a package that included Draymond Green, Moses Moody and a 2032 unprotected first-round pick."
+    },
     {
      "title": "Monday Was a Good Day for Dubs",
      "published": "2026-12-29T14:55:17+00:00",
