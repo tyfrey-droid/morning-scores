@@ -34,9 +34,12 @@ If facts are still not from today after 12 minutes, send the owner one line with
 Before picking, spend real effort on what fans and insiders are talking about:
 - **Podcasts** (`buzz.json`): which topics come up across several shows? Which are on the team shows? A topic on three or more shows is a big storyline.
 - **Insiders on X**: you can't open X. Use outlets that report insiders' posts instead: ESPN NBA news and team pages (Shams Charania, Brian Windhorst), The Athletic, Yahoo Sports (Jake Fischer), Bleacher Report, NBA.com news.
-- **Fan conversation**: you can't open Reddit. Use the team blogs instead: Blazer's Edge (https://www.blazersedge.com) and Golden State of Mind (https://www.goldenstateofmind.com), plus the Locked On team shows' episode titles.
+- **Fan conversation**: you can't open Reddit. Use the team blogs instead: Blazer's Edge and Golden State of Mind, plus the Locked On team shows' episode titles.
 - Don't try other ways into Reddit or X (mirrors, caches, proxies, shell requests). If a site is blocked, move on.
+
 - Podcast notes and fan posts are opinions and leads, not facts. Check every fact in reporting you fetched before you use it. You may say a storyline "has been the talk of NBA podcasts this week", but don't quote show notes.
+
+**How to open web pages (unattended runs).** WebFetch only opens a page without asking the owner if that URL was returned by a WebSearch result in this run. A URL typed from memory, taken from `facts.json`/`buzz.json`, or listed in this file triggers a permission request that nobody can answer, and it fails. So: search first (WebSearch with the headline or topic, adding the outlet name), then WebFetch the URL the search returned. Never WebFetch a URL you did not get from a search result. If a fetch still fails with a permission or provenance error, don't retry it; find another source through search, or leave the fact out.
 
 ### 4. Pick the three articles
 There are exactly three articles every day.
@@ -44,12 +47,12 @@ There are exactly three articles every day.
 **Blazers page (`POR`) and Warriors page (`GSW`)**
 - If `favs.X.played` is true: `kind: "recap"`. A game story built on the box score: what decided the game, told with numbers (shooting splits, runs by quarter, the top players' lines, a "where the margin came from" `math` breakdown when it explains the game). The app already shows the quarter table, shooting bars and full box score above your text, so don't repeat whole tables; pick the numbers that tell the story. End with what's next (record, standing, next game from `favs.X.next`).
 - If false: `kind: "feature"`. Research the team's news from the last 2–3 days and write the most interesting story: a player's hot streak or milestone, a rookie, a return from injury, a record chase, a big upcoming matchup. Make it stat-heavy.
-- Research sources for features: the team news pages (https://www.nba.com/blazers/news, https://www.nba.com/warriors/news), ESPN team pages, OregonLive/The Oregonian and Blazer's Edge (Blazers), San Francisco Chronicle and NBC Sports Bay Area (Warriors), plus `facts.json` `news`.
+- Research sources for features: the team news pages (nba.com/blazers/news, nba.com/warriors/news), ESPN team pages, OregonLive/The Oregonian and Blazer's Edge (Blazers), San Francisco Chronicle and NBC Sports Bay Area (Warriors), plus `facts.json` `news`. Reach them by searching for the topic (see "How to open web pages"), not by fetching these addresses directly.
 
 **Story of the day (`story`)**
 - The biggest NBA story of the last 24 hours. If big news broke (a star traded, a record broken, a major award, a star's major injury or return), it goes here.
 - Otherwise pick the most interesting story for a stats-loving young reader: a milestone, a record chase, a rookie race, a wild stat line from last night, a streak.
-- Search widely: NBA.com news (https://www.nba.com/news), ESPN NBA, The Athletic, Yahoo Sports, CBS Sports, Bleacher Report, and what NBA Reddit and NBA Twitter are talking about (via news coverage of it if you can't open them directly).
+- Search widely: NBA.com news, ESPN NBA, The Athletic, Yahoo Sports, CBS Sports, Bleacher Report, and what NBA Reddit and NBA Twitter are talking about (via news coverage of it if you can't open them directly).
 - On quiet days (no Blazers or Warriors game and no big news), search deeper rather than settling: records within reach this season, all-time list moves, stat oddities, historical comparisons.
 - It can be about any team, but never the same story as a team page.
 
