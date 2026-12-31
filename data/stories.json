@@ -1,299 +1,199 @@
 {
- "issue_date": "2026-12-30",
- "number_of_day": {
-  "value": "14 games",
-  "text": "Damian Lillard sat out the Blazers' last 14 games, then returned last night and scored 24 points in just 26 minutes."
- },
- "POR": {
-  "kind": "recap",
-  "toc": "Blazers beat Nets as Lillard returns",
-  "kicker": "Blazers · Tue vs. Brooklyn",
-  "headline": "Blazers 132, Nets 118: Lillard returns and Portland wins the paint, 64–34",
-  "dek": "Damian Lillard came back after missing 14 games and scored 24 points in 26 minutes. Deni Avdija added 34, and the Blazers ended a four-game losing streak even though Brooklyn made 22 threes.",
-  "sections": [
-   {
-    "heading": "Where the margin came from",
-    "paragraphs": [
-     "Brooklyn shot 22 of 41 from three-point range, which is 53.7%, and scored 66 points from behind the arc. Portland made 15 of 42 for 45 points. That gave the Nets a 21-point edge on threes, but the Blazers still won by 14 because they ruled everything closer to the basket.",
-     "Portland outscored Brooklyn 64–34 in the paint and 26–15 on fast breaks. The Blazers made 50 of 86 shots (58.1%) while the Nets made 40 of 96 (41.7%). Portland scored 42 points in the second quarter alone and led 71–58 at halftime."
-    ],
-    "math": [
-     {
-      "label": "Portland's edge on two-pointers (70 to 36)",
-      "value": "+34"
-     },
-     {
-      "label": "Portland's edge on threes (45 to 66)",
-      "value": "−21"
-     },
-     {
-      "label": "Portland's edge on free throws (17 to 16)",
-      "value": "+1"
-     },
-     {
-      "label": "Final margin",
-      "value": "14"
-     }
-    ]
-   },
-   {
-    "heading": "Lillard is back, and Deni is big",
-    "paragraphs": [
-     "Lillard had missed the last 14 games with a right calf problem. He made 8 of 16 shots and all 5 of his free throws. The Blazers outscored Brooklyn by 21 points while he was on the floor. That number is called plus-minus: the score change while a player is in the game.",
-     "Avdija led everybody with 34 points on 13-of-18 shooting, plus 9 rebounds and 7 assists. Jrue Holiday came off the bench for 23 points and 5 threes. Donovan Clingan pulled down 16 rebounds in 29 minutes, and Portland was 22 points better with him in the game."
-    ],
-    "stats": [
-     {
-      "value": "34",
-      "label": "Avdija points"
-     },
-     {
-      "value": "24",
-      "label": "Lillard points in 26 min"
-     },
-     {
-      "value": "16",
-      "label": "Clingan rebounds"
-     }
-    ]
-   },
-   {
-    "heading": "What's next",
-    "paragraphs": [
-     "Portland is 18–15 and ninth in the West, one game behind eighth-place Oklahoma City (19–14). The Blazers host Boston (24–8) on Saturday at 7:00 p.m. Pacific."
-    ]
-   }
-  ],
-  "sources": [
-   {
-    "title": "ESPN/AP: Lillard scores 24 points in return as Blazers beat Nets 132-118",
-    "url": "http://www.espn.com/nba/recap?gameId=401910217"
-   },
-   {
-    "title": "ESPN: Damian Lillard scores 24 after missing time due to calf concern",
-    "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern"
-   }
-  ]
- },
- "GSW": {
-  "kind": "feature",
-  "toc": "Warriors, half a game from 10th, host Houston",
-  "kicker": "Warriors · Wed vs. Houston",
-  "headline": "A half game from 10th place, the Warriors host the Rockets tonight",
-  "dek": "Golden State is 16–17 and 11th in the West after a three-point loss in Phoenix. Houston arrives at 22–10 after a loss to Luka Doncic's Lakers. The Anthony Davis trade is the big headline, but tonight's game is about the standings.",
-  "sections": [
-   {
-    "heading": "The race in numbers",
-    "paragraphs": [
-     "Win percentage is wins divided by games played. The Warriors are at 48.5%. Phoenix, in 10th place, is 16–16 and sits at 50.0%, so Golden State trails the Suns by half a game. Yahoo Sports reported the Warriors had lost seven of their last nine entering Tuesday."
-    ],
-    "stats": [
-     {
-      "value": "16–17",
-      "label": "Warriors record"
-     },
-     {
-      "value": "11th",
-      "label": "Place in the West"
-     },
-     {
-      "value": "0.5",
-      "label": "Games behind the Suns"
-     }
-    ],
-    "bars": {
-     "rows": [
-      {
-       "label": "Spurs (1st)",
-       "value": 82.9,
-       "display": "82.9%",
-       "color": "var(--soft)"
-      },
-      {
-       "label": "Rockets (3rd)",
-       "value": 68.8,
-       "display": "68.8%",
-       "color": "var(--acc)"
-      },
-      {
-       "label": "Blazers (9th)",
-       "value": 54.5,
-       "display": "54.5%",
-       "color": "var(--POR)"
-      },
-      {
-       "label": "Suns (10th)",
-       "value": 50.0,
-       "display": "50.0%",
-       "color": "var(--soft)"
-      },
-      {
-       "label": "Warriors (11th)",
-       "value": 48.5,
-       "display": "48.5%",
-       "color": "var(--GSW)"
-      }
-     ],
-     "note": "Win percentage in the West, before tonight's games."
-    }
-   },
-   {
-    "heading": "Tonight's test",
-    "paragraphs": [
-     "Houston is third in the West and 6.5 games ahead of Golden State. The Rockets lost 131–113 at the Lakers on Tuesday, when Doncic scored 40 in his return from injury.",
-     "The Warriors have shown fight lately. Brandon Williams scored a career-high 34 off the bench in Phoenix, and Yaxel Lendeborg scored 28 in a one-point win over Minnesota the game before. Tip-off is at 7:00 p.m. Pacific."
-    ]
-   },
-   {
-    "heading": "A new big man on the way",
-    "paragraphs": [
-     "Golden State also agreed to trade for Anthony Davis, who averaged 24.2 points and 11.3 rebounds for Washington. The story page has the whole deal. How soon he plays is the next question."
-    ]
-   }
-  ],
-  "sources": [
-   {
-    "title": "ESPN: Houston visits Golden State for conference showdown",
-    "url": "http://www.espn.com/nba/preview?gameId=401910225"
-   },
-   {
-    "title": "ESPN/AP: Luka Doncic drops 40 in return, Lakers beat Rockets 131-113",
-    "url": "http://www.espn.com/nba/recap?gameId=401910219"
-   },
-   {
-    "title": "Yahoo Sports: Anthony Davis trade, winners and losers",
-    "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html"
-   }
-  ]
- },
- "story": {
-  "toc": "Warriors land Anthony Davis in big trade",
-  "kicker": "Story of the day · Blockbuster trade",
-  "headline": "Warriors trade for Anthony Davis and send Draymond Green to Washington",
-  "dek": "The Warriors agreed to a blockbuster deal for Anthony Davis, ESPN's Shams Charania reported. Golden State sends Draymond Green, Kristaps Porzingis, Moses Moody and a first-round pick to the Wizards. Davis is 33 and averaging 24.2 points and 11.3 rebounds.",
-  "sections": [
-   {
-    "heading": "What moved",
-    "paragraphs": [
-     "Washington gets four pieces: three players and a first-round pick in 2032. The pick is unprotected, which means Washington gets it no matter how well or badly Golden State plays that year. Golden State gets one player, a big man known for scoring and rebounding.",
-     "Neither Porzingis nor Moody has played this season, according to Yahoo Sports. The deal has been the talk of NBA podcasts all day."
-    ],
-    "math": [
-     {
-      "label": "Players going to Washington",
-      "value": "3"
-     },
-     {
-      "label": "First-round picks going to Washington",
-      "value": "1"
-     },
-     {
-      "label": "Players coming to Golden State",
-      "value": "1"
-     }
-    ]
-   },
-   {
-    "heading": "Davis by the numbers",
-    "paragraphs": [
-     "Davis has played 27 of the Wizards' 33 games this season. Green is averaging 4.3 points, 4.5 rebounds and 5.7 assists. Davis scores far more and grabs far more rebounds."
-    ],
-    "stats": [
-     {
-      "value": "24.2",
-      "label": "Davis points per game"
-     },
-     {
-      "value": "11.3",
-      "label": "Davis rebounds per game"
-     },
-     {
-      "value": "27 of 33",
-      "label": "Games Davis played"
-     }
-    ],
-    "bars": {
-     "rows": [
-      {
-       "label": "Anthony Davis",
-       "value": 24.2,
-       "display": "24.2",
-       "color": "var(--GSW)"
-      },
-      {
-       "label": "Draymond Green",
-       "value": 4.3,
-       "display": "4.3",
-       "color": "var(--soft)"
-      }
-     ],
-     "note": "Points per game this season."
-    }
-   },
-   {
-    "heading": "A goodbye in Golden State",
-    "paragraphs": [
-     "Green was drafted by Golden State in the second round in 2012. He played on four championship teams with Stephen Curry and won Defensive Player of the Year. Now he heads to a Wizards team that is 12–21.",
-     "The Warriors are 16–17 and 11th in the West, so they are betting that Davis can lift them. Tonight against Houston is the first chance to see what changes."
-    ]
-   }
-  ],
-  "sources": [
-   {
-    "title": "ESPN: Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
-    "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
-   },
-   {
-    "title": "Yahoo Sports: Anthony Davis trade, winners and losers",
-    "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html"
-   },
-   {
-    "title": "Forbes: Warriors land Anthony Davis, send Draymond Green to Wizards",
-    "url": "https://www.forbes.com/sites/adamzagoria/2026/12/29/nba-blockbuster-warriors-land-anthony-davis-send-draymond-green-to-wizards/"
-   }
-  ]
- },
- "stat_lab": [
-  {
-   "title": "Points per shot",
-   "intro": "Points per shot shows how much scoring each shot from the field produced. A higher number means a more efficient offense.",
-   "formula": "Total points ÷ Shots = Points per shot",
-   "work": [
-    "Blazers: 132 ÷ 86 = about **1.53**",
-    "Nets: 118 ÷ 96 = about **1.23**"
-   ],
-   "try_it": {
-    "question": "Avdija scored 34 points on 18 shots from the field. What are his points per shot?",
-    "answer": "34 ÷ 18 = about **1.89**"
-   }
+  "issue_date": "2026-12-31",
+  "number_of_day": {
+    "value": "1,257,681",
+    "text": "That is how many fan votes Victor Wembanyama had in the first All-Star update, the most of any player in the league."
   },
-  {
-   "title": "How many games behind?",
-   "intro": "Games behind tells you how far one team trails another. Here is Golden State against tonight's opponent, Houston.",
-   "steps": [
-    "Wins apart: 22 − 16 = **6**",
-    "Losses apart: 17 − 10 = **7**",
-    "Add them: 6 + 7 = **13**",
-    "Cut in half: 13 ÷ 2 = **6.5 games**"
-   ],
-   "try_it": {
-    "question": "The Blazers are 18–15. Oklahoma City is 19–14. How many games behind is Portland?",
-    "answer": "Wins apart 19 − 18 = 1, losses apart 15 − 14 = 1, then 1 + 1 = 2, and 2 ÷ 2 = **1 game**"
-   }
+  "POR": {
+    "kind": "feature",
+    "toc": "Blazers get a rematch with red-hot Boston",
+    "kicker": "Blazers · Saturday vs. Boston",
+    "headline": "Blazers get a second shot at the Celtics, and Boston has not lost in a month",
+    "dek": "Portland led Boston late in Boston on December 23 and still lost 107-104 in overtime. The Celtics have won 13 games in a row since then, and they come to Moda Center on Saturday. This time Damian Lillard is back in the lineup.",
+    "sections": [
+      {
+        "heading": "So close the first time",
+        "paragraphs": [
+          "The Blazers had the Celtics on the ropes in Boston. Boston went nine straight trips without a basket late in the game, and Jrue Holiday's layup with 33 seconds left put Portland up 88-84. Then Paul George and Jayson Tatum each scored in the closing seconds and the game went to overtime.",
+          "Sidy Cissoko hit a three on the Blazers' first shot of the extra period. Boston answered with an 11-point surge, led by back-to-back threes from Baylor Scheierman and Tatum, and held on 107-104. Portland's last half-court heave fell short."
+        ],
+        "stats": [
+          {"value": "27", "label": "Deni Avdija's points"},
+          {"value": "25", "label": "Toumani Camara's points"},
+          {"value": "3", "label": "Final margin"}
+        ]
+      },
+      {
+        "heading": "Half the offense, two players",
+        "paragraphs": [
+          "Avdija and Camara carried Portland that night, and the math is neat. Together they scored 52 of the Blazers' 104 points. That is exactly half the team's scoring from two players."
+        ],
+        "math": [
+          {"label": "Avdija's points", "value": "27"},
+          {"label": "Camara's points", "value": "+25"},
+          {"label": "Together (half of Portland's 104)", "value": "52"}
+        ]
+      },
+      {
+        "heading": "Boston has only gotten better",
+        "paragraphs": [
+          "The Celtics were 21-8 going into that game. They are 25-8 now, after a 12-0 December, and their 13th straight win came Wednesday night over Chicago. Boston has not lost since November 29 at San Antonio. It is the team's longest streak since a 16-game run in the 2017-18 season.",
+          "Portland is 18-15 and sits ninth in the West. Since the Boston game the Blazers are 1-2, with a win over Brooklyn that marked Lillard's return after he missed 14 games. He scored 24 points in 26 minutes that night.",
+          "Boston plays at Utah on Friday, so the streak could be 14 by the time the Celtics reach Portland. Saturday's game is set for 7:00 p.m. Pacific."
+        ],
+        "bars": {
+          "rows": [
+            {"label": "Celtics win percentage", "value": 75.8, "display": "75.8%", "color": "var(--gold)"},
+            {"label": "Blazers win percentage", "value": 54.5, "display": "54.5%", "color": "var(--POR)"}
+          ],
+          "note": "Wins divided by games played: Boston 25 of 33, Portland 18 of 33."
+        }
+      }
+    ],
+    "sources": [
+      {"title": "KATU: Trail Blazers fall to Boston in overtime, 107-104", "url": "https://katu.com/sports/trail-blazers-fall-to-boston-in-overtime-107-104"},
+      {"title": "Boston.com: Celtics complete a perfect December, winning 13th straight", "url": "https://www.boston.com/sports/boston-celtics/2026/12/30/celtics-complete-a-perfect-december-winning-13th-straight-115-100-over-the-bulls/"},
+      {"title": "ESPN: Damian Lillard scores 24 after missing time", "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern"}
+    ]
   },
-  {
-   "title": "Share of games played",
-   "intro": "Anthony Davis has played 27 of Washington's 33 games. What percent is that?",
-   "formula": "Games played ÷ Team games = decimal, then × 100",
-   "work": [
-    "27 ÷ 33 = about **0.818**",
-    "0.818 × 100 = about **81.8%**"
-   ],
-   "try_it": {
-    "question": "Lillard missed the Blazers' last 14 games out of 33. What percent of Portland's games was that?",
-    "answer": "14 ÷ 33 = about 0.424, and 0.424 × 100 = about **42.4%**"
-   }
-  }
- ],
- "closing": "The Warriors host Houston tonight, and the Blazers host Boston on Saturday. See you tomorrow."
+  "GSW": {
+    "kind": "recap",
+    "toc": "Warriors 106, Rockets 105: buzzer shot misses",
+    "kicker": "Warriors · Wed vs. Houston",
+    "headline": "Warriors 106, Rockets 105: Houston's last shot misses and Golden State ends 2026 on a win",
+    "dek": "Brandin Podziemski hit six threes for 26 points, and Brandon Williams scored the biggest baskets of the fourth quarter. Houston got two more chances in the final seconds, but Jabari Smith Jr.'s shot at the buzzer missed. The Warriors are 17-17.",
+    "sections": [
+      {
+        "heading": "A game that never got away from anyone",
+        "paragraphs": [
+          "Neither team led by double digits. The first quarter ended 30-30, Golden State led 57-54 at halftime, then watched Houston take an 84-83 lead into the fourth. Golden State won the last quarter 23-21, and that was the whole game.",
+          "Brandon Williams made the key plays. He hit a go-ahead three-point play with 5:57 left, scored a layup on the next trip down, and made a 13-foot jumper with 1:36 to go. He finished with 18 points off the bench."
+        ],
+        "stats": [
+          {"value": "26", "label": "Podziemski points, 6 threes"},
+          {"value": "+9", "label": "Lendeborg plus-minus, best on the team"},
+          {"value": "51-46", "label": "Warriors' rebounding edge"}
+        ]
+      },
+      {
+        "heading": "Where the one-point margin came from",
+        "paragraphs": [
+          "Golden State took the game by one point, and the threes and free throws did it. The Warriors made 12 threes to Houston's 11, and they made 20 of 24 free throws while Houston made 18 of 27. Houston actually scored more on two-pointers.",
+          "The Warriors also turned the ball over 15 times to Houston's 10, so they needed every extra point."
+        ],
+        "math": [
+          {"label": "Warriors' extra points from twos (50 to 54)", "value": "-4"},
+          {"label": "Extra points from threes (36 to 33)", "value": "+3"},
+          {"label": "Extra points from free throws (20 to 18)", "value": "+2"},
+          {"label": "Final margin", "value": "1"}
+        ]
+      },
+      {
+        "heading": "The final seconds",
+        "paragraphs": [
+          "Alperen Sengun's layup with 32 seconds left cut it to one. Houston won a jump ball with 10.6 seconds left, then another with 1.5 seconds left. Smith, who had 28 points on 11 of 17 shooting, missed the last shot. Sengun finished with 17 points, 10 rebounds and 9 assists, one assist short of a triple-double.",
+          "Houston played without Kevin Durant, who rested, and Fred VanVleet, who sat with knee injury management. Stephen Curry missed the game with a bone bruise in his right knee. Podziemski left with a left hip issue and is headed for an MRI."
+        ]
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "The Warriors are 17-17 and 11th in the West, a half game behind the 10th-place Suns. They host Brooklyn on Saturday at 5:30 p.m. Pacific. ESPN reports that new forward Anthony Davis is expected to make his debut that night and that Curry could return from his knee injury."
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "TalkBasket: Warriors edge Rockets as Smith misses buzzer-beater", "url": "https://www.talkbasket.net/237391-warriors-edged-rockets-as-smith-missed-buzzer-beater"},
+      {"title": "ESPN: Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets", "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"},
+      {"title": "ESPN: Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors", "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"}
+    ]
+  },
+  "story": {
+    "toc": "Wembanyama and Giannis lead All-Star voting",
+    "kicker": "League · All-Star Game",
+    "headline": "Wembanyama leads the first All-Star vote, and Curry is a close third",
+    "dek": "Fans have cast their first round of All-Star votes, and Victor Wembanyama of the Spurs is on top with more than 1.25 million. In the East, Giannis Antetokounmpo of the Heat leads. The final rosters are still weeks away.",
+    "sections": [
+      {
+        "heading": "The West is a three-man race",
+        "paragraphs": [
+          "Wembanyama has 1,257,681 votes, the most of any player in the league. Luka Doncic of the Lakers is second in the West with 1,114,127. Stephen Curry of the Warriors is third with 1,091,712, only 22,415 votes behind Doncic. Cooper Flagg of the Mavericks is fourth with 878,116, and Shai Gilgeous-Alexander of the Thunder is fifth with 636,068.",
+          "Wembanyama has earned it so far, averaging 31.9 points, 12.7 rebounds and 3.6 blocks for the Spurs, who lead the West at 29-6."
+        ],
+        "bars": {
+          "rows": [
+            {"label": "Victor Wembanyama", "value": 1257681, "display": "1,257,681", "color": "var(--acc)"},
+            {"label": "Luka Doncic", "value": 1114127, "display": "1,114,127", "color": "var(--soft)"},
+            {"label": "Stephen Curry", "value": 1091712, "display": "1,091,712", "color": "var(--GSW)"},
+            {"label": "Cooper Flagg", "value": 878116, "display": "878,116", "color": "var(--soft)"},
+            {"label": "Shai Gilgeous-Alexander", "value": 636068, "display": "636,068", "color": "var(--soft)"}
+          ],
+          "note": "Western Conference top five in the first fan-vote update."
+        }
+      },
+      {
+        "heading": "The East belongs to Giannis",
+        "paragraphs": [
+          "Antetokounmpo leads the East with 1,232,560 votes. Jayson Tatum of the Celtics is second with 1,086,735, then Scottie Barnes of the Raptors with 832,018. Antetokounmpo is averaging 27.2 points, 12.3 rebounds and 5.1 assists in his first season with the Heat."
+        ],
+        "math": [
+          {"label": "Wembanyama's lead over Curry", "value": "165,969"},
+          {"label": "Antetokounmpo's lead over Tatum", "value": "145,825"}
+        ]
+      },
+      {
+        "heading": "How the votes turn into starters",
+        "paragraphs": [
+          "Fans count for half of the total that picks the five starters in each conference. Current players count for one quarter and a media panel counts for the other quarter. The next fan update is January 12, and the All-Star Game is February 21 in Phoenix."
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "AP via ABC News: Wembanyama, Antetokounmpo the early leaders in All-Star voting", "url": "https://abcnews.com/Sports/wireStory/victor-wembanyama-giannis-antetokounmpo-early-leaders-star-voting-139245596"},
+      {"title": "theScore: Wembanyama, Antetokounmpo lead 1st round of All-Star fan voting", "url": "https://www.thescore.com/nba/news/3695484/wembanyama-antetokounmpo-lead-1-st-round-of-all-star-fan-voting"}
+    ]
+  },
+  "stat_lab": [
+    {
+      "title": "Three-point percentage",
+      "intro": "Podziemski made 6 threes on 11 tries. To turn that into a percent, divide made by tried, then multiply by 100.",
+      "formula": "Made ÷ Tried = Share, then Share × 100 = Percent",
+      "work": [
+        "Podziemski: 6 ÷ 11 = about **0.545**",
+        "0.545 × 100 = about **54.5%**"
+      ],
+      "try_it": {
+        "question": "Houston's Jabari Smith Jr. made 4 of his 6 threes. What was his three-point percentage?",
+        "answer": "4 ÷ 6 = about **0.667**, and 0.667 × 100 = about **66.7%**"
+      }
+    },
+    {
+      "title": "Building the Warriors' 106 points",
+      "intro": "Points come in three sizes: twos, threes and free throws. Golden State made 25 two-pointers, 12 threes and 20 free throws.",
+      "steps": [
+        "Twos: 25 × 2 = **50**",
+        "Threes: 12 × 3 = **36**",
+        "Free throws: 20 × 1 = **20**",
+        "Twos plus threes: 50 + 36 = **86**",
+        "Add the free throws: 86 + 20 = **106**"
+      ],
+      "try_it": {
+        "question": "Houston made 27 two-pointers. How many points did that give them?",
+        "answer": "27 × 2 = **54**"
+      }
+    },
+    {
+      "title": "How close is the vote?",
+      "intro": "Subtract to find the gap between two players' vote totals.",
+      "work": [
+        "Doncic: 1,114,127 − 1,091,712 = **22,415** more than Curry",
+        "Wembanyama: 1,257,681 − 1,091,712 = **165,969** more than Curry"
+      ],
+      "try_it": {
+        "question": "How many more votes does Wembanyama have than Doncic?",
+        "answer": "1,257,681 − 1,114,127 = **143,554**"
+      }
+    }
+  ],
+  "closing": "Happy New Year! The Warriors and Blazers both play Saturday, and a new Warriors star may be on the court."
 }

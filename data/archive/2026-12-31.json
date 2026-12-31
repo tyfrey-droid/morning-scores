@@ -1,0 +1,199 @@
+{
+  "issue_date": "2026-12-31",
+  "number_of_day": {
+    "value": "1,257,681",
+    "text": "That is how many fan votes Victor Wembanyama had in the first All-Star update, the most of any player in the league."
+  },
+  "POR": {
+    "kind": "feature",
+    "toc": "Blazers get a rematch with red-hot Boston",
+    "kicker": "Blazers · Saturday vs. Boston",
+    "headline": "Blazers get a second shot at the Celtics, and Boston has not lost in a month",
+    "dek": "Portland led Boston late in Boston on December 23 and still lost 107-104 in overtime. The Celtics have won 13 games in a row since then, and they come to Moda Center on Saturday. This time Damian Lillard is back in the lineup.",
+    "sections": [
+      {
+        "heading": "So close the first time",
+        "paragraphs": [
+          "The Blazers had the Celtics on the ropes in Boston. Boston went nine straight trips without a basket late in the game, and Jrue Holiday's layup with 33 seconds left put Portland up 88-84. Then Paul George and Jayson Tatum each scored in the closing seconds and the game went to overtime.",
+          "Sidy Cissoko hit a three on the Blazers' first shot of the extra period. Boston answered with an 11-point surge, led by back-to-back threes from Baylor Scheierman and Tatum, and held on 107-104. Portland's last half-court heave fell short."
+        ],
+        "stats": [
+          {"value": "27", "label": "Deni Avdija's points"},
+          {"value": "25", "label": "Toumani Camara's points"},
+          {"value": "3", "label": "Final margin"}
+        ]
+      },
+      {
+        "heading": "Half the offense, two players",
+        "paragraphs": [
+          "Avdija and Camara carried Portland that night, and the math is neat. Together they scored 52 of the Blazers' 104 points. That is exactly half the team's scoring from two players."
+        ],
+        "math": [
+          {"label": "Avdija's points", "value": "27"},
+          {"label": "Camara's points", "value": "+25"},
+          {"label": "Together (half of Portland's 104)", "value": "52"}
+        ]
+      },
+      {
+        "heading": "Boston has only gotten better",
+        "paragraphs": [
+          "The Celtics were 21-8 going into that game. They are 25-8 now, after a 12-0 December, and their 13th straight win came Wednesday night over Chicago. Boston has not lost since November 29 at San Antonio. It is the team's longest streak since a 16-game run in the 2017-18 season.",
+          "Portland is 18-15 and sits ninth in the West. Since the Boston game the Blazers are 1-2, with a win over Brooklyn that marked Lillard's return after he missed 14 games. He scored 24 points in 26 minutes that night.",
+          "Boston plays at Utah on Friday, so the streak could be 14 by the time the Celtics reach Portland. Saturday's game is set for 7:00 p.m. Pacific."
+        ],
+        "bars": {
+          "rows": [
+            {"label": "Celtics win percentage", "value": 75.8, "display": "75.8%", "color": "var(--gold)"},
+            {"label": "Blazers win percentage", "value": 54.5, "display": "54.5%", "color": "var(--POR)"}
+          ],
+          "note": "Wins divided by games played: Boston 25 of 33, Portland 18 of 33."
+        }
+      }
+    ],
+    "sources": [
+      {"title": "KATU: Trail Blazers fall to Boston in overtime, 107-104", "url": "https://katu.com/sports/trail-blazers-fall-to-boston-in-overtime-107-104"},
+      {"title": "Boston.com: Celtics complete a perfect December, winning 13th straight", "url": "https://www.boston.com/sports/boston-celtics/2026/12/30/celtics-complete-a-perfect-december-winning-13th-straight-115-100-over-the-bulls/"},
+      {"title": "ESPN: Damian Lillard scores 24 after missing time", "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern"}
+    ]
+  },
+  "GSW": {
+    "kind": "recap",
+    "toc": "Warriors 106, Rockets 105: buzzer shot misses",
+    "kicker": "Warriors · Wed vs. Houston",
+    "headline": "Warriors 106, Rockets 105: Houston's last shot misses and Golden State ends 2026 on a win",
+    "dek": "Brandin Podziemski hit six threes for 26 points, and Brandon Williams scored the biggest baskets of the fourth quarter. Houston got two more chances in the final seconds, but Jabari Smith Jr.'s shot at the buzzer missed. The Warriors are 17-17.",
+    "sections": [
+      {
+        "heading": "A game that never got away from anyone",
+        "paragraphs": [
+          "Neither team led by double digits. The first quarter ended 30-30, Golden State led 57-54 at halftime, then watched Houston take an 84-83 lead into the fourth. Golden State won the last quarter 23-21, and that was the whole game.",
+          "Brandon Williams made the key plays. He hit a go-ahead three-point play with 5:57 left, scored a layup on the next trip down, and made a 13-foot jumper with 1:36 to go. He finished with 18 points off the bench."
+        ],
+        "stats": [
+          {"value": "26", "label": "Podziemski points, 6 threes"},
+          {"value": "+9", "label": "Lendeborg plus-minus, best on the team"},
+          {"value": "51-46", "label": "Warriors' rebounding edge"}
+        ]
+      },
+      {
+        "heading": "Where the one-point margin came from",
+        "paragraphs": [
+          "Golden State took the game by one point, and the threes and free throws did it. The Warriors made 12 threes to Houston's 11, and they made 20 of 24 free throws while Houston made 18 of 27. Houston actually scored more on two-pointers.",
+          "The Warriors also turned the ball over 15 times to Houston's 10, so they needed every extra point."
+        ],
+        "math": [
+          {"label": "Warriors' extra points from twos (50 to 54)", "value": "-4"},
+          {"label": "Extra points from threes (36 to 33)", "value": "+3"},
+          {"label": "Extra points from free throws (20 to 18)", "value": "+2"},
+          {"label": "Final margin", "value": "1"}
+        ]
+      },
+      {
+        "heading": "The final seconds",
+        "paragraphs": [
+          "Alperen Sengun's layup with 32 seconds left cut it to one. Houston won a jump ball with 10.6 seconds left, then another with 1.5 seconds left. Smith, who had 28 points on 11 of 17 shooting, missed the last shot. Sengun finished with 17 points, 10 rebounds and 9 assists, one assist short of a triple-double.",
+          "Houston played without Kevin Durant, who rested, and Fred VanVleet, who sat with knee injury management. Stephen Curry missed the game with a bone bruise in his right knee. Podziemski left with a left hip issue and is headed for an MRI."
+        ]
+      },
+      {
+        "heading": "What's next",
+        "paragraphs": [
+          "The Warriors are 17-17 and 11th in the West, a half game behind the 10th-place Suns. They host Brooklyn on Saturday at 5:30 p.m. Pacific. ESPN reports that new forward Anthony Davis is expected to make his debut that night and that Curry could return from his knee injury."
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "TalkBasket: Warriors edge Rockets as Smith misses buzzer-beater", "url": "https://www.talkbasket.net/237391-warriors-edged-rockets-as-smith-missed-buzzer-beater"},
+      {"title": "ESPN: Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets", "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"},
+      {"title": "ESPN: Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors", "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"}
+    ]
+  },
+  "story": {
+    "toc": "Wembanyama and Giannis lead All-Star voting",
+    "kicker": "League · All-Star Game",
+    "headline": "Wembanyama leads the first All-Star vote, and Curry is a close third",
+    "dek": "Fans have cast their first round of All-Star votes, and Victor Wembanyama of the Spurs is on top with more than 1.25 million. In the East, Giannis Antetokounmpo of the Heat leads. The final rosters are still weeks away.",
+    "sections": [
+      {
+        "heading": "The West is a three-man race",
+        "paragraphs": [
+          "Wembanyama has 1,257,681 votes, the most of any player in the league. Luka Doncic of the Lakers is second in the West with 1,114,127. Stephen Curry of the Warriors is third with 1,091,712, only 22,415 votes behind Doncic. Cooper Flagg of the Mavericks is fourth with 878,116, and Shai Gilgeous-Alexander of the Thunder is fifth with 636,068.",
+          "Wembanyama has earned it so far, averaging 31.9 points, 12.7 rebounds and 3.6 blocks for the Spurs, who lead the West at 29-6."
+        ],
+        "bars": {
+          "rows": [
+            {"label": "Victor Wembanyama", "value": 1257681, "display": "1,257,681", "color": "var(--acc)"},
+            {"label": "Luka Doncic", "value": 1114127, "display": "1,114,127", "color": "var(--soft)"},
+            {"label": "Stephen Curry", "value": 1091712, "display": "1,091,712", "color": "var(--GSW)"},
+            {"label": "Cooper Flagg", "value": 878116, "display": "878,116", "color": "var(--soft)"},
+            {"label": "Shai Gilgeous-Alexander", "value": 636068, "display": "636,068", "color": "var(--soft)"}
+          ],
+          "note": "Western Conference top five in the first fan-vote update."
+        }
+      },
+      {
+        "heading": "The East belongs to Giannis",
+        "paragraphs": [
+          "Antetokounmpo leads the East with 1,232,560 votes. Jayson Tatum of the Celtics is second with 1,086,735, then Scottie Barnes of the Raptors with 832,018. Antetokounmpo is averaging 27.2 points, 12.3 rebounds and 5.1 assists in his first season with the Heat."
+        ],
+        "math": [
+          {"label": "Wembanyama's lead over Curry", "value": "165,969"},
+          {"label": "Antetokounmpo's lead over Tatum", "value": "145,825"}
+        ]
+      },
+      {
+        "heading": "How the votes turn into starters",
+        "paragraphs": [
+          "Fans count for half of the total that picks the five starters in each conference. Current players count for one quarter and a media panel counts for the other quarter. The next fan update is January 12, and the All-Star Game is February 21 in Phoenix."
+        ]
+      }
+    ],
+    "sources": [
+      {"title": "AP via ABC News: Wembanyama, Antetokounmpo the early leaders in All-Star voting", "url": "https://abcnews.com/Sports/wireStory/victor-wembanyama-giannis-antetokounmpo-early-leaders-star-voting-139245596"},
+      {"title": "theScore: Wembanyama, Antetokounmpo lead 1st round of All-Star fan voting", "url": "https://www.thescore.com/nba/news/3695484/wembanyama-antetokounmpo-lead-1-st-round-of-all-star-fan-voting"}
+    ]
+  },
+  "stat_lab": [
+    {
+      "title": "Three-point percentage",
+      "intro": "Podziemski made 6 threes on 11 tries. To turn that into a percent, divide made by tried, then multiply by 100.",
+      "formula": "Made ÷ Tried = Share, then Share × 100 = Percent",
+      "work": [
+        "Podziemski: 6 ÷ 11 = about **0.545**",
+        "0.545 × 100 = about **54.5%**"
+      ],
+      "try_it": {
+        "question": "Houston's Jabari Smith Jr. made 4 of his 6 threes. What was his three-point percentage?",
+        "answer": "4 ÷ 6 = about **0.667**, and 0.667 × 100 = about **66.7%**"
+      }
+    },
+    {
+      "title": "Building the Warriors' 106 points",
+      "intro": "Points come in three sizes: twos, threes and free throws. Golden State made 25 two-pointers, 12 threes and 20 free throws.",
+      "steps": [
+        "Twos: 25 × 2 = **50**",
+        "Threes: 12 × 3 = **36**",
+        "Free throws: 20 × 1 = **20**",
+        "Twos plus threes: 50 + 36 = **86**",
+        "Add the free throws: 86 + 20 = **106**"
+      ],
+      "try_it": {
+        "question": "Houston made 27 two-pointers. How many points did that give them?",
+        "answer": "27 × 2 = **54**"
+      }
+    },
+    {
+      "title": "How close is the vote?",
+      "intro": "Subtract to find the gap between two players' vote totals.",
+      "work": [
+        "Doncic: 1,114,127 − 1,091,712 = **22,415** more than Curry",
+        "Wembanyama: 1,257,681 − 1,091,712 = **165,969** more than Curry"
+      ],
+      "try_it": {
+        "question": "How many more votes does Wembanyama have than Doncic?",
+        "answer": "1,257,681 − 1,114,127 = **143,554**"
+      }
+    }
+  ],
+  "closing": "Happy New Year! The Warriors and Blazers both play Saturday, and a new Warriors star may be on the court."
+}
