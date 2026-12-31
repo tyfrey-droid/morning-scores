@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:43:07+00:00",
+ "generated": "2026-12-31T20:11:02+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -66,6 +66,11 @@
    "show": "Locked On NBA – Daily Podcast On The National Basketball Association",
    "episodes": [
     {
+     "title": "Counting Down the Most Important NBA Moments of 2026",
+     "published": "2026-12-31T18:42:10+00:00",
+     "notes": "Locked On NBA Daily recaps the top 10 NBA moments of 2026, including Knicks’ championship, Wembanyama’s rise, major trades, and league changes."
+    },
+    {
      "title": "Game Night: Luka Doncic's Big Return | Cooper Flagg With HUGE Triple Double!",
      "published": "2026-12-30T07:09:55+00:00",
      "notes": "On this edition of Locked On NBA Game Night, Danny Cunningham (Locked On Cavs) and John Karalis (Locked On Celtics) discuss all of the NBA action from Tuesday, Dec. 29. The guys start by breaking down Luka Doncic’s return to action with another 40-point game in a Lakers win over the Houston Rockets. Next, the guys discuss Cooper Flagg’s huge night for the Mavericks and another insane Victor Wembanyama stat."
@@ -79,11 +84,6 @@
      "title": "Celtics Win Streak, DeRozan's Future & Markkanen Trade Market",
      "published": "2026-12-29T17:57:34+00:00",
      "notes": "The Celtics’ win streak, DeMar DeRozan’s Nuggets exit, and Lauri Markkanen trade rumors shake up the NBA. Analysis, trade talks, and MVP debates."
-    },
-    {
-     "title": "GAME NIGHT: The New Orleans Pelicans Are an Abject DISASTER and Joe Dumars Won't Admit It",
-     "published": "2026-12-29T07:32:47+00:00",
-     "notes": "Nick Angstadt & Andy Kamenetzky react to Joe Dumars saying the New Orleans Pelicans are one of the best teams in the NBA for the first 44 minutes of games, just before a 108-95 loss to a Toronto Raptors team missing Kawhi Leonard and Scottie Barnes. The hosts question the Pelicans' direction, from Derik Queen's bench role to Zion Williamson's wasted season. The shorthanded Minnesota Timberwolves beat the Denver Nuggets behind Jaden McDaniels and Rudy Gobert, and the hosts make McDaniels' All-Star case. They also discuss Denver parting ways with DeMar DeRozan and what the Nuggets are still missing. Payton Pritchard scores 28 off the bench as the Boston Celtics pull away from the Cleveland Cav"
     }
    ]
   },
@@ -189,11 +189,6 @@
      "title": "[North & South] 2026 Awards and Consequences",
      "published": "2026-12-29T18:52:57+00:00",
      "notes": "Tim and Dylan Hernandez celebrate and criticize the best and worst of LA and Bay Area sports this year, from the Valkyries' championship to UCLA's rise to the Giants' crash and the Dodgers' playoff loss."
-    },
-    {
-     "title": "[49ers +/-] Psyched Out in KC",
-     "published": "2026-12-28T14:06:37+00:00",
-     "notes": "Tim and Matt Barrows discuss the 49ers' bad loss in Kansas City and indications that Patrick Mahomes and Steve Spagnuolo are a little bit in their heads. But if there's a next time, the 49ers will have Mike Evans and Deebo Samuel."
     }
    ]
   }

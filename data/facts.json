@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:43:06+00:00",
+ "generated": "2026-12-31T20:11:01+00:00",
  "issue_date": "2026-12-31",
  "games_date": "2026-12-30",
  "games": [
@@ -796,22 +796,22 @@
    "games": [
     {
      "id": "401910226",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "12/31 - 1:00 PM EST",
+     "detail": "6:52 - 4th",
      "date": "2026-12-31",
      "time": "10:00 PT",
      "home": {
       "abbr": "CHA",
       "name": "Hornets",
-      "score": 0,
+      "score": 80,
       "winner": false,
       "record": "14-18"
      },
      "away": {
       "abbr": "SAS",
       "name": "Spurs",
-      "score": 0,
+      "score": 92,
       "winner": false,
       "record": "29-6"
      }
@@ -840,9 +840,9 @@
     },
     {
      "id": "401910228",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "12/31 - 3:00 PM EST",
+     "detail": "11:47 - 1st",
      "date": "2026-12-31",
      "time": "12:00 PT",
      "home": {
@@ -862,9 +862,9 @@
     },
     {
      "id": "401910229",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "12/31 - 3:00 PM EST",
+     "detail": "11:57 - 1st",
      "date": "2026-12-31",
      "time": "12:00 PT",
      "home": {
@@ -1135,6 +1135,24 @@
  "news": {
   "nba": [
    {
+    "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+    "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+    "published": "2026-12-31T19:31:41Z",
+    "link": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+   },
+   {
+    "headline": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+    "description": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+    "published": "2026-12-31T15:53:10Z",
+    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today"
+   },
+   {
+    "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+    "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+    "published": "2026-12-31T14:14:25Z",
+    "link": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
+   },
+   {
     "headline": "The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
     "description": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
     "published": "2026-12-31T12:03:57Z",
@@ -1265,24 +1283,6 @@
     "description": "New Orleans Pelicans vs. Detroit Pistons: Game Highlights",
     "published": "2026-12-31T02:47:57Z",
     "link": "https://www.espn.com/video/clip/_/id/50925843/game-highlights"
-   },
-   {
-    "headline": "Pistons center Jalen Duren returns from injury vs. Pelicans",
-    "description": "Pistons center Jalen Duren returned from a six-game absence to play 16 minutes in Wednesday night's 115-97 win over the New Orleans Pelicans.",
-    "published": "2026-12-31T02:41:53Z",
-    "link": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
-   },
-   {
-    "headline": "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors",
-    "description": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) didn't play in Wednesday's loss to the Warriors.",
-    "published": "2026-12-31T05:33:20Z",
-    "link": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors"
-   },
-   {
-    "headline": "Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
-    "description": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
-    "published": "2026-12-30T21:42:35Z",
-    "link": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
    }
   ],
   "POR": [
@@ -1513,7 +1513,7 @@
    {
     "headline": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
     "description": "The NBA wasn't done delivering surprises in 2026, and its latest blockbuster trade had athletes buzzing.",
-    "published": "2026-12-30T00:22:36Z",
+    "published": "2026-12-31T17:45:11Z",
     "link": "https://www.espn.com/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction"
    },
    {
