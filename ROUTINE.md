@@ -36,7 +36,6 @@ Before picking, spend real effort on what fans and insiders are talking about:
 - **Insiders on X**: you can't open X. Use outlets that report insiders' posts instead: ESPN NBA news and team pages (Shams Charania, Brian Windhorst), The Athletic, Yahoo Sports (Jake Fischer), Bleacher Report, NBA.com news.
 - **Fan conversation**: you can't open Reddit. Use the team blogs instead: Blazer's Edge and Golden State of Mind, plus the Locked On team shows' episode titles.
 - Don't try other ways into Reddit or X (mirrors, caches, proxies, shell requests). If a site is blocked, move on.
-
 - Podcast notes and fan posts are opinions and leads, not facts. Check every fact in reporting you fetched before you use it. You may say a storyline "has been the talk of NBA podcasts this week", but don't quote show notes.
 
 **How to open web pages (unattended runs).** WebFetch only opens a page without asking the owner if that URL was returned by a WebSearch result in this run. A URL typed from memory, taken from `facts.json`/`buzz.json`, or listed in this file triggers a permission request that nobody can answer, and it fails. So: search first (WebSearch with the headline or topic, adding the outlet name), then WebFetch the URL the search returned. Never WebFetch a URL you did not get from a search result. If a fetch still fails with a permission or provenance error, don't retry it; find another source through search, or leave the fact out.
