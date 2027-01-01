@@ -1,0 +1,302 @@
+{
+ "issue_date": "2027-01-01",
+ "number_of_day": {
+  "value": "11 of 15",
+  "text": "Devin Booker has scored 30 or more points in 11 of his 15 games this December, including 37 on New Year's Eve."
+ },
+ "POR": {
+  "kind": "feature",
+  "toc": "Blazers vs. the league's best defense",
+  "kicker": "Blazers · Saturday vs. Boston",
+  "headline": "Blazers and Celtics score alike, but Boston allows 6.6 fewer points a night",
+  "dek": "Portland averages 113.0 points a game and Boston averages 114.8. The real gap is on defense, where the Celtics allow the fewest points in the NBA. Saturday's game at Moda Center, at 7:00 p.m. Pacific, is a test of whether Portland can close it.",
+  "sections": [
+   {
+    "heading": "Same offense, different defense",
+    "paragraphs": [
+     "Scoring is not what separates these teams. Boston is 10th in the league at 114.8 points a game, and Portland is 15th at 113.0. That is only 1.8 points apart.",
+     "Defense is where the gap opens. The Celtics give up 104.2 points a game, the best mark in the NBA. The Blazers give up 110.8, which ranks 11th.",
+     "Add it up with point margin: points scored minus points allowed. A bigger plus number means a team wins by more, on average."
+    ],
+    "stats": [
+     {
+      "value": "104.2",
+      "label": "Celtics points allowed"
+     },
+     {
+      "value": "110.8",
+      "label": "Blazers points allowed"
+     },
+     {
+      "value": "6.6",
+      "label": "Gap per game"
+     }
+    ],
+    "math": [
+     {
+      "label": "Boston: 114.8 scored, 104.2 allowed",
+      "value": "+10.6"
+     },
+     {
+      "label": "Portland: 113.0 scored, 110.8 allowed",
+      "value": "+2.2"
+     },
+     {
+      "label": "Difference in point margin",
+      "value": "8.4"
+     }
+    ]
+   },
+   {
+    "heading": "Two teams in one season",
+    "paragraphs": [
+     "Damian Lillard sat out 14 games with a calf problem, and the Blazers went 5-9 without him. With him they are 13-6. He came back Tuesday with 24 points in 26 minutes as Portland beat Brooklyn 132-118 and ended a four-game losing streak.",
+     "Win percentage is wins divided by games played. With Lillard, Portland wins about 68 of every 100 games. Without him, about 36."
+    ],
+    "bars": {
+     "rows": [
+      {
+       "label": "Blazers with Lillard (13-6)",
+       "value": 68.4,
+       "display": "68.4%",
+       "color": "var(--POR)"
+      },
+      {
+       "label": "Blazers without Lillard (5-9)",
+       "value": 35.7,
+       "display": "35.7%",
+       "color": "var(--soft)"
+      }
+     ],
+     "note": "Wins divided by games played: 13 of 19 and 5 of 14."
+    }
+   },
+   {
+    "heading": "What's next",
+    "paragraphs": [
+     "Portland is 18-15 and ninth in the West. Boston is 25-8 and plays at Utah tonight before flying to Portland. Guards Vit Krejci and Shaedon Sharpe are listed as out for the Blazers.",
+     "The Blazers have the numbers to hang with Boston on offense. The question is whether they can hold the Celtics under their usual 114.8."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "HoopsNightly: Celtics at Trail Blazers, Jan 2 preview",
+    "url": "https://hoopsnightly.com/games/2027-01-02-bos-at-por"
+   },
+   {
+    "title": "Rip City Project: Lillard's return is making Deni Avdija look like an All-Star again",
+    "url": "https://ripcityproject.com/damian-lillard-return-making-deni-avdija-look-all-star"
+   },
+   {
+    "title": "Yahoo Sports: Lillard's return lifts Blazers out of December doldrums",
+    "url": "https://sports.yahoo.com/nba/articles/lillards-return-lifts-blazers-december-134625377.html"
+   }
+  ]
+ },
+ "GSW": {
+  "kind": "feature",
+  "toc": "AD debut and Curry return may share a night",
+  "kicker": "Warriors · Saturday vs. Brooklyn",
+  "headline": "Anthony Davis could debut Saturday, but Podziemski is out at least two weeks",
+  "dek": "The Warriors expect Anthony Davis to play his first game for them on Saturday against the Nets, and Stephen Curry may return from a knee bruise the same night. The good news comes with a loss: guard Brandin Podziemski has an oblique strain and will miss at least two weeks.",
+  "sections": [
+   {
+    "heading": "What Davis brings",
+    "paragraphs": [
+     "Davis came from Washington in the trade that sent Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick the other way. He played 27 games for Washington this season and started all of them.",
+     "His career numbers look almost the same as this year's: 24.0 points and 10.7 rebounds a game over 834 games. He is a 10-time All-Star and a 2020 champion."
+    ],
+    "stats": [
+     {
+      "value": "24.2",
+      "label": "Points per game this season"
+     },
+     {
+      "value": "11.3",
+      "label": "Rebounds per game"
+     },
+     {
+      "value": "52.7%",
+      "label": "Shots made"
+     }
+    ]
+   },
+   {
+    "heading": "Curry's knee",
+    "paragraphs": [
+     "Curry hurt his right knee in the win over Minnesota on Sunday, Dec. 27, when he landed awkwardly going for a rebound. The diagnosis was a bone bruise. He missed the loss at Phoenix on Monday and the win over Houston on Wednesday.",
+     "Coach Steve Kerr said there is a possibility Curry plays Saturday. He is listed as day-to-day, which means there is no set return date."
+    ]
+   },
+   {
+    "heading": "A hole at guard",
+    "paragraphs": [
+     "Podziemski got hurt in the fourth quarter of Wednesday's 106-105 win over Houston after colliding with Amen Thompson on a screen. Before that, he had played in 114 of the Warriors' previous 116 games, and all 82 last season.",
+     "Golden State is 17-17 and 11th in the West, one game behind 10th-place Phoenix. Brooklyn is 13-21. Saturday's game tips off at 5:30 p.m. Pacific."
+    ],
+    "stats": [
+     {
+      "value": "17.3",
+      "label": "Podziemski points per game"
+     },
+     {
+      "value": "41.4%",
+      "label": "His three-point percentage"
+     },
+     {
+      "value": "3.8",
+      "label": "His assists per game"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+    "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
+   },
+   {
+    "title": "ESPN: Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+    "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+   },
+   {
+    "title": "NBC Sports: Stephen Curry (knee) considered day-to-day",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/stephen-curry-knee-considered-day-to-day"
+   },
+   {
+    "title": "NBA.com: Warriors acquire Anthony Davis",
+    "url": "https://www.nba.com/warriors/news/warriors-acquire-anthony-davis"
+   }
+  ]
+ },
+ "story": {
+  "kicker": "NBA · Suns",
+  "toc": "Booker keeps piling up 30-point games",
+  "headline": "Devin Booker scores 37 as the Suns beat the Knicks for a third straight win",
+  "dek": "Phoenix star Devin Booker scored 37 points in a 121-102 win over New York on New Year's Eve. He has scored 30 or more in 11 of his 15 games this month. His last four games: 31, 32, 36 and 37.",
+  "sections": [
+   {
+    "heading": "How he got to 37",
+    "paragraphs": [
+     "Booker made 12 of 24 shots, including 2 of 7 from three-point range, and 11 of 12 free throws. He also grabbed 6 rebounds and handed out 9 assists, a season high. He scored the Suns' first eight points of the game and 12 in the first quarter.",
+     "The Suns led 71-52 at halftime and shot 56% in the first two quarters. Jamaree Bouyea added a season-high 16 off the bench, making all 6 of his shots."
+    ],
+    "math": [
+     {
+      "label": "10 two-pointers, 2 points each",
+      "value": "20"
+     },
+     {
+      "label": "2 three-pointers, 3 points each",
+      "value": "+6"
+     },
+     {
+      "label": "11 free throws, 1 point each",
+      "value": "+11"
+     },
+     {
+      "label": "Booker's total",
+      "value": "37"
+     }
+    ]
+   },
+   {
+    "heading": "Points up, threes down",
+    "paragraphs": [
+     "There is an odd pattern in his last four games. His scoring went up every night even as his threes went down: he made 4, then 5, then 5, then 2. He took more shots, 19, 19, 20 and then 24, and in the New York game more of his points came inside and at the free throw line.",
+     "Those four games added up to 136 points, an average of 34 a night. One of them was his 32-point game in the Suns' 110-107 win over the Warriors on Dec. 28."
+    ],
+    "bars": {
+     "rows": [
+      {
+       "label": "Dec. 26 at Dallas",
+       "value": 31,
+       "display": "31",
+       "color": "var(--acc)"
+      },
+      {
+       "label": "Dec. 28 vs. Golden State",
+       "value": 32,
+       "display": "32",
+       "color": "var(--acc)"
+      },
+      {
+       "label": "Dec. 30 vs. Philadelphia",
+       "value": 36,
+       "display": "36",
+       "color": "var(--acc)"
+      },
+      {
+       "label": "Dec. 31 vs. New York",
+       "value": 37,
+       "display": "37",
+       "color": "var(--acc)"
+      }
+     ],
+     "note": "Booker's points in his last four games."
+    }
+   },
+   {
+    "heading": "A team on the rise",
+    "paragraphs": [
+     "Phoenix is 18-16, has won three in a row and is 8-2 in its last 10. The Suns are 10th in the West, just behind the Blazers and a game ahead of the Warriors. They host Sacramento on Saturday night."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ABC News/AP: Devin Booker continues scoring spree, drops 37 points as Suns beat Knicks 121-102",
+    "url": "https://abcnews.com/Sports/wireStory/devin-booker-continues-scoring-spree-drops-37-points-139295169"
+   },
+   {
+    "title": "Arizona Sports: Devin Booker shows his true star form, Suns handle Knicks",
+    "url": "https://arizonasports.com/nba/phoenix-suns/devin-booker-shows-his-true-star-form-suns-handle-knicks"
+   },
+   {
+    "title": "Dallas Sports Journal: Devin Booker's 30-point streak has an unusual pattern",
+    "url": "https://dallassportsjournal.com/devin-booker-phoenix-suns-scoring-streak-knicks/"
+   }
+  ]
+ },
+ "stat_lab": [
+  {
+   "title": "Point margin",
+   "intro": "Point margin is how many more points a team scores than it allows, on average. Here are the Celtics and the Blazers.",
+   "formula": "Points scored − Points allowed = Point margin",
+   "work": [
+    "Celtics: 114.8 − 104.2 = **10.6**",
+    "Blazers: 113.0 − 110.8 = **2.2**"
+   ],
+   "try_it": {
+    "question": "Boston allows 104.2 points a game and Portland allows 110.8. How many more points does Portland allow?",
+    "answer": "110.8 − 104.2 = **6.6**"
+   }
+  },
+  {
+   "title": "How Booker made 37",
+   "intro": "Every point comes from twos, threes or free throws. Booker made 10 twos, 2 threes and 11 free throws.",
+   "steps": [
+    "Twos: 10 × 2 = **20**",
+    "Threes: 2 × 3 = **6**",
+    "Free throws: 11 × 1 = **11**",
+    "Twos plus threes: 20 + 6 = **26**",
+    "Add the free throws: 26 + 11 = **37**"
+   ],
+   "try_it": {
+    "question": "Booker made 11 of his 12 free throws. What is his free throw percentage?",
+    "answer": "11 ÷ 12 = about **0.917**, and 0.917 × 100 = about **91.7%**"
+   }
+  },
+  {
+   "title": "Share of the game",
+   "intro": "A basketball game has 48 minutes. Anthony Davis plays 34.5 minutes a game. To find his share, divide, then multiply by 100.",
+   "formula": "Minutes played ÷ 48 = share, then share × 100 = percent",
+   "work": [
+    "34.5 ÷ 48 = about **0.719**",
+    "0.719 × 100 = about **71.9%**"
+   ]
+  }
+ ],
+ "closing": "Happy New Year! Saturday is a big night: Davis may debut for the Warriors at 5:30, and the Blazers host the Celtics at 7:00, Pacific time."
+}
