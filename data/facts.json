@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:43:04+00:00",
+ "generated": "2027-01-02T18:41:43+00:00",
  "issue_date": "2027-01-02",
  "games_date": "2027-01-01",
  "games": [
@@ -468,22 +468,22 @@
    "games": [
     {
      "id": "401910241",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "detail": "1/2 - 1:00 PM EST",
+     "detail": "8:22 - 2nd",
      "date": "2027-01-02",
      "time": "10:00 PT",
      "home": {
       "abbr": "CHA",
       "name": "Hornets",
-      "score": 0,
+      "score": 32,
       "winner": false,
       "record": "14-19"
      },
      "away": {
       "abbr": "CLE",
       "name": "Cavaliers",
-      "score": 0,
+      "score": 33,
       "winner": false,
       "record": "16-18"
      }
@@ -873,6 +873,12 @@
  "news": {
   "nba": [
    {
+    "headline": "Fantasy basketball adds, NBA bets: How to bet Anthony Davis' debut with Warriors",
+    "description": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+    "published": "2027-01-02T16:22:26Z",
+    "link": "https://www.espn.com/fantasy/basketball/story/_/id/50945271/fantasy-basketball-tips-nba-betting-picks-today"
+   },
+   {
     "headline": "KD sounds off on Rockets after 4-game losing streak",
     "description": "KD sounds off on Rockets after 4-game losing streak",
     "published": "2027-01-02T13:35:57Z",
@@ -1015,12 +1021,6 @@
     "description": "The NBA on Friday suspended Nuggets guard Kris Dunn for one game without pay for what it said was \"forcibly shoving\" Wolves center Rudy Gobert in the face.",
     "published": "2027-01-02T02:48:50Z",
     "link": "https://www.espn.com/nba/story/_/id/50942409/nuggets-kris-dunn-suspended-1-game-nba"
-   },
-   {
-    "headline": "Mavericks rule out Cooper Flagg (arm) against Rockets",
-    "description": "The Mavericks ruled out star forward Cooper Flagg from Friday night's matchup against the Rockets due to a right arm contusion.",
-    "published": "2027-01-02T04:21:38Z",
-    "link": "https://www.espn.com/nba/story/_/id/50941790/mavericks-rule-cooper-flagg-arm-rockets"
    }
   ],
   "POR": [
@@ -1202,8 +1202,8 @@
    },
    {
     "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
-    "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot.",
-    "published": "2027-01-02T02:25:08Z",
+    "description": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put Golden State in a difficult spot.",
+    "published": "2027-01-02T13:48:07Z",
     "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
    },
    {

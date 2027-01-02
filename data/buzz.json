@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:43:04+00:00",
+ "generated": "2027-01-02T18:41:44+00:00",
  "window_days": 3,
  "podcasts": [
   {
@@ -117,7 +117,13 @@
   {
    "group": "GSW",
    "show": "Warriors Plus Minus: A show about the Golden State Warriors",
-   "episodes": []
+   "episodes": [
+    {
+     "title": "Anthony Davis Introduced, Porzingis Zinged",
+     "published": "2027-01-02T15:37:26+00:00",
+     "notes": "Tim and Nick Friedell discuss the highlights of the Warriors’ introduction of Anthony Davis and why Mike Dunleavy’s all-time zinging of Kristaps Porzingis helps explain a lot."
+    }
+   ]
   },
   {
    "group": "GSW",
