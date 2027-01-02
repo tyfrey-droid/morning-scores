@@ -1,0 +1,313 @@
+{
+ "issue_date": "2027-01-02",
+ "number_of_day": {
+  "value": "128",
+  "text": "That is LeBron James's career triple-double total, the fifth most in NBA history, after he got his second in a row at age 42."
+ },
+ "POR": {
+  "kind": "feature",
+  "toc": "Clingan's rebounds vs. Boston",
+  "kicker": "Blazers · Tonight vs. Boston",
+  "headline": "Clingan grabs about 11 rebounds a night; Boston's top rebounder gets 7.6",
+  "dek": "Center Donovan Clingan leads the Blazers in rebounds and blocks, and tonight he faces a Celtics team that has won 14 games in a row. Portland (18-15, ninth in the West) hosts Boston at 7:00 p.m. Pacific. The Blazers lost the first meeting in overtime, 107-104.",
+  "sections": [
+   {
+    "heading": "The rebounding gap",
+    "paragraphs": [
+     "Clingan averages 11.0 rebounds a game, the most on the Blazers. He also blocks 2.1 shots a game and makes 57.6% of his shots. A block is when a defender swats a shot away.",
+     "Boston's top rebounder is Neemias Queta at 7.6 a game. That gives Portland a 3.4-rebound edge at the top of each team's list."
+    ],
+    "stats": [
+     {
+      "value": "11.0",
+      "label": "Clingan rebounds per game"
+     },
+     {
+      "value": "2.1",
+      "label": "Blocks per game"
+     },
+     {
+      "value": "57.6%",
+      "label": "Shots made"
+     }
+    ],
+    "bars": {
+     "rows": [
+      {
+       "label": "Donovan Clingan, Blazers",
+       "value": 11.0,
+       "display": "11.0",
+       "color": "var(--POR)"
+      },
+      {
+       "label": "Neemias Queta, Celtics",
+       "value": 7.6,
+       "display": "7.6",
+       "color": "var(--soft)"
+      }
+     ],
+     "note": "Each team's leading rebounder, per game this season."
+    }
+   },
+   {
+    "heading": "Two big nights in a row",
+    "paragraphs": [
+     "A double-double means 10 or more in two stats, like points and rebounds. Clingan had his 14th of the season on Dec. 26 against Washington, with 22 points, 14 rebounds and 4 blocks.",
+     "He got hurt in the next game, a loss to Detroit, and was listed as questionable. He played Tuesday against Brooklyn anyway and had 13 points and 16 rebounds in 29 minutes as Portland won 132-118."
+    ]
+   },
+   {
+    "heading": "What a full season looks like",
+    "paragraphs": [
+     "Boston has the league's best record in the East at 26-8, and Portland is missing guards Vit Krejci and Shaedon Sharpe. Rebounding is one place the Blazers can win. If Clingan keeps this pace for all 82 games, his season totals would look like this."
+    ],
+    "math": [
+     {
+      "label": "Rebounds: 11 a game times 82 games",
+      "value": "902"
+     },
+     {
+      "label": "Blocks: 2.1 a game times 82 games",
+      "value": "172"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "NBC Sports: Donovan Clingan records 13/16 double-double",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/donovan-clingan-records-13-16-double-double"
+   },
+   {
+    "title": "SI: Celtics vs. Trail Blazers preview and stats",
+    "url": "https://www.si.com/nba/scoreboard/celtics-vs-trail-blazers-1-2-2027-1981"
+   },
+   {
+    "title": "ESPN: Celtics vs. Trail Blazers game page",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910250"
+   },
+   {
+    "title": "ESPN: Celtics win 14th straight without Tatum",
+    "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight"
+   }
+  ]
+ },
+ "GSW": {
+  "kind": "feature",
+  "toc": "Draymond's No. 23 and AD's debut",
+  "kicker": "Warriors · Tonight vs. Brooklyn",
+  "headline": "Draymond Green's No. 23 will be retired as Davis and Curry start a new chapter",
+  "dek": "The Warriors traded Draymond Green, who spent 15 seasons with them, for Anthony Davis, and the team plans to retire Green's jersey. Tonight Davis plays his first game for Golden State, and Stephen Curry is expected back from a knee bruise. Tip-off against the Nets is at 5:30 p.m. Pacific.",
+  "sections": [
+   {
+    "heading": "A second-round pick who won four titles",
+    "paragraphs": [
+     "Green was the 35th pick in the 2012 draft, out of Michigan State. He helped Golden State reach five straight NBA Finals and win four championships, the last in 2022.",
+     "Owner Joe Lacob said the team will raise No. 23 to the rafters at Chase Center. Davis will not wear that number out of respect. Coach Steve Kerr put Green's value simply: \"No Draymond, no rings.\""
+    ],
+    "stats": [
+     {
+      "value": "15",
+      "label": "Seasons with the Warriors"
+     },
+     {
+      "value": "4",
+      "label": "NBA titles"
+     },
+     {
+      "value": "35th",
+      "label": "Draft pick in 2012"
+     }
+    ]
+   },
+   {
+    "heading": "How Curry took the news",
+    "paragraphs": [
+     "Curry said he found out Tuesday morning, when general manager Mike Dunleavy called him shortly before the news broke. He called it a shock and said he is not the general manager. Kerr got a heads-up on Sunday night and says he supports the move.",
+     "Green is 36 and was averaging 4.3 points and 4.5 rebounds this season. He was 27 games short of 1,000 with Golden State when he was traded."
+    ]
+   },
+   {
+    "heading": "What to watch tonight",
+    "paragraphs": [
+     "Davis averaged 24.2 points and 11.3 rebounds in 27 games for Washington this season. Curry is averaging 28.4 points, with 46% shooting from three, but he has played only 19 of the Warriors' 34 games.",
+     "Golden State is 17-17 and 11th in the West, one game behind Phoenix for 10th place. Brooklyn is 13-21."
+    ],
+    "math": [
+     {
+      "label": "Curry's games played",
+      "value": "19"
+     },
+     {
+      "label": "Warriors' games played (17 + 17)",
+      "value": "34"
+     },
+     {
+      "label": "Games Curry has missed",
+      "value": "15"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
+    "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green"
+   },
+   {
+    "title": "ESPN: Warriors plan to retire Draymond Green's No. 23 jersey",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
+   },
+   {
+    "title": "ESPN: Anthony Davis hoping to pull off something special with the Warriors",
+    "url": "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors"
+   },
+   {
+    "title": "AP via KSL: Green traded following Thompson's departure",
+    "url": "https://www.ksl.com/article/51655368/as-draymond-green-traded-to-wizards-following-klay-thompsons-departure-its-end-of-a-warriors-era"
+   },
+   {
+    "title": "Yahoo Sports: Curry and Davis expected to play Saturday vs. Nets",
+    "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-anthony-davis-080423141.html"
+   }
+  ]
+ },
+ "story": {
+  "toc": "LeBron's triple-double at 42",
+  "kicker": "NBA · Friday at Milwaukee",
+  "headline": "LeBron, 42, gets another triple-double and stretches his own age record",
+  "dek": "Two days after turning 42, LeBron James had 17 points, 11 rebounds and 11 assists in the 76ers' 113-101 win at Milwaukee. It was his second triple-double in a row, and it makes him the oldest player ever to record one. He broke his own mark.",
+  "sections": [
+   {
+    "heading": "A triple-double at 42",
+    "paragraphs": [
+     "A triple-double means 10 or more in three stats. LeBron did it with points, rebounds and assists on Friday night. He had also become the oldest player with one while he was 41.",
+     "He sat out Wednesday's loss at Phoenix to rest his back, then came back and filled the box score."
+    ],
+    "stats": [
+     {
+      "value": "17",
+      "label": "Points"
+     },
+     {
+      "value": "11",
+      "label": "Rebounds"
+     },
+     {
+      "value": "11",
+      "label": "Assists"
+     }
+    ]
+   },
+   {
+    "heading": "The numbers behind it",
+    "paragraphs": [
+     "This was LeBron's 128th career triple-double, fifth most in NBA history. It was his eighth since turning 40, and his teams are 8-0 in those games. Karl Malone is the only other player with one at 40.",
+     "He has had at least one triple-double in 22 straight years, going back to 2005. This season he has three in 26 games, the same number he had in 60 games with the Lakers last year."
+    ],
+    "bars": {
+     "rows": [
+      {
+       "label": "Lakers last season, 60 games",
+       "value": 3,
+       "display": "3",
+       "color": "var(--gold)"
+      },
+      {
+       "label": "76ers this season, 26 games",
+       "value": 3,
+       "display": "3",
+       "color": "var(--acc)"
+      }
+     ],
+     "note": "Triple-doubles by LeBron. Same total in less than half the games."
+    }
+   },
+   {
+    "heading": "How Philadelphia finished the job",
+    "paragraphs": [
+     "Jaylen Brown scored 30, Tyrese Maxey 28 and Joel Embiid 26. Milwaukee's Tyler Herro had 35, with six threes in nine tries.",
+     "The Bucks trailed 104-101 with about two minutes left and missed three shots to tie it. Maxey then made a three-point play with 1:34 to go, and Philadelphia finished the game on a 9-0 run. Milwaukee shot 1 of 14 from three in the fourth quarter and has lost 13 straight.",
+     "The 76ers are 23-12, second in the East and 3.5 games behind Boston."
+    ],
+    "math": [
+     {
+      "label": "Score before the closing run",
+      "value": "104"
+     },
+     {
+      "label": "Points in the 9-0 run",
+      "value": "+9"
+     },
+     {
+      "label": "76ers final score",
+      "value": "113"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ESPN: LeBron James, two days after turning 42, bags second triple-double in row",
+    "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double"
+   },
+   {
+    "title": "AP via KSL: Brown scores 30 and James gets another triple-double as the 76ers beat the Bucks",
+    "url": "https://www.ksl.com/article/51656103/brown-scores-30-and-james-gets-another-triple-double-as-the-76ers-beat-the-bucks-113-101"
+   },
+   {
+    "title": "Bleacher Report: LeBron James talks making NBA history",
+    "url": "https://bleacherreport.com/articles/25552026-76ers-lebron-james-talks-making-nba-history-breaking-own-record-triple-double-vs-bucks"
+   },
+   {
+    "title": "Yahoo Sports: LeBron James is already making history at 42",
+    "url": "https://sports.yahoo.com/nba/articles/76ers-lebron-james-already-making-050618823.html"
+   }
+  ]
+ },
+ "stat_lab": [
+  {
+   "title": "The big three's share of the score",
+   "intro": "Brown, Maxey and Embiid did most of Philadelphia's scoring. A share tells you how big a piece of the whole they were.",
+   "formula": "Their points ÷ Team points = Share, then × 100 = percent",
+   "steps": [
+    "Brown and Maxey: 30 + 28 = **58**",
+    "Add Embiid: 58 + 26 = **84**",
+    "Divide by the team's 113: 84 ÷ 113 = about **0.743**",
+    "Make it a percent: 0.743 × 100 = about **74.3%**"
+   ],
+   "try_it": {
+    "question": "Tyler Herro made 6 of his 9 threes. What percent of his threes went in?",
+    "answer": "6 ÷ 9 = about 0.667. Then 0.667 × 100 = about **66.7%**."
+   }
+  },
+  {
+   "title": "How often is it a double-double?",
+   "intro": "Clingan had his 14th double-double on Dec. 26, the Blazers' 31st game.",
+   "formula": "Double-doubles ÷ Games = Rate, then × 100 = percent",
+   "work": [
+    "14 ÷ 31 = about **0.452**",
+    "0.452 × 100 = about **45.2%**"
+   ],
+   "try_it": {
+    "question": "Clingan blocks 2.1 shots a game. About how many blocks is that in 10 games?",
+    "answer": "2.1 × 10 = **21** blocks."
+   }
+  },
+  {
+   "title": "How many games did Curry miss?",
+   "intro": "Golden State is 17-17, so you can find its games played by adding wins and losses.",
+   "steps": [
+    "Games played: 17 + 17 = **34**",
+    "Curry played 19, so he missed: 34 − 19 = **15**",
+    "His share of games played: 19 ÷ 34 = about **0.559**",
+    "As a percent: 0.559 × 100 = about **55.9%**"
+   ],
+   "try_it": {
+    "question": "Curry averages 28.4 points a game. About how many points is that over 10 games?",
+    "answer": "28.4 × 10 = **284** points."
+   }
+  }
+ ],
+ "closing": "Tonight: the Nets visit the Warriors at 5:30 p.m. Pacific, and the Celtics visit the Blazers at 7:00."
+}

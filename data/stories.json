@@ -1,302 +1,313 @@
 {
- "issue_date": "2027-01-01",
+ "issue_date": "2027-01-02",
  "number_of_day": {
-  "value": "11 of 15",
-  "text": "Devin Booker has scored 30 or more points in 11 of his 15 games this December, including 37 on New Year's Eve."
+  "value": "128",
+  "text": "That is LeBron James's career triple-double total, the fifth most in NBA history, after he got his second in a row at age 42."
  },
  "POR": {
   "kind": "feature",
-  "toc": "Blazers vs. the league's best defense",
-  "kicker": "Blazers · Saturday vs. Boston",
-  "headline": "Blazers and Celtics score alike, but Boston allows 6.6 fewer points a night",
-  "dek": "Portland averages 113.0 points a game and Boston averages 114.8. The real gap is on defense, where the Celtics allow the fewest points in the NBA. Saturday's game at Moda Center, at 7:00 p.m. Pacific, is a test of whether Portland can close it.",
+  "toc": "Clingan's rebounds vs. Boston",
+  "kicker": "Blazers · Tonight vs. Boston",
+  "headline": "Clingan grabs about 11 rebounds a night; Boston's top rebounder gets 7.6",
+  "dek": "Center Donovan Clingan leads the Blazers in rebounds and blocks, and tonight he faces a Celtics team that has won 14 games in a row. Portland (18-15, ninth in the West) hosts Boston at 7:00 p.m. Pacific. The Blazers lost the first meeting in overtime, 107-104.",
   "sections": [
    {
-    "heading": "Same offense, different defense",
+    "heading": "The rebounding gap",
     "paragraphs": [
-     "Scoring is not what separates these teams. Boston is 10th in the league at 114.8 points a game, and Portland is 15th at 113.0. That is only 1.8 points apart.",
-     "Defense is where the gap opens. The Celtics give up 104.2 points a game, the best mark in the NBA. The Blazers give up 110.8, which ranks 11th.",
-     "Add it up with point margin: points scored minus points allowed. A bigger plus number means a team wins by more, on average."
+     "Clingan averages 11.0 rebounds a game, the most on the Blazers. He also blocks 2.1 shots a game and makes 57.6% of his shots. A block is when a defender swats a shot away.",
+     "Boston's top rebounder is Neemias Queta at 7.6 a game. That gives Portland a 3.4-rebound edge at the top of each team's list."
     ],
     "stats": [
      {
-      "value": "104.2",
-      "label": "Celtics points allowed"
+      "value": "11.0",
+      "label": "Clingan rebounds per game"
      },
      {
-      "value": "110.8",
-      "label": "Blazers points allowed"
+      "value": "2.1",
+      "label": "Blocks per game"
      },
      {
-      "value": "6.6",
-      "label": "Gap per game"
+      "value": "57.6%",
+      "label": "Shots made"
      }
-    ],
-    "math": [
-     {
-      "label": "Boston: 114.8 scored, 104.2 allowed",
-      "value": "+10.6"
-     },
-     {
-      "label": "Portland: 113.0 scored, 110.8 allowed",
-      "value": "+2.2"
-     },
-     {
-      "label": "Difference in point margin",
-      "value": "8.4"
-     }
-    ]
-   },
-   {
-    "heading": "Two teams in one season",
-    "paragraphs": [
-     "Damian Lillard sat out 14 games with a calf problem, and the Blazers went 5-9 without him. With him they are 13-6. He came back Tuesday with 24 points in 26 minutes as Portland beat Brooklyn 132-118 and ended a four-game losing streak.",
-     "Win percentage is wins divided by games played. With Lillard, Portland wins about 68 of every 100 games. Without him, about 36."
     ],
     "bars": {
      "rows": [
       {
-       "label": "Blazers with Lillard (13-6)",
-       "value": 68.4,
-       "display": "68.4%",
+       "label": "Donovan Clingan, Blazers",
+       "value": 11.0,
+       "display": "11.0",
        "color": "var(--POR)"
       },
       {
-       "label": "Blazers without Lillard (5-9)",
-       "value": 35.7,
-       "display": "35.7%",
+       "label": "Neemias Queta, Celtics",
+       "value": 7.6,
+       "display": "7.6",
        "color": "var(--soft)"
       }
      ],
-     "note": "Wins divided by games played: 13 of 19 and 5 of 14."
+     "note": "Each team's leading rebounder, per game this season."
     }
    },
    {
-    "heading": "What's next",
+    "heading": "Two big nights in a row",
     "paragraphs": [
-     "Portland is 18-15 and ninth in the West. Boston is 25-8 and plays at Utah tonight before flying to Portland. Guards Vit Krejci and Shaedon Sharpe are listed as out for the Blazers.",
-     "The Blazers have the numbers to hang with Boston on offense. The question is whether they can hold the Celtics under their usual 114.8."
+     "A double-double means 10 or more in two stats, like points and rebounds. Clingan had his 14th of the season on Dec. 26 against Washington, with 22 points, 14 rebounds and 4 blocks.",
+     "He got hurt in the next game, a loss to Detroit, and was listed as questionable. He played Tuesday against Brooklyn anyway and had 13 points and 16 rebounds in 29 minutes as Portland won 132-118."
+    ]
+   },
+   {
+    "heading": "What a full season looks like",
+    "paragraphs": [
+     "Boston has the league's best record in the East at 26-8, and Portland is missing guards Vit Krejci and Shaedon Sharpe. Rebounding is one place the Blazers can win. If Clingan keeps this pace for all 82 games, his season totals would look like this."
+    ],
+    "math": [
+     {
+      "label": "Rebounds: 11 a game times 82 games",
+      "value": "902"
+     },
+     {
+      "label": "Blocks: 2.1 a game times 82 games",
+      "value": "172"
+     }
     ]
    }
   ],
   "sources": [
    {
-    "title": "HoopsNightly: Celtics at Trail Blazers, Jan 2 preview",
-    "url": "https://hoopsnightly.com/games/2027-01-02-bos-at-por"
+    "title": "NBC Sports: Donovan Clingan records 13/16 double-double",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/donovan-clingan-records-13-16-double-double"
    },
    {
-    "title": "Rip City Project: Lillard's return is making Deni Avdija look like an All-Star again",
-    "url": "https://ripcityproject.com/damian-lillard-return-making-deni-avdija-look-all-star"
+    "title": "SI: Celtics vs. Trail Blazers preview and stats",
+    "url": "https://www.si.com/nba/scoreboard/celtics-vs-trail-blazers-1-2-2027-1981"
    },
    {
-    "title": "Yahoo Sports: Lillard's return lifts Blazers out of December doldrums",
-    "url": "https://sports.yahoo.com/nba/articles/lillards-return-lifts-blazers-december-134625377.html"
+    "title": "ESPN: Celtics vs. Trail Blazers game page",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910250"
+   },
+   {
+    "title": "ESPN: Celtics win 14th straight without Tatum",
+    "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight"
    }
   ]
  },
  "GSW": {
   "kind": "feature",
-  "toc": "AD debut and Curry return may share a night",
-  "kicker": "Warriors · Saturday vs. Brooklyn",
-  "headline": "Anthony Davis could debut Saturday, but Podziemski is out at least two weeks",
-  "dek": "The Warriors expect Anthony Davis to play his first game for them on Saturday against the Nets, and Stephen Curry may return from a knee bruise the same night. The good news comes with a loss: guard Brandin Podziemski has an oblique strain and will miss at least two weeks.",
+  "toc": "Draymond's No. 23 and AD's debut",
+  "kicker": "Warriors · Tonight vs. Brooklyn",
+  "headline": "Draymond Green's No. 23 will be retired as Davis and Curry start a new chapter",
+  "dek": "The Warriors traded Draymond Green, who spent 15 seasons with them, for Anthony Davis, and the team plans to retire Green's jersey. Tonight Davis plays his first game for Golden State, and Stephen Curry is expected back from a knee bruise. Tip-off against the Nets is at 5:30 p.m. Pacific.",
   "sections": [
    {
-    "heading": "What Davis brings",
+    "heading": "A second-round pick who won four titles",
     "paragraphs": [
-     "Davis came from Washington in the trade that sent Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick the other way. He played 27 games for Washington this season and started all of them.",
-     "His career numbers look almost the same as this year's: 24.0 points and 10.7 rebounds a game over 834 games. He is a 10-time All-Star and a 2020 champion."
+     "Green was the 35th pick in the 2012 draft, out of Michigan State. He helped Golden State reach five straight NBA Finals and win four championships, the last in 2022.",
+     "Owner Joe Lacob said the team will raise No. 23 to the rafters at Chase Center. Davis will not wear that number out of respect. Coach Steve Kerr put Green's value simply: \"No Draymond, no rings.\""
     ],
     "stats": [
      {
-      "value": "24.2",
-      "label": "Points per game this season"
+      "value": "15",
+      "label": "Seasons with the Warriors"
      },
      {
-      "value": "11.3",
-      "label": "Rebounds per game"
+      "value": "4",
+      "label": "NBA titles"
      },
      {
-      "value": "52.7%",
-      "label": "Shots made"
+      "value": "35th",
+      "label": "Draft pick in 2012"
      }
     ]
    },
    {
-    "heading": "Curry's knee",
+    "heading": "How Curry took the news",
     "paragraphs": [
-     "Curry hurt his right knee in the win over Minnesota on Sunday, Dec. 27, when he landed awkwardly going for a rebound. The diagnosis was a bone bruise. He missed the loss at Phoenix on Monday and the win over Houston on Wednesday.",
-     "Coach Steve Kerr said there is a possibility Curry plays Saturday. He is listed as day-to-day, which means there is no set return date."
+     "Curry said he found out Tuesday morning, when general manager Mike Dunleavy called him shortly before the news broke. He called it a shock and said he is not the general manager. Kerr got a heads-up on Sunday night and says he supports the move.",
+     "Green is 36 and was averaging 4.3 points and 4.5 rebounds this season. He was 27 games short of 1,000 with Golden State when he was traded."
     ]
    },
    {
-    "heading": "A hole at guard",
+    "heading": "What to watch tonight",
     "paragraphs": [
-     "Podziemski got hurt in the fourth quarter of Wednesday's 106-105 win over Houston after colliding with Amen Thompson on a screen. Before that, he had played in 114 of the Warriors' previous 116 games, and all 82 last season.",
-     "Golden State is 17-17 and 11th in the West, one game behind 10th-place Phoenix. Brooklyn is 13-21. Saturday's game tips off at 5:30 p.m. Pacific."
+     "Davis averaged 24.2 points and 11.3 rebounds in 27 games for Washington this season. Curry is averaging 28.4 points, with 46% shooting from three, but he has played only 19 of the Warriors' 34 games.",
+     "Golden State is 17-17 and 11th in the West, one game behind Phoenix for 10th place. Brooklyn is 13-21."
     ],
-    "stats": [
+    "math": [
      {
-      "value": "17.3",
-      "label": "Podziemski points per game"
+      "label": "Curry's games played",
+      "value": "19"
      },
      {
-      "value": "41.4%",
-      "label": "His three-point percentage"
+      "label": "Warriors' games played (17 + 17)",
+      "value": "34"
      },
      {
-      "value": "3.8",
-      "label": "His assists per game"
+      "label": "Games Curry has missed",
+      "value": "15"
      }
     ]
    }
   ],
   "sources": [
    {
-    "title": "ESPN: Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
-    "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
+    "title": "ESPN: Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
+    "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green"
    },
    {
-    "title": "ESPN: Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
-    "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+    "title": "ESPN: Warriors plan to retire Draymond Green's No. 23 jersey",
+    "url": "https://www.espn.co.uk/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
    },
    {
-    "title": "NBC Sports: Stephen Curry (knee) considered day-to-day",
-    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/stephen-curry-knee-considered-day-to-day"
+    "title": "ESPN: Anthony Davis hoping to pull off something special with the Warriors",
+    "url": "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors"
    },
    {
-    "title": "NBA.com: Warriors acquire Anthony Davis",
-    "url": "https://www.nba.com/warriors/news/warriors-acquire-anthony-davis"
+    "title": "AP via KSL: Green traded following Thompson's departure",
+    "url": "https://www.ksl.com/article/51655368/as-draymond-green-traded-to-wizards-following-klay-thompsons-departure-its-end-of-a-warriors-era"
+   },
+   {
+    "title": "Yahoo Sports: Curry and Davis expected to play Saturday vs. Nets",
+    "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-anthony-davis-080423141.html"
    }
   ]
  },
  "story": {
-  "kicker": "NBA · Suns",
-  "toc": "Booker keeps piling up 30-point games",
-  "headline": "Devin Booker scores 37 as the Suns beat the Knicks for a third straight win",
-  "dek": "Phoenix star Devin Booker scored 37 points in a 121-102 win over New York on New Year's Eve. He has scored 30 or more in 11 of his 15 games this month. His last four games: 31, 32, 36 and 37.",
+  "toc": "LeBron's triple-double at 42",
+  "kicker": "NBA · Friday at Milwaukee",
+  "headline": "LeBron, 42, gets another triple-double and stretches his own age record",
+  "dek": "Two days after turning 42, LeBron James had 17 points, 11 rebounds and 11 assists in the 76ers' 113-101 win at Milwaukee. It was his second triple-double in a row, and it makes him the oldest player ever to record one. He broke his own mark.",
   "sections": [
    {
-    "heading": "How he got to 37",
+    "heading": "A triple-double at 42",
     "paragraphs": [
-     "Booker made 12 of 24 shots, including 2 of 7 from three-point range, and 11 of 12 free throws. He also grabbed 6 rebounds and handed out 9 assists, a season high. He scored the Suns' first eight points of the game and 12 in the first quarter.",
-     "The Suns led 71-52 at halftime and shot 56% in the first two quarters. Jamaree Bouyea added a season-high 16 off the bench, making all 6 of his shots."
+     "A triple-double means 10 or more in three stats. LeBron did it with points, rebounds and assists on Friday night. He had also become the oldest player with one while he was 41.",
+     "He sat out Wednesday's loss at Phoenix to rest his back, then came back and filled the box score."
     ],
-    "math": [
+    "stats": [
      {
-      "label": "10 two-pointers, 2 points each",
-      "value": "20"
+      "value": "17",
+      "label": "Points"
      },
      {
-      "label": "2 three-pointers, 3 points each",
-      "value": "+6"
+      "value": "11",
+      "label": "Rebounds"
      },
      {
-      "label": "11 free throws, 1 point each",
-      "value": "+11"
-     },
-     {
-      "label": "Booker's total",
-      "value": "37"
+      "value": "11",
+      "label": "Assists"
      }
     ]
    },
    {
-    "heading": "Points up, threes down",
+    "heading": "The numbers behind it",
     "paragraphs": [
-     "There is an odd pattern in his last four games. His scoring went up every night even as his threes went down: he made 4, then 5, then 5, then 2. He took more shots, 19, 19, 20 and then 24, and in the New York game more of his points came inside and at the free throw line.",
-     "Those four games added up to 136 points, an average of 34 a night. One of them was his 32-point game in the Suns' 110-107 win over the Warriors on Dec. 28."
+     "This was LeBron's 128th career triple-double, fifth most in NBA history. It was his eighth since turning 40, and his teams are 8-0 in those games. Karl Malone is the only other player with one at 40.",
+     "He has had at least one triple-double in 22 straight years, going back to 2005. This season he has three in 26 games, the same number he had in 60 games with the Lakers last year."
     ],
     "bars": {
      "rows": [
       {
-       "label": "Dec. 26 at Dallas",
-       "value": 31,
-       "display": "31",
-       "color": "var(--acc)"
+       "label": "Lakers last season, 60 games",
+       "value": 3,
+       "display": "3",
+       "color": "var(--gold)"
       },
       {
-       "label": "Dec. 28 vs. Golden State",
-       "value": 32,
-       "display": "32",
-       "color": "var(--acc)"
-      },
-      {
-       "label": "Dec. 30 vs. Philadelphia",
-       "value": 36,
-       "display": "36",
-       "color": "var(--acc)"
-      },
-      {
-       "label": "Dec. 31 vs. New York",
-       "value": 37,
-       "display": "37",
+       "label": "76ers this season, 26 games",
+       "value": 3,
+       "display": "3",
        "color": "var(--acc)"
       }
      ],
-     "note": "Booker's points in his last four games."
+     "note": "Triple-doubles by LeBron. Same total in less than half the games."
     }
    },
    {
-    "heading": "A team on the rise",
+    "heading": "How Philadelphia finished the job",
     "paragraphs": [
-     "Phoenix is 18-16, has won three in a row and is 8-2 in its last 10. The Suns are 10th in the West, just behind the Blazers and a game ahead of the Warriors. They host Sacramento on Saturday night."
+     "Jaylen Brown scored 30, Tyrese Maxey 28 and Joel Embiid 26. Milwaukee's Tyler Herro had 35, with six threes in nine tries.",
+     "The Bucks trailed 104-101 with about two minutes left and missed three shots to tie it. Maxey then made a three-point play with 1:34 to go, and Philadelphia finished the game on a 9-0 run. Milwaukee shot 1 of 14 from three in the fourth quarter and has lost 13 straight.",
+     "The 76ers are 23-12, second in the East and 3.5 games behind Boston."
+    ],
+    "math": [
+     {
+      "label": "Score before the closing run",
+      "value": "104"
+     },
+     {
+      "label": "Points in the 9-0 run",
+      "value": "+9"
+     },
+     {
+      "label": "76ers final score",
+      "value": "113"
+     }
     ]
    }
   ],
   "sources": [
    {
-    "title": "ABC News/AP: Devin Booker continues scoring spree, drops 37 points as Suns beat Knicks 121-102",
-    "url": "https://abcnews.com/Sports/wireStory/devin-booker-continues-scoring-spree-drops-37-points-139295169"
+    "title": "ESPN: LeBron James, two days after turning 42, bags second triple-double in row",
+    "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double"
    },
    {
-    "title": "Arizona Sports: Devin Booker shows his true star form, Suns handle Knicks",
-    "url": "https://arizonasports.com/nba/phoenix-suns/devin-booker-shows-his-true-star-form-suns-handle-knicks"
+    "title": "AP via KSL: Brown scores 30 and James gets another triple-double as the 76ers beat the Bucks",
+    "url": "https://www.ksl.com/article/51656103/brown-scores-30-and-james-gets-another-triple-double-as-the-76ers-beat-the-bucks-113-101"
    },
    {
-    "title": "Dallas Sports Journal: Devin Booker's 30-point streak has an unusual pattern",
-    "url": "https://dallassportsjournal.com/devin-booker-phoenix-suns-scoring-streak-knicks/"
+    "title": "Bleacher Report: LeBron James talks making NBA history",
+    "url": "https://bleacherreport.com/articles/25552026-76ers-lebron-james-talks-making-nba-history-breaking-own-record-triple-double-vs-bucks"
+   },
+   {
+    "title": "Yahoo Sports: LeBron James is already making history at 42",
+    "url": "https://sports.yahoo.com/nba/articles/76ers-lebron-james-already-making-050618823.html"
    }
   ]
  },
  "stat_lab": [
   {
-   "title": "Point margin",
-   "intro": "Point margin is how many more points a team scores than it allows, on average. Here are the Celtics and the Blazers.",
-   "formula": "Points scored − Points allowed = Point margin",
-   "work": [
-    "Celtics: 114.8 − 104.2 = **10.6**",
-    "Blazers: 113.0 − 110.8 = **2.2**"
-   ],
-   "try_it": {
-    "question": "Boston allows 104.2 points a game and Portland allows 110.8. How many more points does Portland allow?",
-    "answer": "110.8 − 104.2 = **6.6**"
-   }
-  },
-  {
-   "title": "How Booker made 37",
-   "intro": "Every point comes from twos, threes or free throws. Booker made 10 twos, 2 threes and 11 free throws.",
+   "title": "The big three's share of the score",
+   "intro": "Brown, Maxey and Embiid did most of Philadelphia's scoring. A share tells you how big a piece of the whole they were.",
+   "formula": "Their points ÷ Team points = Share, then × 100 = percent",
    "steps": [
-    "Twos: 10 × 2 = **20**",
-    "Threes: 2 × 3 = **6**",
-    "Free throws: 11 × 1 = **11**",
-    "Twos plus threes: 20 + 6 = **26**",
-    "Add the free throws: 26 + 11 = **37**"
+    "Brown and Maxey: 30 + 28 = **58**",
+    "Add Embiid: 58 + 26 = **84**",
+    "Divide by the team's 113: 84 ÷ 113 = about **0.743**",
+    "Make it a percent: 0.743 × 100 = about **74.3%**"
    ],
    "try_it": {
-    "question": "Booker made 11 of his 12 free throws. What is his free throw percentage?",
-    "answer": "11 ÷ 12 = about **0.917**, and 0.917 × 100 = about **91.7%**"
+    "question": "Tyler Herro made 6 of his 9 threes. What percent of his threes went in?",
+    "answer": "6 ÷ 9 = about 0.667. Then 0.667 × 100 = about **66.7%**."
    }
   },
   {
-   "title": "Share of the game",
-   "intro": "A basketball game has 48 minutes. Anthony Davis plays 34.5 minutes a game. To find his share, divide, then multiply by 100.",
-   "formula": "Minutes played ÷ 48 = share, then share × 100 = percent",
+   "title": "How often is it a double-double?",
+   "intro": "Clingan had his 14th double-double on Dec. 26, the Blazers' 31st game.",
+   "formula": "Double-doubles ÷ Games = Rate, then × 100 = percent",
    "work": [
-    "34.5 ÷ 48 = about **0.719**",
-    "0.719 × 100 = about **71.9%**"
-   ]
+    "14 ÷ 31 = about **0.452**",
+    "0.452 × 100 = about **45.2%**"
+   ],
+   "try_it": {
+    "question": "Clingan blocks 2.1 shots a game. About how many blocks is that in 10 games?",
+    "answer": "2.1 × 10 = **21** blocks."
+   }
+  },
+  {
+   "title": "How many games did Curry miss?",
+   "intro": "Golden State is 17-17, so you can find its games played by adding wins and losses.",
+   "steps": [
+    "Games played: 17 + 17 = **34**",
+    "Curry played 19, so he missed: 34 − 19 = **15**",
+    "His share of games played: 19 ÷ 34 = about **0.559**",
+    "As a percent: 0.559 × 100 = about **55.9%**"
+   ],
+   "try_it": {
+    "question": "Curry averages 28.4 points a game. About how many points is that over 10 games?",
+    "answer": "28.4 × 10 = **284** points."
+   }
   }
  ],
- "closing": "Happy New Year! Saturday is a big night: Davis may debut for the Warriors at 5:30, and the Blazers host the Celtics at 7:00, Pacific time."
+ "closing": "Tonight: the Nets visit the Warriors at 5:30 p.m. Pacific, and the Celtics visit the Blazers at 7:00."
 }
